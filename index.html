@@ -251,6 +251,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <section id="s-matches">
 <div class="ph"><div><h2>Matches</h2><p>UK kick-off times. TV picks can move them.</p></div>
 <div class="seg" role="group" aria-label="Show"><button type="button" id="bf" aria-pressed="true">Fixtures</button><button type="button" id="br" aria-pressed="false">Results</button></div></div>
+<div class="seg" id="mf" role="group" aria-label="Competition" style="margin:0 auto 14px;display:flex;width:fit-content;max-width:100%;flex-wrap:wrap"></div>
 <div id="ml"></div>
 </section>
 
@@ -329,6 +330,7 @@ addEventListener('hashchange',()=>{route();scrollTo({top:0})});
 
 let showRes=false;
 const seg=(a,b,fn)=>{a.addEventListener('click',()=>fn(false));b.addEventListener('click',()=>fn(true))};
+$('mf').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cF=b.dataset.c;matches()}});
 seg($('bf'),$('br'),v=>{showRes=v;$('bf').setAttribute('aria-pressed',!v);$('br').setAttribute('aria-pressed',v);matches()});
 [['nf',v=>nF=v],['vf',v=>vF=v]].forEach(([id,set])=>{const g=$(id);g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.f);g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()})});
 {const fs=[['fv','fpv'],['fp','fpp'],['ff','fpf'],['fh','fph']];const fsh=k=>fs.forEach(([b,p],i)=>{$(b).setAttribute('aria-pressed',i===k);$(p).hidden=i!==k});fs.forEach(([b],i)=>$(b).addEventListener('click',()=>fsh(i)))}
@@ -385,8 +387,12 @@ function row(x,isRes){const dt=isRes?uk(x.d.slice(0,10)+' 12:00'):uk(x.d);const 
  return `<div class="m"><div class="d"><b>${esc(fmt(dt,{weekday:'short',day:'numeric',month:'short'}))}</b><span>${esc(x.comp)}</span></div>
  <div class="t h ${H===LEEDS?'us':''}">${esc(H)}${badge(H)}</div>${mid}<div class="t ${A===LEEDS?'us':''}">${badge(A)}${esc(A)}</div>
  <div class="x">${right}</div>${isRes&&x.ev&&x.ev.length?evs(x):''}</div>`}
+let cF='all';const cg=c=>String(c).replace(/ (R\d+|Round \d+|QF|SF|Final)$/i,'');
 function matches(){const now=Date.now();let html='',m='';
- const list=showRes?[...D.results].sort((a,b)=>b.d.localeCompare(a.d)):D.fixtures.filter(f=>uk(f.d).getTime()+2*3600e3>now);
+ let list=showRes?[...D.results].sort((a,b)=>b.d.localeCompare(a.d)):D.fixtures.filter(f=>uk(f.d).getTime()+2*3600e3>now);
+ const comps=[...new Set(list.map(x=>cg(x.comp)))];if(cF!=='all'&&!comps.includes(cF))cF='all';
+ $('mf').hidden=comps.length<2;$('mf').innerHTML=['all',...comps].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cF}">${c==='all'?'All':esc(c)}</button>`).join('');
+ if(cF!=='all')list=list.filter(x=>cg(x.comp)===cF);
  for(const x of list){const mm=fmt(uk(x.d.slice(0,10)+' 12:00'),{month:'long',year:'numeric'});if(mm!==m){if(m)html+='</div>';html+=`<div class="mon">${esc(mm)}</div><div class="ml">`;m=mm}html+=row(x,showRes)}
  $('ml').innerHTML=html?html+'</div>':'<p class="sub">Nothing to show.</p>'}
 
