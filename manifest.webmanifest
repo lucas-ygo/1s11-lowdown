@@ -1,1 +1,30 @@
-{"name":"LS11 Lowdown","short_name":"LS11 Lowdown","description":"Unofficial Leeds United fan app","start_url":"./","scope":"./","display":"standalone","background_color":"#0F2557","theme_color":"#0F2557","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+ "name": "LS11 Lowdown",
+ "short_name": "LS11 Lowdown",
+ "description": "Unofficial Leeds United fan app",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0F2557",
+ "theme_color": "#0F2557",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
