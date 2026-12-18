@@ -58,24 +58,34 @@ async function football(d) {
   d.fixtures = [...fixtures, ...cups].sort((a, b) => a.d.localeCompare(b.d));
   d.results = [...known.values()].sort((a, b) => b.d.localeCompare(a.d));
   log.push(`fixtures ${d.fixtures.length}`, `results ${d.results.length}`);
-  // goals and red cards for results that have no events yet (free tier is 10 calls a minute)
-  for (const r of d.results.filter(r => r.ev == null && r.id)) {
+  // goals and red cards from ESPN's public match feed (no key needed), for results without events
+  const need = d.results.filter(r => r.comp === 'Premier League' && (r.ev == null || (!r.ev.length && r.f + r.a > 0)));
+  if (need.length) {
     try {
-      await sleep(7000);
-      const g = await api('/matches/' + r.id);
-      const mine = t => club(t.name) === 'Leeds United';
-      const ev = [];
-      for (const x of g.goals || []) {
-        const side = mine(x.team) ? 'L' : 'O';
-        const type = x.type === 'PENALTY' ? 'pen' : x.type === 'OWN' ? 'og' : 'g';
-        ev.push([type === 'og' ? (side === 'L' ? 'O' : 'L') : side, type, x.scorer?.name || '', String(x.minute + (x.injuryTime ? '+' + x.injuryTime : ''))]);
+      const ES = 'https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1';
+      const sch = await (await fetch(ES + '/teams/357/schedule')).json();
+      for (const r of need) {
+        try {
+          const e = (sch.events || []).find(x => ukLocal(x.date).date === r.d);
+          if (!e) continue;
+          const g = await (await fetch(ES + '/summary?event=' + e.id)).json();
+          const ev = [];
+          for (const k of g.keyEvents || []) {
+            const ty = k.type?.type || '';
+            const mine = String(k.team?.id) === '357';
+            const nm = k.participants?.[0]?.athlete?.displayName || '';
+            const min = String(k.clock?.displayValue || '').replace(/'/g, '');
+            if (ty === 'own-goal' || /^own/.test(ty)) ev.push([mine ? 'L' : 'O', 'og', nm, min]);
+            else if (/^goal|^penalty---scored/.test(ty) && k.scoringPlay !== false) ev.push([mine ? 'L' : 'O', ty.startsWith('penalty') ? 'pen' : 'g', nm, min]);
+            else if (/red-card|yellow-red/.test(ty)) ev.push([mine ? 'L' : 'O', 'red', nm, min]);
+          }
+          ev.sort((x, y) => parseInt(x[3]) - parseInt(y[3]) || (String(x[3]).includes('+') ? 1 : 0) - (String(y[3]).includes('+') ? 1 : 0));
+          const cnt = side => ev.filter(x => x[0] === side && ['g', 'pen', 'og'].includes(x[1])).length;
+          if (cnt('L') === r.f && cnt('O') === r.a) { r.ev = ev; log.push('events ' + r.d); }   // only keep events that add up to the score
+          else if (r.ev == null) r.ev = [];
+        } catch (e) { console.error("espn", r.d, e.message); if (r.ev == null) r.ev = []; }
       }
-      for (const b of g.bookings || []) if (/RED/.test(b.card)) ev.push([mine(b.team) ? 'L' : 'O', 'red', b.player?.name || '', String(b.minute)]);
-      ev.sort((a, b) => parseInt(a[3]) - parseInt(b[3]));
-      const lg = ev.filter(e => e[0] === 'L' && ['g', 'pen', 'og'].includes(e[1])).length, og = ev.filter(e => e[0] === 'O' && ['g', 'pen', 'og'].includes(e[1])).length;
-      r.ev = (lg === r.f && og === r.a) ? ev : [];   // only keep events that add up to the score
-      if (r.ev.length) log.push('events ' + r.d);
-    } catch (e) { r.ev = []; }
+    } catch (e) { console.error("espn-sched", e.message, e.cause?.message); for (const r of need) if (r.ev == null) r.ev = []; }
   }
   // scorers and assists
   try {

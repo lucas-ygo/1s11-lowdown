@@ -176,7 +176,7 @@
     [
      "O",
      "g",
-     "Florentino Luís",
+     "Florentino",
      "68"
     ],
     [
@@ -251,7 +251,7 @@
     [
      "O",
      "g",
-     "Emanuel Emegha",
+     "Emmanuel Emegha",
      "25"
     ],
     [
@@ -316,7 +316,7 @@
      "O",
      "g",
      "Amine Adli",
-     "90+5"
+     "90+4"
     ]
    ],
    "id": 560624
@@ -410,7 +410,7 @@
     [
      "L",
      "g",
-     "Dominic Calvert-Lewin",
+     "Jayden Bogle",
      "34"
     ],
     [
@@ -515,7 +515,7 @@
     [
      "O",
      "g",
-     "Luka Vušković",
+     "Luka Vuskovic",
      "71"
     ]
    ],
@@ -790,7 +790,7 @@
  "scorers": [
   [
    "Dominic Calvert-Lewin",
-   8
+   7
   ],
   [
    "Noah Okafor",
@@ -801,15 +801,15 @@
    2
   ],
   [
+   "Jayden Bogle",
+   2
+  ],
+  [
    "Brenden Aaronson",
    1
   ],
   [
    "James Justin",
-   1
-  ],
-  [
-   "Jayden Bogle",
    1
   ],
   [
@@ -1340,7 +1340,7 @@
    "nat": "England",
    "apps": 14,
    "mins": 1171,
-   "g": 1,
+   "g": 2,
    "y": 5,
    "a": 0
   },
@@ -1422,7 +1422,7 @@
    "nat": "England",
    "apps": 15,
    "mins": 1303,
-   "g": 8,
+   "g": 7,
    "a": 2,
    "y": 3
   },

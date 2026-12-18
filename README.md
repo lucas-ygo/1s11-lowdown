@@ -12,7 +12,7 @@ Leeds fixtures and results and top scorers from football-data.org, and Leeds new
 
 ## Updated by hand (edit `data.json`)
 Injuries and team news, next-match preview (`match`), travel info (`matchday`), per-player minutes, women's and U21 fixtures, history, podcasts and social links.
-Goal and card events in results are not in the free API: add them as `ev: [["L","g","Player","79"], ...]` (L = Leeds, O = opponent; types g, pen, og, red).
+Goal and red-card events for new league results are fetched automatically from ESPN's public match feed (no key). For cup games, or if ESPN is missing one, add them by hand as `ev: [["L","g","Player","79"], ...]` (L = Leeds, O = opponent; types g, pen, og, red).
 
 ## Local preview
 `python3 -m http.server` then open http://localhost:8000
