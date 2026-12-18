@@ -1124,6 +1124,14 @@
  ],
  "news": [
   {
+   "t": "Leeds United vs Fulham: Team news, key stats and everything you need to know",
+   "s": "",
+   "date": "2026-12-18",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/leeds-united-vs-fulham-team-news-key-stats-and-everything-you-need-to-know",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/4oud1saYRJsyL6KCCe3O2l/d5073bbb801db5a8680def76069189ea/RJ2_3563.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
    "t": "“Scary” - Inside Elland Road team cast Leeds United vs Fulham predictions with defender to score call",
    "s": "The YEP’s Inside Elland Road team with their Leeds United vs Fulham predictions.",
    "date": "2026-12-18",
@@ -1210,13 +1218,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHFLQTNnNUtQQlB2WXkyc0ZqRm5oSzNRVnZxNlJGblJrbzJoWFFXQmRoeGlwaFFWeXQtdEVfcF9fNTlqMEJhbkhFRGREcHVHUVN3MDZJbzB0ZVZCbmRNdG5YdTlySXZNWm0wV3dsQUZEdzNmdXVyUnVKQ19EY2RTMXJpTlNVZWVpT0RIVXFDSjExR1FKeGRkazRDZEE2eHNKZkVHS1BscXJCaGl6M1E?oc=5"
   },
   {
-   "t": "Aston Villa - Leeds United Stats: Football Scores & Results",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3gtU3JCdU4wSk1nczhLcHMxLTIxVW85aHNTVEJxbzBZUHFGUDZTbEFuaWdpWDhXck9wVnNVMWtNSllNQVBwb3pjZEszTTZXR0FIc1EzbWxzdzRYNXc1RThoU3BhRnYzandkSVFnM3dnSkZTM1JWT29pazU1S0p0UzNxRG1wYVREeWlwaERDYllTNFBnYUVXeFdiYlpGMEFNRUVCM3NiWFVmaWczT3dIb0FQVVV4UQ?oc=5"
-  },
-  {
    "t": "Rarefied air and European talk cannot distract from Farke's main milestone",
    "s": "",
    "date": "2026-12-18",
@@ -1239,11 +1240,11 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa0UxMDF4WUViaWEteTFCdlBLMkVSQzdpT011ZlYyM2k0Q01CamFmZ1YzNWpCV1BIZWFpVzlyVUk0aG95NTJ3eVRIT0xyQ1dzRjg3S0k2Q1JrV1JZOUR6ZEdZUUhJYjRSRTVKVmIyY19DTWw0OVNsNm5tb0kzd2VsRllSR21kMG1wYnZrWkZiekVXUzhYY1ZyUXFtVVpMMWkwaDV4ZkFJamtMUUJlcGdQblV2ZXdwYXZUVlcwRm5nNmo?oc=5"
   },
   {
-   "t": "Leeds United - Crystal Palace Live - The Emirates FA Cup: Football Scores & Highlights - 09/01/2027",
+   "t": "Leeds United team to face Fulham with Nico Elvedi decision made after Anfield display",
    "s": "",
    "date": "2026-12-18",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWtnMU1JNkV4dC0zM0RmZEZoN3ZMUlFhSEdTN05BZWdLMl8yMnU4THh0aG9KeDFRT08wYXB4THBxRlpLQkZRbktJeTBvMm5lR2gtWHRPdDBneW9DZWc2S2hVcEU1QnRJSmNGa0RtaVlaZHI0Y1N5cGpWOHVWWmMxWWswVERIdGtWVlRpMmMzYVR5WU1hMFkxYnNMc2U5QUxfTHduS1ZlbTBZbC1CeHdsODhLSUllZUR6?oc=5"
+   "src": "Leeds Live",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONE1WZ0FIWlpGc3VMQjZmU1htQmk1VUxvY1lnUkFqdDh3b2VyOUdYaW5CektkWm5VSHVCWFFWaUlkZ2ZXVVJUM2NRZGg5UWw2YUMxX1JUWU9TWkF5UThHRlBKMVNZaUttQTdRS2RxeXN5SHExTWRVNC1DbUtBMElQbjg4elRqcVYwSThES25Pb9IBlAFBVV95cUxQUUZVMEpZZGNnenFjZUxPQllULXNFWV9neWlwN3ZHUEJ4MlpGcTZhWDV2Z2NfazFoSjJGTHp3S3poZ1lZT0U2a09jbmVDeTlJU3l2SVNzYWtIcGFtWmQ5S2Jwd0o0ZDhCenlVdV9Ib3FJR210ZFhqbS1LZU1wQ0NzVTJfRXZWUWVpSHp3SWwtRGJRUzNr?oc=5"
   }
  ],
  "match": {
@@ -3112,9 +3113,105 @@
  ],
  "videos": [
   {
+   "id": "xY45J70GsRU",
+   "t": "👀 England's new number 1?",
+   "ch": "Leeds United Official",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "Xwa4vL-z-5k",
+   "t": "The Match Preview: Leeds United V Fulham. Members Only Video",
+   "ch": "The Leeds View",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "1afUNsN_2zQ",
+   "t": "Leeds Linked to Kaio Jorge, Farke Expects No January Exits, DCL £15m Clause, Leeds United News",
+   "ch": "The Leeds View",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "ZsmzxVTogqM",
+   "t": "HAYDEN EVANS: EXPECTING A WIN! | The West Stand",
+   "ch": "The Square Ball",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "tfjGS0KkqWw",
+   "t": "Muharemovic Wants Barca! | MAJOR Fulham Injury News! | Leeds Target Inter Target | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "Qnm29ctAYTc",
+   "t": "The Last Time Leeds Were This Good",
+   "ch": "Football Stories with Jack Sterling",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "-M2YGGLgoSk",
+   "t": "TARIK UPDATE AND GRAY RETURN? Leeds United January Transfer Update Heats Up",
+   "ch": "Joe Blackburn",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "sms7is7Z7Os",
+   "t": "A HARRY WILSON CHRISTMAS? Leeds United v Fulham PREVIEW - Everything you need to know!",
+   "ch": "LeedsAllOver",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "9q_2hIQWbtM",
+   "t": "WTF! | DCL Had a SECRET 15M Release Clause! | Latest Injury News! | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "GX3vzJ-yE0U",
+   "t": "🚨 MUHAREMOVIC JUST SAID WHAT ALL LEEDS FANS FEARED! 👀",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-17"
+  },
+  {
    "id": "zeKW2B5l0ic",
    "t": "Leeds United vs Fulham | Big Match Preview & Predictions!",
    "ch": "All Leeds TV",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "iifjmqW-Tu0",
+   "t": "Can Leeds be beaten at home? | Leeds United vs Fulham Tactical Analysis",
+   "ch": "All Stats Aren't We",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "JmvooFIU5GE",
+   "t": "Leeds United vs Fulham Match Preview & Predicted XI!",
+   "ch": "Leeds Bros",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "66pbA9cf9yU",
+   "t": "Did Leeds deserve more than a point? | Leeds 0-0 Liverpool Analysis",
+   "ch": "All Stats Aren't We",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "ziE0pkucEFU",
+   "t": "All I Want for Christmas Is Man United Bottom 🎄😂",
+   "ch": "JUSTJOE Football Show",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "cO902e5cAy0",
+   "t": "🚨 I Didn't Think I Could LOVE DCL Any More… Then I Heard THIS About His CONTRACT!🔥",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "H2Ch5eAPaXU",
+   "t": "CHRISTMAS FEAST | The Square Ball",
+   "ch": "The Square Ball",
    "date": "2026-12-17"
   },
   {
@@ -3124,9 +3221,21 @@
    "date": "2026-12-17"
   },
   {
+   "id": "tLGGKw6UFkc",
+   "t": "Leeds United Need Goals And Assists From Harry Wilson To Maintain Push For Europe",
+   "ch": "Kagey 1v1",
+   "date": "2026-12-17"
+  },
+  {
    "id": "PtggYA1mf5w",
    "t": "\"No one wants to play against us\" Jaka Bijol on the Elland Road atmosphere",
    "ch": "Leeds United Official",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "zNzzQphLYms",
+   "t": "Leeds United vs Fulham Live Premier League Match Reaction",
+   "ch": "Kagey 1v1",
    "date": "2026-12-17"
   },
   {
@@ -3136,88 +3245,88 @@
    "date": "2026-12-17"
   },
   {
+   "id": "PdeSOsYhZyo",
+   "t": "Gnonto Under Fire in Italy, McCormack Opens Up & Gray Has More to Do | Leeds United News",
+   "ch": "The Leeds View",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "z9PuDzD5aho",
+   "t": "THIS IS MASSIVE! | Stop Us Now! | Midweek Whites! FT @ImaginenotbeingLEEDS | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "l7_3FfbRL64",
+   "t": "WHY LEEDS UNITED ARE FLYING INTO CHRISTMAS! | The Brocast",
+   "ch": "Leeds Bros",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "md55kwCA27o",
+   "t": "Leeds Fans Should Give Harry Wilson A Chance",
+   "ch": "Football Stories with Jack Sterling",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "8By5S5lrfvg",
+   "t": "SOLVING BAHOYA PROBLEM! Leeds Need To Find a Solution in January",
+   "ch": "Joe Blackburn",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "0_XObOLGyYU",
+   "t": "🚨 FULHAM IN CRISIS! Leeds United Handed MASSIVE Boost Ahead Of Saturday!",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "eEH0gbHxjKk",
+   "t": "Leeds United In EUROPE?! How Many Points From Villa & Hull? 👀 #lufc",
+   "ch": "JUSTJOE Football Show",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "iCCvJffm6SI",
+   "t": "Can Leeds United Make Europe? Villa & Hull Will Tell Us Plenty",
+   "ch": "JUSTJOE Football Show",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "27WxJjfgEmA",
+   "t": "Joško Gvardiol Makes Millions. This Is How He Lives.",
+   "ch": "Football Stories with Jack Sterling",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "Sg5nF0LGtvw",
+   "t": "The SECRET INGREDIENT in Leeds United’s transfer strategy",
+   "ch": "LeedsAllOver",
+   "date": "2026-12-16"
+  },
+  {
    "id": "Zn10b-CC2Sk",
    "t": "Leeds United's January Plans REVEALED! Ornstein Update, HUGE Injury Blows & European Dream! 🗞️",
    "ch": "One Leeds",
    "date": "2026-12-16"
   },
   {
-   "id": "wxanPEx-exw",
-   "t": "“It’s something so special here” | Jaka Bijol | The Official Leeds United Podcast",
-   "ch": "Leeds United Official",
+   "id": "fh7ibrtc4bk",
+   "t": "NO ONE’S LAUGHING NOW! | FAN REACTION! | Propaganda",
+   "ch": "The Square Ball",
    "date": "2026-12-16"
   },
   {
-   "id": "HhArga0YSQ0",
-   "t": "Big point at Anfield! | Uncut exclusive footage | Liverpool 0-0 Leeds United",
-   "ch": "Leeds United Official",
-   "date": "2026-12-15"
+   "id": "fBfy3_kUmoM",
+   "t": "TARIK AT RISK! Huge January Interest in Leeds Defender",
+   "ch": "Joe Blackburn",
+   "date": "2026-12-16"
   },
   {
    "id": "y0fZPo1MRCI",
    "t": "I AM SICK OF THIS NARRATIVE! 🤬",
    "ch": "One Leeds",
    "date": "2026-12-15"
-  },
-  {
-   "id": "uqgeJAgBrT8",
-   "t": "Teaser | Jaka Bijol | The Official Leeds United Podcast",
-   "ch": "Leeds United Official",
-   "date": "2026-12-14"
-  },
-  {
-   "id": "z1Zf2pC-vUc",
-   "t": "THE 49ERS HAVE A MASSIVE DECISION TO MAKE! ✍️",
-   "ch": "One Leeds",
-   "date": "2026-12-14"
-  },
-  {
-   "id": "qUfMOJm3Xhc",
-   "t": "Trafford Heroics in Anfield Draw! Liverpool 0-0 Leeds Player Ratings",
-   "ch": "All Leeds TV",
-   "date": "2026-12-13"
-  },
-  {
-   "id": "CPqZYtPI4nw",
-   "t": "Liverpool 0-0 Leeds REACTION “That’s Why We WILL Qualify For EUROPE.”",
-   "ch": "All Leeds TV",
-   "date": "2026-12-12"
-  },
-  {
-   "id": "RHELyYDdupE",
-   "t": "Liverpool 0-0 Leeds | Post Match Review",
-   "ch": "All Leeds TV",
-   "date": "2026-12-12"
-  },
-  {
-   "id": "Aa34d0XU3uU",
-   "t": "LIVERPOOL 0-0 LEEDS UNITED 🚨 | INSTANT MATCH REACTION! | PREMIER LEAGUE 26/27",
-   "ch": "One Leeds",
-   "date": "2026-12-12"
-  },
-  {
-   "id": "DHMEgdci0IE",
-   "t": ": Can Leeds EXPOSE a Depleted Liverpool at Anfield?! | Premier League Preview",
-   "ch": "All Leeds TV",
-   "date": "2026-12-10"
-  },
-  {
-   "id": "2xYMpVmfM6c",
-   "t": "What do Leeds United fans do when there is an international break?",
-   "ch": "The Roaring Peacock",
-   "date": "2026-09-25"
-  },
-  {
-   "id": "iR7uzvrIylU",
-   "t": "Leeds United 4 Newcastle 1 Match Review",
-   "ch": "The Roaring Peacock",
-   "date": "2026-09-16"
-  },
-  {
-   "id": "gMdL5o1z0EM",
-   "t": "Chelsea 6 Leeds United 3 | Carabao Cup capitulation!",
-   "ch": "The Roaring Peacock",
-   "date": "2026-09-11"
   }
  ],
  "historySrc": [
