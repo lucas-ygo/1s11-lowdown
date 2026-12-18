@@ -1505,7 +1505,82 @@
   "src": [
    "FA Women's National League",
    "https://wnl.thefa.com/clubs/leeds-united"
-  ]
+  ],
+  "table": [
+   [
+    "Leeds United",
+    11,
+    30,
+    31
+   ],
+   [
+    "Stockport County",
+    12,
+    25,
+    28
+   ],
+   [
+    "Halifax",
+    11,
+    30,
+    27
+   ],
+   [
+    "AFC Fylde",
+    12,
+    16,
+    24
+   ],
+   [
+    "Norton & Stockton Ancients",
+    12,
+    3,
+    18
+   ],
+   [
+    "Durham Cestria",
+    13,
+    -3,
+    16
+   ],
+   [
+    "York City",
+    12,
+    -5,
+    16
+   ],
+   [
+    "Thornaby",
+    12,
+    -23,
+    12
+   ],
+   [
+    "Blackburn Rovers",
+    12,
+    -9,
+    11
+   ],
+   [
+    "Bradford City",
+    12,
+    -21,
+    10
+   ],
+   [
+    "Chester-le-Street Town",
+    10,
+    -17,
+    8
+   ],
+   [
+    "Chorley",
+    13,
+    -26,
+    4
+   ]
+  ],
+  "tableDate": "Updated 18 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -1590,9 +1665,353 @@
   ],
   "note": "",
   "src": [
-   "FotMob",
-   "https://www.fotmob.com/teams/1177187/overview/leeds-united-u21"
-  ]
+   "Crystal Palace FC league table",
+   "https://www.cpfc.co.uk/matches/tables/under-21/premier-league-2-division-1/2026-27/"
+  ],
+  "table": [
+   [
+    "Chelsea U21",
+    9,
+    13,
+    7,
+    1,
+    1,
+    28,
+    15,
+    22
+   ],
+   [
+    "Southampton U21",
+    8,
+    14,
+    6,
+    1,
+    1,
+    23,
+    9,
+    19
+   ],
+   [
+    "Manchester United U21",
+    7,
+    17,
+    5,
+    1,
+    1,
+    24,
+    7,
+    16
+   ],
+   [
+    "Fulham U21",
+    9,
+    7,
+    5,
+    1,
+    3,
+    25,
+    18,
+    16
+   ],
+   [
+    "Tottenham Hotspur U21",
+    8,
+    5,
+    5,
+    1,
+    2,
+    19,
+    14,
+    16
+   ],
+   [
+    "Nottingham Forest U21",
+    8,
+    2,
+    5,
+    1,
+    2,
+    16,
+    14,
+    16
+   ],
+   [
+    "West Ham United U21",
+    9,
+    3,
+    4,
+    3,
+    2,
+    17,
+    14,
+    15
+   ],
+   [
+    "Liverpool U21",
+    7,
+    8,
+    4,
+    2,
+    1,
+    14,
+    6,
+    14
+   ],
+   [
+    "Brighton & Hove Albion U21",
+    8,
+    2,
+    4,
+    2,
+    2,
+    17,
+    15,
+    14
+   ],
+   [
+    "Norwich City U21",
+    9,
+    -2,
+    4,
+    2,
+    3,
+    19,
+    21,
+    14
+   ],
+   [
+    "Manchester City U21",
+    6,
+    8,
+    4,
+    0,
+    2,
+    20,
+    12,
+    12
+   ],
+   [
+    "Leeds United U21",
+    8,
+    3,
+    3,
+    3,
+    2,
+    20,
+    17,
+    12
+   ],
+   [
+    "Reading U21",
+    9,
+    0,
+    3,
+    3,
+    3,
+    12,
+    12,
+    12
+   ],
+   [
+    "Bournemouth U21",
+    9,
+    -3,
+    3,
+    3,
+    3,
+    18,
+    21,
+    12
+   ],
+   [
+    "Sunderland U21",
+    8,
+    2,
+    3,
+    2,
+    3,
+    20,
+    18,
+    11
+   ],
+   [
+    "Leicester City U21",
+    8,
+    1,
+    3,
+    2,
+    3,
+    13,
+    12,
+    11
+   ],
+   [
+    "Everton U21",
+    7,
+    2,
+    2,
+    4,
+    1,
+    8,
+    6,
+    10
+   ],
+   [
+    "Blackburn Rovers U21",
+    6,
+    0,
+    3,
+    1,
+    2,
+    11,
+    11,
+    10
+   ],
+   [
+    "Brentford U21",
+    9,
+    -2,
+    3,
+    1,
+    5,
+    18,
+    20,
+    10
+   ],
+   [
+    "Newcastle United U21",
+    7,
+    -3,
+    3,
+    1,
+    3,
+    10,
+    13,
+    10
+   ],
+   [
+    "Crystal Palace U21",
+    8,
+    -3,
+    2,
+    3,
+    3,
+    12,
+    15,
+    9
+   ],
+   [
+    "Wolverhampton Wanderers U21",
+    7,
+    -8,
+    3,
+    0,
+    4,
+    7,
+    15,
+    9
+   ],
+   [
+    "Derby County U21",
+    8,
+    -4,
+    2,
+    2,
+    4,
+    17,
+    21,
+    8
+   ],
+   [
+    "Aston Villa U21",
+    8,
+    -10,
+    2,
+    2,
+    4,
+    10,
+    20,
+    8
+   ],
+   [
+    "Arsenal U21",
+    8,
+    -5,
+    1,
+    4,
+    3,
+    12,
+    17,
+    7
+   ],
+   [
+    "Ipswich Town U21",
+    4,
+    1,
+    2,
+    0,
+    2,
+    11,
+    10,
+    6
+   ],
+   [
+    "Burnley U21",
+    8,
+    -4,
+    1,
+    2,
+    5,
+    12,
+    16,
+    5
+   ],
+   [
+    "Stoke City U21",
+    8,
+    -7,
+    1,
+    1,
+    6,
+    13,
+    20,
+    4
+   ],
+   [
+    "Middlesbrough U21",
+    9,
+    -10,
+    0,
+    3,
+    6,
+    11,
+    21,
+    3
+   ],
+   [
+    "Birmingham City U21",
+    8,
+    -17,
+    0,
+    3,
+    5,
+    7,
+    24,
+    3
+   ],
+   [
+    "West Bromwich Albion U21",
+    7,
+    -10,
+    0,
+    1,
+    6,
+    14,
+    24,
+    1
+   ]
+  ],
+  "tableDate": "Updated 18 Dec 2026"
  },
  "history": [
   [
