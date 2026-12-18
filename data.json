@@ -790,22 +790,18 @@
  "scorers": [
   [
    "Dominic Calvert-Lewin",
-   7
+   8
   ],
   [
    "Noah Okafor",
    4
   ],
   [
-   "Jayden Bogle",
-   2
-  ],
-  [
    "Sean Longstaff",
    2
   ],
   [
-   "Anton Stach",
+   "Brenden Aaronson",
    1
   ],
   [
@@ -813,7 +809,11 @@
    1
   ],
   [
-   "Brenden Aaronson",
+   "Jayden Bogle",
+   1
+  ],
+  [
+   "Anton Stach",
    1
   ]
  ],
@@ -1119,71 +1119,64 @@
  ],
  "news": [
   {
-   "t": "Leeds United Foundation celebrates major investment in grassroots football facilities",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzlncDdCUldSY0Zab3VPWWZEdnBiZVluaXo1cWFvcEg5QVN0QWZyamVRRHVfWmhzMHBwRkVyNEJmMnQtclpEU09DOVZWcW1iWDFCc2s4aGVtSXNTVVlMV0h3VXFPUXBrS2ZBTzF3Um9qaG5zZ3U4QTZyVmhmT1",
+   "t": "Leeds United Foundation celebrates major investment in grassroots football facilities - Leeds United | Official Website",
+   "s": "Leeds United Foundation celebrates major investment in grassroots football facilities Leeds United | Official Website",
    "date": "2026-12-18",
-   "src": "Leeds United | Official Website",
+   "src": "Leeds United",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzlncDdCUldSY0Zab3VPWWZEdnBiZVluaXo1cWFvcEg5QVN0QWZyamVRRHVfWmhzMHBwRkVyNEJmMnQtclpEU09DOVZWcW1iWDFCc2s4aGVtSXNTVVlMV0h3VXFPUXBrS2ZBTzF3Um9qaG5zZ3U4QTZyVmhmT19KdDhDakVieGtfci1KbmJiejEzcW90VmpJekNPRDdJek1IM3FLUUVXWFQtMVJFSlEyVVdBWHpKcExITkhBMERR?oc=5"
   },
   {
-   "t": "Champions of England: 35 years on",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE96Y3JPMTlXbWlpNW1jUWl0ODY3LXc3MlMtSW5neHdBZV8wYVphMEh6dWk1d1pEQ0M1eXBQZjcyUEFoOHdZSzR6TVdPaE0tcmpqVVVnM0pRSG9XVXQ1eURUTE5iUjdtSkoyM1U3azNXMzJ3Z2Y4SFNz?oc=5\" tar",
+   "t": "Champions of England: 35 years on - Leeds United | Official Website",
+   "s": "Champions of England: 35 years on Leeds United | Official Website",
    "date": "2026-12-18",
-   "src": "Leeds United | Official Website",
+   "src": "Leeds United",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96Y3JPMTlXbWlpNW1jUWl0ODY3LXc3MlMtSW5neHdBZV8wYVphMEh6dWk1d1pEQ0M1eXBQZjcyUEFoOHdZSzR6TVdPaE0tcmpqVVVnM0pRSG9XVXQ1eURUTE5iUjdtSkoyM1U3azNXMzJ3Z2Y4SFNz?oc=5"
   },
   {
    "t": "Daniel Farke confident Leeds stars will stay after Liverpool and Arsenal rumours",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHFLQTNnNUtQQlB2WXkyc0ZqRm5oSzNRVnZxNlJGblJrbzJoWFFXQmRoeGlwaFFWeXQtdEVfcF9fNTlqMEJhbkhFRGREcHVHUVN3MDZJbzB0ZVZCbmRNdG5YdTlySXZNWm0wV3dsQUZEdzNmdXVyUnVKQ19EY2",
+   "s": "",
    "date": "2026-12-18",
    "src": "The Independent",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHFLQTNnNUtQQlB2WXkyc0ZqRm5oSzNRVnZxNlJGblJrbzJoWFFXQmRoeGlwaFFWeXQtdEVfcF9fNTlqMEJhbkhFRGREcHVHUVN3MDZJbzB0ZVZCbmRNdG5YdTlySXZNWm0wV3dsQUZEdzNmdXVyUnVKQ19EY2RTMXJpTlNVZWVpT0RIVXFDSjExR1FKeGRkazRDZEE2eHNKZkVHS1BscXJCaGl6M1E?oc=5"
   },
   {
-   "t": "Rarefied air and European talk cannot distract from Farke's main milestone",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWY0Y3lqWWF1NXNrdERBc3VubGgtV1c3TlBab2pVRFgyQmVvQ1pKSENCWUFRajZSTENJTHQxZnR2QlU4OWNPMFhEZGJYXzR0UVFXZ0FITkpXQ24xb0pMN0NYbzZQdUZXdy1kSXRGWFpXdEc5NFNYTHl2XzFnRH",
+   "t": "Rarefied air and European talk cannot distract from Farke's main milestone - Leeds United | Official Website",
+   "s": "Rarefied air and European talk cannot distract from Farke's main milestone Leeds United | Official Website",
    "date": "2026-12-18",
-   "src": "Leeds United | Official Website",
+   "src": "Leeds United",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNWY0Y3lqWWF1NXNrdERBc3VubGgtV1c3TlBab2pVRFgyQmVvQ1pKSENCWUFRajZSTENJTHQxZnR2QlU4OWNPMFhEZGJYXzR0UVFXZ0FITkpXQ24xb0pMN0NYbzZQdUZXdy1kSXRGWFpXdEc5NFNYTHl2XzFnRHBDR2NodW9zM1BqTjhfR1R4VzNMOWRVdTZCcHZyVkFYNWxqOUctb05YbHBSLXVsNEE?oc=5"
   },
   {
-   "t": "Leeds United - Crystal Palace Line-up: The Emirates FA Cup Football",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVV4VGVZSlc2UWpPSzlPN0Y5ZnRLTUtfSGNlWFptR1RidnpqT1Z3eUJrZXByak8zZjZ2d2FhcnptZEI5TXZEQWlzbjhIVzB1LUowcnVEekpfc1pmNk11eHFlTUs1RUFhbGg5ZmFrbWxIQktZVnJBM3ZHdlpJcX",
-   "date": "2026-12-18",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVV4VGVZSlc2UWpPSzlPN0Y5ZnRLTUtfSGNlWFptR1RidnpqT1Z3eUJrZXByak8zZjZ2d2FhcnptZEI5TXZEQWlzbjhIVzB1LUowcnVEekpfc1pmNk11eHFlTUs1RUFhbGg5ZmFrbWxIQktZVnJBM3ZHdlpJcXppR3ZtSHZiYjF3aUcySUZMZk1xTmoxa2E5M0JTOVBiVGlTSzI1bXB1bjJjVXRSUDkzVU1ZMWJJUGxGcjBUS0p4amxSUQ?oc=5"
-  },
-  {
    "t": "Leeds United - Crystal Palace Stats: Football Scores & Results",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa0UxMDF4WUViaWEteTFCdlBLMkVSQzdpT011ZlYyM2k0Q01CamFmZ1YzNWpCV1BIZWFpVzlyVUk0aG95NTJ3eVRIT0xyQ1dzRjg3S0k2Q1JrV1JZOUR6ZEdZUUhJYjRSRTVKVmIyY19DTWw0OVNsNm5tb0kzd2",
+   "s": "",
    "date": "2026-12-18",
    "src": "TNT Sports",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa0UxMDF4WUViaWEteTFCdlBLMkVSQzdpT011ZlYyM2k0Q01CamFmZ1YzNWpCV1BIZWFpVzlyVUk0aG95NTJ3eVRIT0xyQ1dzRjg3S0k2Q1JrV1JZOUR6ZEdZUUhJYjRSRTVKVmIyY19DTWw0OVNsNm5tb0kzd2VsRllSR21kMG1wYnZrWkZiekVXUzhYY1ZyUXFtVVpMMWkwaDV4ZkFJamtMUUJlcGdQblV2ZXdwYXZUVlcwRm5nNmo?oc=5"
   },
   {
    "t": "Leeds United nearly sacked Daniel Farke days after promotion but 18 months on he has them eyeing Europe",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ0llVlVhcVVKNG1FUWR0SWMyN0E0YVh5VElhZWNYaTY5YWhuWEd2MzcwZl9VakhfUURJX1l6LWtQQjVkUFBTQ19nRXIxUFlZMEZ4R280dUJqRTNvVHhSU0x0cUVFc3c4X180cm9ZRG1lM28zdFdxX1dGTC1SUG",
+   "s": "",
    "date": "2026-12-18",
    "src": "FourFourTwo",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ0llVlVhcVVKNG1FUWR0SWMyN0E0YVh5VElhZWNYaTY5YWhuWEd2MzcwZl9VakhfUURJX1l6LWtQQjVkUFBTQ19nRXIxUFlZMEZ4R280dUJqRTNvVHhSU0x0cUVFc3c4X180cm9ZRG1lM28zdFdxX1dGTC1SUGRKNXkwaHZQS3VUU1A2emVwWDF1NnQ1R2hlTGJnNTFGcUJFLU5EOHZNS0YxNkR6czVUbWJUODd3QWtOSzRWdUJLY2ZKcHY2bkhaZnlfeXJiWkNpZ0h4aWtUVDZuVTJ3UnVBT045MWthaU81Y3dz?oc=5"
   },
   {
    "t": "Predicted Leeds XI vs Fulham with triple fitness hope & ‘scary’ verdict",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUJ6WlppSFVWMHFvY0NnNGV3QUxUTzFNZUpvU1QwRHYtT3BoX0NlUEdWeUZwQW5iUFBNREhTZjRIMnNTNF9VYkNFUlMxT2ZycVo4UGIxcUw1QWZxZXFKZFFOeV9QMDhGMlBaLVJYaTF4ZmR4U0pJbjFlVGlhbF",
+   "s": "",
    "date": "2026-12-17",
    "src": "Yorkshire Evening Post",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUJ6WlppSFVWMHFvY0NnNGV3QUxUTzFNZUpvU1QwRHYtT3BoX0NlUEdWeUZwQW5iUFBNREhTZjRIMnNTNF9VYkNFUlMxT2ZycVo4UGIxcUw1QWZxZXFKZFFOeV9QMDhGMlBaLVJYaTF4ZmR4U0pJbjFlVGlhbFVZOF9md0RaQndEYVBLUVNHelhFUjRpTzcxVXNIREVOY2x4QzRSMjI1Y1U1cFU?oc=5"
   },
   {
    "t": "'So, so quick' - Fulham boss raises warning about Leeds United",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOekdoY3BYck5sR0czMDFkVThzSFhFMTVtWmgweTJERHZxc3Z1d1lSRm5iSldWUkZvbmJOZ1FmS2VaWjBkNlF2VlF5UWQ5N2xNZGFBUVpLM09FenJGUVNKS3FXcG9YSHpJOEI5MWhfN3NoZm1WMmJNdzYzNERoY1",
+   "s": "",
    "date": "2026-12-17",
    "src": "Yorkshire Post",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOekdoY3BYck5sR0czMDFkVThzSFhFMTVtWmgweTJERHZxc3Z1d1lSRm5iSldWUkZvbmJOZ1FmS2VaWjBkNlF2VlF5UWQ5N2xNZGFBUVpLM09FenJGUVNKS3FXcG9YSHpJOEI5MWhfN3NoZm1WMmJNdzYzNERoY1YxaHc0Z19GVmFxcm1yR1NDOC1zLWliSHR0RjkzTDZ0Um5zWmVVSUtOVWlpXzFIakVud2tkVmdTNDNWQ24ycjFtQmQzQjg?oc=5"
   },
   {
    "t": "Preview: Leeds United vs Fulham - prediction, team news, lineups",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWRCbUxILTdneVlSbi1DVWprcHUyMzlZUzJFT2xGWU9vWU5mS1FRejBuXzlSNE85UDNCMVc1MVlqUHhybzRpY3dPWEd2ZTBmazZlTDctd1RaSFdZREFhZlVQVkl6UFJCVG83YTdCd0c5NXFRd0IxV3E2Q0VXWm",
+   "s": "",
    "date": "2026-12-17",
    "src": "Sports Mole",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWRCbUxILTdneVlSbi1DVWprcHUyMzlZUzJFT2xGWU9vWU5mS1FRejBuXzlSNE85UDNCMVc1MVlqUHhybzRpY3dPWEd2ZTBmazZlTDctd1RaSFdZREFhZlVQVkl6UFJCVG83YTdCd0c5NXFRd0IxV3E2Q0VXWmx0MWlkcHp6bXRLTERocnVPMGIwWW84REoxWGY5dHVXSVJQWGtrblhSaDlWNnNmOGNKNXE1YXpoZw?oc=5"
@@ -1196,11 +1189,18 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "t": "Daniel Farke issues Anton Stach update and team news after 'tricky' week for key trio",
-   "s": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPaDB1SlllbEF0UVo5enFFMkdSMzNOR3Npcm9wbXBPYjJHNzlKYUxTbERyZUhnektWY1ZEcTlHRFU1RlBsRnhJd0VXaUwtZXlqQUl0R21iY3NzQ1c4NlI0bklMdzh2V2cyNlh3NHZiUnFEUk5BZXFuSkpNX09len",
+   "t": "Daniel Farke issues Anton Stach update and team news after 'tricky' week for key trio - Leeds United | Official Website",
+   "s": "Daniel Farke issues Anton Stach update and team news after 'tricky' week for key trio Leeds United | Official Website",
    "date": "2026-12-17",
-   "src": "Leeds United | Official Website",
+   "src": "Leeds United",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaDB1SlllbEF0UVo5enFFMkdSMzNOR3Npcm9wbXBPYjJHNzlKYUxTbERyZUhnektWY1ZEcTlHRFU1RlBsRnhJd0VXaUwtZXlqQUl0R21iY3NzQ1c4NlI0bklMdzh2V2cyNlh3NHZiUnFEUk5BZXFuSkpNX09lenRTX1BqVG9Od2xJX01zYkdEX084bVhvLU5pV0Z5YXEzQjRmVVBmMXIyNkJSVktNTS11RVZxMHZoVG95WEpqUVZRRUJCQVo1aHdF?oc=5"
+  },
+  {
+   "t": "Dominic Calvert-Lewin injury update ahead of Leeds United vs Fulham",
+   "s": "",
+   "date": "2026-12-17",
+   "src": "Metro.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN29iLUZOSEZyaVQ1UEVrT3JjY0RkTjNjV01YWS1aejFyU2oyT2FIbm1qZkM1ZW5WMzhZQUE4ZzRjSFhxQTg4T1VvUVdUNFRHSHhucVdRMUVTUk1hQUh2MjdKYkhZNE9SWi13ckZTRWUzZ2dnYzh6RE5Eb2ZkY0JuVll2Mnd1TUpHNW5YZ3BmR0phNVZKOW16MjVlakVJMzVNSTk0dTQ0cTXSAa4BQVVfeXFMTXdvMW5BdXVqcE5QWHkzYWRtVmxmWkxydDZkUnBjMGk2UVdXZVU3Wk1WbU1iRlVOeFdJbFMxVTNWNEVQTHR0c0tndExtTlRNMFdBcGR0UVliR1VjcWw4YWxwRGtIbHVjMXJRVzlLYWx3X3diRG1hRmVUaVdxU2VaRzNlYk9GdUF6NFIxU0NYSVh1ckNaejJsTkVPTTViWnFlXzhxcUxXc0hzV1NZRjJR?oc=5"
   }
  ],
  "match": {
@@ -1340,7 +1340,7 @@
    "nat": "England",
    "apps": 14,
    "mins": 1171,
-   "g": 2,
+   "g": 1,
    "y": 5,
    "a": 0
   },
@@ -1422,7 +1422,7 @@
    "nat": "England",
    "apps": 15,
    "mins": 1303,
-   "g": 7,
+   "g": 8,
    "a": 2,
    "y": 3
   },
