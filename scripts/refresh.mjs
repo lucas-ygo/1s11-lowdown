@@ -50,6 +50,30 @@ function leedsInjuries(d) {
   d.injurySrc = [['Premier League injury and availability feed', 'https://fantasy.premierleague.com/']];
   return 'injuries ' + d.injuries.length;
 }
+
+// Squad: ESPN's roster (shirt numbers and positions) checked against the Premier League feed, so players who have left or are on loan are dropped.
+async function buildSquad(d) {
+  if (!FPL) return 'squad kept';
+  const r = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/357/roster')).json();
+  const fp = FPL.elements.filter(p => FPL.teams.find(t => t.id === p.team && t.name === 'Leeds'));
+  const POS = { G: 'GK', D: 'DF', M: 'MF', F: 'FW' }, order = { GK: 0, DF: 1, MF: 2, FW: 3 };
+  const find = n => fp.find(p => fold(p.first_name + ' ' + p.second_name) === fold(n) || fold(p.second_name + ' ' + p.first_name) === fold(n) || fold(p.web_name) === fold(n) || (fold(n.split(' ').pop()) === fold(p.second_name.split(' ').pop()) && fold(n[0]) === fold(p.first_name[0])));
+  const old = d.squad || [], keep = n => (old.find(x => fold(x[1]) === fold(n)) || [])[1] || n;
+  const out = [], used = new Set();
+  for (const a of r.athletes || []) {
+    const f = find(a.displayName); if (!f || f.status === 'u') continue;
+    used.add(f.id);
+    out.push([String(a.jersey || ''), keep(a.displayName), POS[a.position?.abbreviation] || 'MF']);
+    if (a.citizenship) { d.players = d.players || {}; const k = keep(a.displayName); d.players[k] = d.players[k] || {}; if (!d.players[k].nat) d.players[k].nat = a.citizenship === 'USA' ? 'United States' : a.citizenship; }
+  }
+  for (const f of fp) if (!used.has(f.id) && f.status !== 'u') out.push(['', keep(f.web_name.includes(' ') ? f.web_name : f.first_name + ' ' + f.second_name), ({ 1: 'GK', 2: 'DF', 3: 'MF', 4: 'FW' })[f.element_type]]);
+  if (out.length < 18) return 'squad kept';
+  out.sort((a, b) => order[a[2]] - order[b[2]] || (+a[0] || 999) - (+b[0] || 999));
+  d.squad = out;
+  if (d.players) for (const k of Object.keys(d.players)) if (!out.some(x => x[1] === k)) delete d.players[k];
+  return 'squad ' + out.length;
+}
+
 async function buildPreview(d, m, sc) {
   const nx = m.matches.find(x => ['SCHEDULED', 'TIMED'].includes(x.status)); if (!nx) return;
   const home = club(nx.homeTeam.name) === 'Leeds United', oppT = home ? nx.awayTeam : nx.homeTeam, opp = club(oppT.name);
@@ -397,6 +421,7 @@ const log = [];
 await loadFpl();
 if (KEY) { try { log.push(...await football(d)); } catch (e) { console.error('football-data failed:', e.message); process.exitCode = 0; } }
 else console.warn('No FOOTBALL_DATA_KEY set: skipping fixtures, results and table.');
+try { log.push(await buildSquad(d)); } catch (e) { console.warn('squad failed', e.message); }
 log.push(leedsInjuries(d));
 log.push(await news(d));
 log.push(await videos(d));

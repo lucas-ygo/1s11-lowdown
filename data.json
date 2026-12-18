@@ -830,113 +830,133 @@
  "keeper": "James Trafford: 49 saves, 6 clean sheets",
  "squad": [
   [
-   1,
+   "1",
    "James Trafford",
    "GK"
   ],
   [
-   "",
+   "16",
    "Michael Zetterer",
    "GK"
   ],
   [
-   2,
+   "21",
+   "Alex Cairns",
+   "GK"
+  ],
+  [
+   "2",
    "Jayden Bogle",
    "DF"
   ],
   [
-   3,
+   "3",
    "Gabriel Gudmundsson",
    "DF"
   ],
   [
-   5,
+   "5",
    "Tarik Muharemović",
    "DF"
   ],
   [
-   6,
+   "6",
    "Joe Rodon",
    "DF"
   ],
   [
-   15,
+   "15",
    "Jaka Bijol",
    "DF"
   ],
   [
-   24,
+   "24",
    "James Justin",
    "DF"
   ],
   [
-   30,
+   "26",
+   "Melvin Bard",
+   "DF"
+  ],
+  [
+   "30",
    "Nico Elvedi",
    "DF"
   ],
   [
-   4,
+   "65",
+   "Jayden Lienou",
+   "DF"
+  ],
+  [
+   "4",
    "Ethan Ampadu",
    "MF"
   ],
   [
-   7,
-   "Daniel James",
-   "MF"
-  ],
-  [
-   8,
+   "8",
    "Sean Longstaff",
    "MF"
   ],
   [
-   11,
+   "11",
    "Brenden Aaronson",
    "MF"
   ],
   [
-   18,
+   "18",
    "Anton Stach",
    "MF"
   ],
   [
-   22,
+   "22",
    "Ao Tanaka",
    "MF"
   ],
   [
-   44,
+   "44",
    "Ilia Gruev",
    "MF"
   ],
   [
-   9,
+   "50",
+   "Alfie Cresswell",
+   "MF"
+  ],
+  [
+   "7",
+   "Daniel James",
+   "FW"
+  ],
+  [
+   "9",
    "Dominic Calvert-Lewin",
    "FW"
   ],
   [
-   10,
+   "10",
    "Harry Wilson",
    "FW"
   ],
   [
-   14,
+   "14",
    "Lukas Nmecha",
    "FW"
   ],
   [
-   19,
+   "19",
    "Noah Okafor",
    "FW"
   ],
   [
-   29,
-   "Wilfried Gnonto",
+   "23",
+   "Jean-Mattéo Bahoya",
    "FW"
   ],
   [
    "",
-   "Ditmir Hodja",
+   "Mateo Joseph",
    "FW"
   ]
  ],
@@ -1466,18 +1486,6 @@
    "cs": 0,
    "mins": 772
   },
-  "Ao Tanaka": {
-   "nat": "Japan",
-   "apps": 14,
-   "mins": 997,
-   "a": 1,
-   "y": 2,
-   "starts": 13,
-   "g": 0,
-   "r": 0,
-   "saves": 0,
-   "cs": 0
-  },
   "Ilia Gruev": {
    "nat": "Bulgaria",
    "apps": 2,
@@ -1538,8 +1546,8 @@
    "saves": 0,
    "cs": 0
   },
-  "Wilfried Gnonto": {
-   "nat": "Italy",
+  "Alex Cairns": {
+   "nat": "England",
    "apps": 0,
    "starts": 0,
    "mins": 0,
@@ -1548,7 +1556,20 @@
    "y": 0,
    "r": 0
   },
-  "Ditmir Hodja": {
+  "Melvin Bard": {
+   "nat": "France",
+   "apps": 5,
+   "starts": 1,
+   "mins": 160,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
+  },
+  "Jayden Lienou": {
+   "nat": "Wales",
    "apps": 0,
    "starts": 0,
    "mins": 0,
@@ -1556,6 +1577,49 @@
    "a": 0,
    "y": 0,
    "r": 0
+  },
+  "Alfie Cresswell": {
+   "nat": "England",
+   "apps": 0,
+   "starts": 0,
+   "mins": 0,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
+  },
+  "Jean-Mattéo Bahoya": {
+   "nat": "France",
+   "apps": 3,
+   "starts": 0,
+   "mins": 10,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
+  },
+  "Mateo Joseph": {
+   "apps": 0,
+   "starts": 0,
+   "mins": 0,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
+  },
+  "Ao Tanaka": {
+   "nat": "Japan",
+   "apps": 14,
+   "starts": 13,
+   "mins": 997,
+   "g": 0,
+   "a": 1,
+   "y": 2,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   }
  },
  "playersSrc": [
