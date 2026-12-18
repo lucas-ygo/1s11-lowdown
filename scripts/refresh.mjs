@@ -82,14 +82,20 @@ async function football(d) {
     const sc = await api('/competitions/PL/scorers?limit=200');
     const mine = sc.scorers.filter(s => club(s.team.name) === 'Leeds United');
     if (mine.length) {
-      d.scorers = mine.filter(s => s.goals).map(s => [s.player.name, s.goals]);
+      const league = d.results.filter(r => r.comp === 'Premier League');
+      const complete = league.every(r => (r.f + r.a === 0) || (r.ev && r.ev.filter(e => ['g', 'pen', 'og'].includes(e[1])).length === r.f + r.a));
+      if (complete) {
+        const c = {};
+        for (const r of league) for (const e of r.ev) if (e[0] === 'L' && ['g', 'pen'].includes(e[1])) c[e[2]] = (c[e[2]] || 0) + 1;
+        d.scorers = Object.entries(c).sort((a, b) => b[1] - a[1]);
+      } else d.scorers = mine.filter(s => s.goals).map(s => [s.player.name, s.goals]);
       d.assists = mine.filter(s => s.assists).sort((a, b) => b.assists - a.assists).map(s => [s.player.name, s.assists]);
       d.players = d.players || {};
       for (const s of mine) {
         const key = Object.keys(d.players).find(k => fold(k) === fold(s.player.name)) || s.player.name;
         const p = d.players[key] = d.players[key] || {};
         if (p.apps !== s.playedMatches) delete p.mins;   // minutes are not in the free feed, so drop stale ones
-        Object.assign(p, { apps: s.playedMatches, g: s.goals || 0, a: s.assists || 0 });
+        Object.assign(p, { apps: s.playedMatches, g: (d.scorers.find(x => fold(x[0]) === fold(s.player.name)) || [0, s.goals || 0])[1], a: s.assists || 0 });
       }
       log.push('scorers');
     }
@@ -98,18 +104,19 @@ async function football(d) {
   return log;
 }
 
-function strip(s) { return s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim(); }
+const unesc = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+function strip(s) { s = s.replace(/<!\[CDATA\[|\]\]>/g, ''); s = unesc(s); s = s.replace(/<[^>]+>/g, ' '); return unesc(s).replace(/\s+/g, ' ').trim(); }
 async function feed(url, defSrc) {
   const r = await fetch(url, { headers: { 'User-Agent': 'LS11-Lowdown/1.0' } });
   if (!r.ok) throw new Error(url + ' ' + r.status);
   const xml = await r.text();
   return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
     const b = m[1], g = tag => (b.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)) || [])[1] || '';
-    let t = strip(g('title')), src = strip(g('source')) || defSrc;
+    let t = strip(g('title')), src = (strip(g('source')) || defSrc).split(' | ')[0];
     if (src && t.endsWith(' - ' + src)) t = t.slice(0, -(src.length + 3));
     const date = new Date(strip(g('pubDate')));
     let s = strip(g('description'));
-    if (s === t || s.startsWith(t) || /^https?:/.test(s) || s.length < 25) s = '';
+    if (s === t || s.startsWith(t) || t.startsWith(s) || /^https?:/.test(s) || s.length < 25) s = '';
     return { t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
   }).filter(i => i.t && /^https:\/\//.test(i.url));
 }
