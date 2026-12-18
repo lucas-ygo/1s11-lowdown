@@ -202,7 +202,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
  <div class="card s7"><div class="ch"><h3>Latest news</h3><a href="#news">More news</a></div><div id="hnews"></div></div>
  <div class="card s5"><div class="ch"><h3>Team news</h3><a href="#match">Match centre</a></div><div id="hinj"></div></div>
  <div class="card s12"><div class="ch"><h3>Squad and player stats</h3><a href="#team">Open squad</a></div><p class="sub" style="margin:0">Tap any player for appearances, starts, minutes, goals, assists and cards. Updated after every game.</p></div>
- <div class="card s12"><div class="ch"><h3>On this day</h3><a href="#fans">Fan zone</a></div><div id="hotd"></div></div>
+ <div class="card s12"><div class="ch"><h3 id="hotdt">On this day</h3><span class="sub" id="hotdd"></span><a href="#fans">Fan zone</a></div><div id="hotd"></div></div>
  <div class="card s12 inst"><div class="ch"><h3>Put LS11 Lowdown on your home screen</h3></div><p class="sub" style="margin:0">In Chrome, tap the ⋮ menu, then <b>Add to Home screen</b>. It then opens from its own icon like any other app.</p></div>
 </div>
 </section>
@@ -240,7 +240,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <div id="fpp" hidden><div class="card"><div class="ch"><h3>Podcasts</h3></div><div id="pods"></div></div></div>
 <div id="fpf" hidden><div class="card"><div class="ch"><h3>Follow the club</h3></div><div id="soc"></div></div></div>
 <div id="fph" hidden><div class="grid">
- <div class="card s12"><div class="ch"><h3>On this day</h3><span class="sub" id="otdd"></span></div><div id="otd"></div></div>
+ <div class="card s12"><div class="ch"><h3 id="otdt">On this day</h3><span class="sub" id="otdd"></span></div><div id="otd"></div></div>
  <div class="card s12"><div class="ch"><h3>More from the Leeds calendar</h3><span class="sub">In date order</span></div><div id="hist"></div></div>
 </div></div>
 </section>
@@ -456,8 +456,11 @@ function render(){
  $('vg').innerHTML=(D.videos||[]).filter(v=>pass(vF,/^Leeds United (Official|Nightly)$/.test(v.ch))).map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)} · ${esc(short(v.date))}</span></a>`).join('')||'<p class="sub">No videos yet. They appear after the next refresh.</p>';
  $('nw').innerHTML=D.news.filter(x=>pass(nF,/^Leeds United\b|leedsunited/i.test(x.src||''))).map(x=>`<article class="n">${nimg(x)}<div><h3>${esc(x.t)}</h3>${x.s?`<p>${esc(x.s)}</p>`:''}<div class="src">${esc(short(x.date))} · <a href="${url(x.url)}">${esc(x.src)}</a></div></div></article>`).join('');
  matchCentre();academy();
- const O=otdList();$('otdd').textContent=O.today.length?'Today':'Closest anniversaries';
- $('hotd').innerHTML=(O.today.length?O.today:O.near.slice(0,1)).map(h=>otdRow(h,O.yr)).join('');
+ const O=otdList();const sd=x=>{const [m,d]=x[0].split('-').map(Number),n=new Date(),a=Date.UTC(2001,m-1,d),b=Date.UTC(2001,n.getMonth(),n.getDate());let k=Math.round((a-b)/864e5);if(k>182)k-=365;if(k<-182)k+=365;return k};
+ const rel=x=>{const k=sd(x);return k===0?'Today':k>0?`In ${k} day${k===1?'':'s'}`:`${-k} day${k===-1?'':'s'} ago`};
+ const tdy=O.today.length>0;$('otdt').textContent=tdy?'On this day':'Nearest anniversaries';$('hotdt').textContent=tdy?'On this day':'Nearest anniversary';
+ $('otdd').textContent=tdy?'Today':'Nothing today, the closest dates';$('hotdd').textContent=tdy?'Today':rel(O.near[0]);
+ $('hotd').innerHTML=(tdy?O.today:O.near.slice(0,1)).map(h=>otdRow(h,O.yr)).join('');
  $('otd').innerHTML=(O.today.length?O.today:O.near).map(h=>otdRow(h,O.yr)).join('');
  {const shown=new Set((O.today.length?O.today:O.near).map(x=>x[0]+x[1]));const mn=['January','February','March','April','May','June','July','August','September','October','November','December'];let last='';$('hist').innerHTML=[...(D.history||[])].filter(x=>!shown.has(x[0]+x[1])).sort((a,b)=>a[0].localeCompare(b[0])||a[1]-b[1]).map(x=>{const m=+x[0].slice(0,2);const hd=m!==last?`<div class="mon" style="margin:14px 0 4px">${mn[m-1]}</div>`:'';last=m;return hd+otdRow(x,O.yr)}).join('')}
  $('pods').innerHTML=(D.podcasts||[]).map(([n,d,u,im])=>`<div class="li pod" style="grid-template-columns:56px minmax(0,1fr) auto">${im?`<img class="pimg" src="${esc(im)}" alt="" loading="lazy">`:`<span class="pimg ph0">${esc(n.slice(0,1))}</span>`}<div><b>${esc(n)}</b><span class="sub">${esc(d)}</span></div><a class="lk" href="${url(u)}">Listen</a></div>`).join('');
