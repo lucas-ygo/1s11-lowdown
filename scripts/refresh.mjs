@@ -310,8 +310,17 @@ async function videos(d) {
       }
     } catch (e) { console.warn('youtube failed', e.message); }
   }
+  // drop YouTube Shorts: /shorts/<id> answers 200 for a Short and redirects for a normal video (results are remembered)
+  const known = d.shortsCheck = d.shortsCheck || {};
+  const live = new Set(all.map(v => v.id));
+  for (const k of Object.keys(known)) if (!live.has(k)) delete known[k];
   const seen = new Set(), per = {};
-  const items = all.sort((a, b) => b.ts - a.ts).filter(v => !seen.has(v.id) && seen.add(v.id) && (per[v.ch] = (per[v.ch] || 0) + 1) <= 3).slice(0, 36);
+  const cand = all.sort((a, b) => b.ts - a.ts).filter(v => !seen.has(v.id) && seen.add(v.id)).slice(0, 70);
+  for (const v of cand) {
+    if (v.id in known) continue;
+    try { const r = await fetch('https://www.youtube.com/shorts/' + v.id, { method: 'HEAD', redirect: 'manual', signal: AbortSignal.timeout(8000) }); known[v.id] = r.status === 200 ? 1 : 0; } catch (e) { /* unknown: keep */ }
+  }
+  const items = cand.filter(v => !known[v.id] && (per[v.ch] = (per[v.ch] || 0) + 1) <= 3).slice(0, 36);
   if (items.length >= 3) { d.videos = items.map(({ id, t, ch, date }) => ({ id, t, ch, date })); return 'videos ' + items.length; }
   return 'videos kept';
 }
