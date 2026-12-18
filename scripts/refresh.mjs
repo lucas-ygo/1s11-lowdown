@@ -300,6 +300,12 @@ async function videos(d) {
         const g = tag => (m[1].match(new RegExp(`<${tag}>([^<]*)</${tag}>`)) || [])[1] || '';
         const t = strip(g('title')), id = g('yt:videoId'), pub = g('published');
         if (!t || !id || /#shorts?\b/i.test(t)) continue;
+        // general football channels: keep only videos that mention Leeds, the manager or a current Leeds player
+        if (!c.leedsOnly) {
+          const txt = fold(t + ' ' + strip(g('media:description')));
+          const names = (d.squad || []).map(x => fold(x[1]).split(' ').slice(-1)[0]).filter(n => n.length > 4 && !['james', 'wilson', 'justin'].includes(n));
+          if (!/leeds|lufc|elland|farke|\bwhites\b/.test(txt) && !names.some(n => txt.includes(n))) continue;
+        }
         all.push({ id, t, ch: c.name, ts: +new Date(pub), date: pub.slice(0, 10) });
       }
     } catch (e) { console.warn('youtube failed', e.message); }

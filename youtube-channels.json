@@ -1,31 +1,38 @@
 [
  {
   "name": "Leeds United Official",
-  "id": "UCyQcJHDN4uYfPa1DHzKVSnw"
+  "id": "UCyQcJHDN4uYfPa1DHzKVSnw",
+  "leedsOnly": true
  },
  {
   "name": "The Leeds View",
-  "id": "UCcM2JpRYcUKjk65qc61m0HQ"
+  "id": "UCcM2JpRYcUKjk65qc61m0HQ",
+  "leedsOnly": true
  },
  {
   "name": "One Leeds",
-  "id": "UCHGF6qxdBcGrRVmVKKRX7aQ"
+  "id": "UCHGF6qxdBcGrRVmVKKRX7aQ",
+  "leedsOnly": true
  },
  {
   "name": "The Leeds Lens",
-  "id": "UCYCWdwV2isJK4MHUXD5TTOQ"
+  "id": "UCYCWdwV2isJK4MHUXD5TTOQ",
+  "leedsOnly": true
  },
  {
   "name": "Imagine Not Being Leeds",
-  "id": "UCAr0CXEnME8Fy2RvCGVdhSA"
+  "id": "UCAr0CXEnME8Fy2RvCGVdhSA",
+  "leedsOnly": true
  },
  {
   "name": "All Leeds TV",
-  "id": "UCIYzEKnNTdnuFxzWtfd-P2w"
+  "id": "UCIYzEKnNTdnuFxzWtfd-P2w",
+  "leedsOnly": true
  },
  {
   "name": "Kagey 1v1",
-  "id": "UC2bFQb1O3tnCtwpVvzv41Kg"
+  "id": "UC2bFQb1O3tnCtwpVvzv41Kg",
+  "leedsOnly": true
  },
  {
   "name": "Football Stories with Jack Sterling",
@@ -45,26 +52,32 @@
  },
  {
   "name": "Leeds Bros",
-  "id": "UCRQcgSGX63J1gWDMDnVW_zA"
+  "id": "UCRQcgSGX63J1gWDMDnVW_zA",
+  "leedsOnly": true
  },
  {
   "name": "LUFC Lewis",
-  "id": "UCRHkt-FUeYUG-ybo1Koh2WA"
+  "id": "UCRHkt-FUeYUG-ybo1Koh2WA",
+  "leedsOnly": true
  },
  {
   "name": "LeedsAllOver",
-  "id": "UCva4-IPKljSkKaWMwfWNElg"
+  "id": "UCva4-IPKljSkKaWMwfWNElg",
+  "leedsOnly": true
  },
  {
   "name": "All Stats Aren't We",
-  "id": "UCwa4_QFy6uCPVuLyTR4FbXw"
+  "id": "UCwa4_QFy6uCPVuLyTR4FbXw",
+  "leedsOnly": true
  },
  {
   "name": "LockyLeeds",
-  "id": "UC6gPEADFup5a5424hwqOWRg"
+  "id": "UC6gPEADFup5a5424hwqOWRg",
+  "leedsOnly": true
  },
  {
   "name": "The Square Ball",
-  "id": "UCOgpDEqq8slB7_y7SIKEUXw"
+  "id": "UCOgpDEqq8slB7_y7SIKEUXw",
+  "leedsOnly": true
  }
 ]
