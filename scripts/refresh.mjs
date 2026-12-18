@@ -106,18 +106,28 @@ async function buildPreview(d, m, sc) {
   if (top) M.oppKey = `${top.player.name} is their top scorer with ${top.goals} league goal${top.goals === 1 ? '' : 's'}${top.assists ? ' and ' + top.assists + ' assist' + (top.assists === 1 ? '' : 's') : ''}.`;
   const inj = fplInjuries(opp);
   if (inj) M.oppOut = inj.map(p => [p.full, p.issue + (p.ret ? ', ' + p.ret.charAt(0).toLowerCase() + p.ret.slice(1) : ''), p.s]);
-  // meetings this season and last (free tier keeps old seasons)
+  // every Premier League meeting since 2001, from ESPN's season schedules (old seasons are cached in the data file)
   try {
-    const h = [];
-    for (const yr of [new Date().getUTCMonth() >= 6 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1, (new Date().getUTCMonth() >= 6 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1) - 1]) {
-      const mm = yr === (m.filters?.season ? +m.filters.season : 0) ? m : await api(`/teams/${LEEDS_ID}/matches?season=${yr}&competitions=PL`);
-      for (const x of mm.matches.filter(x => x.status === 'FINISHED' && (x.homeTeam.id === oppT.id || x.awayTeam.id === oppT.id)).sort((a, b) => b.utcDate.localeCompare(a.utcDate))) {
-        const lh = club(x.homeTeam.name) === 'Leeds United', lf = lh ? x.score.fullTime.home : x.score.fullTime.away, la = lh ? x.score.fullTime.away : x.score.fullTime.home;
-        h.push(`${lh ? 'Leeds' : opp} ${lh ? lf : la}-${lh ? la : lf} ${lh ? opp : 'Leeds'} (${new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', month: 'short', year: 'numeric' }).format(new Date(x.utcDate))}, ${lf > la ? 'Leeds won' : lf < la ? opp + ' won' : 'draw'})`);
-      }
+    const hist = d.plHistory = d.plHistory || { seasons: {} };
+    const cur = new Date().getUTCMonth() >= 6 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1;
+    for (const yr of [cur, cur - 1, 2022, 2021, 2020, 2003, 2002, 2001]) {
+      if (hist.seasons[yr] && yr < cur - 1) continue;
+      try {
+        const sc = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/357/schedule?season=${yr}`)).json();
+        hist.seasons[yr] = (sc.events || []).filter(e => /FULL_TIME/.test(e.competitions?.[0]?.status?.type?.name || '')).map(e => {
+          const c = e.competitions[0].competitors, L = c.find(x => String(x.team.id) === '357'), O = c.find(x => String(x.team.id) !== '357');
+          const sv = x => +(x.score?.displayValue ?? x.score?.value ?? x.score);
+          return { d: e.date.slice(0, 10), opp: O.team.displayName, ha: L.homeAway === 'home' ? 'H' : 'A', f: sv(L), a: sv(O) };
+        });
+      } catch (e) { /* keep what we have */ }
     }
-    if (h.length) M.h2h = ['Recent Premier League meetings: ' + h.slice(0, 4).join('; ') + '.'];
-  } catch (e) { /* keep */ }
+    const nz = n => fold(n).replace(/\b(afc|fc|and)\b/g, '').replace(/&/g, '').replace(/\s+/g, ' ').trim();
+    const list = Object.values(hist.seasons).flat().filter(x => nz(x.opp) === nz(opp) || nz(x.opp).includes(nz(opp)) || nz(opp).includes(nz(x.opp))).sort((x, y) => y.d.localeCompare(x.d));
+    if (list.length) {
+      M.h2hList = list.slice(0, 10).map(x => ({ d: x.d, ha: x.ha, f: x.f, a: x.a }));
+      M.h2hTally = { w: list.filter(x => x.f > x.a).length, d: list.filter(x => x.f === x.a).length, l: list.filter(x => x.f < x.a).length, n: list.length };
+    }
+  } catch (e) { console.warn('h2h failed', e.message); }
   // referee, if ESPN has named one yet
   try {
     const sch = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/357/schedule')).json();
@@ -473,6 +483,8 @@ async function playerStats(d) {
     if (!key) { if (cur.apps == null) Object.assign(cur, { apps: 0, starts: 0, mins: 0, g: 0, a: 0, y: 0, r: 0 }); continue; }
     const { pos, ...v } = tot[key]; Object.assign(cur, v); n++;
   }
+  // assists: ESPN credits them per match, which is more complete than the football-data.org leaderboard
+  d.assists = Object.entries(d.players).filter(([, v]) => v.a > 0).sort((x, y) => y[1].a - x[1].a || x[0].localeCompare(y[0])).map(([k, v]) => [k, v.a]);
   d.playersSrc = ['ESPN match data (league games only)', 'https://www.espn.com/soccer/team/_/id/357/leeds-united'];
   return 'player stats ' + n;
 }
