@@ -166,12 +166,59 @@ async function videos(d) {
   return 'videos kept';
 }
 
+// Women's Division One North (FA Women's National League site) and U21 Premier League 2 (Crystal Palace's club site) tables.
+// Both are plain server-rendered HTML. If a page changes shape or returns too few rows, the previous table is kept.
+const ord = n => n + (['th', 'st', 'nd', 'rd'][(n % 100 - 20) % 10] || ['th', 'st', 'nd', 'rd'][n % 100] || 'th');
+async function page(url) {
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LS11-Lowdown/1.0)' } });
+  if (!r.ok) throw new Error(url + ' ' + r.status);
+  return r.text();
+}
+async function academyTables(d) {
+  const out = [], stamp = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', day: 'numeric', month: 'short', year: 'numeric' }).format(new Date());
+  try {
+    const h = await page('https://wnl.thefa.com/overview/division-1-north');
+    const rows = [];
+    for (const m of h.matchAll(/<tr class="league-division-table__row">([\s\S]*?)<\/tr>/g)) {
+      const cell = k => { const x = m[1].match(new RegExp('data-column="' + k + '"[^>]*>([\\s\\S]*?)</(?:td|th)>')); return x ? x[1] : ''; };
+      const name = strip((cell('Team').match(/title="([^"]+)"/) || [])[1] || '');
+      const form = [...cell('Form').matchAll(/>([WDL])<\/b/g)].map(x => x[1]).join('');
+      const n = k => parseInt(strip(cell(k)).replace('+', ''), 10);
+      if (name && [n('GP'), n('GD'), n('P')].every(Number.isFinite)) rows.push({ row: [name === 'Chester Le Street Town' ? 'Chester-le-Street Town' : name, n('GP'), n('GD'), n('P')], form });
+    }
+    if (rows.length >= 8 && d.women) {
+      d.women.table = rows.map(r => r.row); d.women.tableDate = 'Updated ' + stamp;
+      const i = rows.findIndex(r => r.row[0] === 'Leeds United');
+      if (i >= 0) Object.assign(d.women, { pos: ord(i + 1), pts: rows[i].row[3], pl: rows[i].row[1] }, rows[i].form ? { form: rows[i].form.slice(-5) } : {});
+      out.push('women table');
+    }
+  } catch (e) { console.warn('women table failed', e.message); }
+  try {
+    const h = await page('https://www.cpfc.co.uk/matches/tables/under-21/premier-league-2-division-1/2026-27/');
+    const t = unesc(h.replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<img[^>]*>/g, '').replace(/<[^>]+>/g, '|')).replace(/\|\s*/g, '|').replace(/\|+/g, '|');
+    const rows = [];
+    for (const m of t.matchAll(/\|(\d{1,2})\|([^|]+)\|\2\|(\d+)\|(\d+)\|(\d+)\|(\d+)\|(\d+)\|(\d+)\|([+-]?\d+)\|(\d+)(?=\|)/g)) {
+      const nm = m[2].replace(/ and /g, ' & ').replace(/^Birmingham U21$/, 'Birmingham City U21');
+      const [p, w, dr, l, gf, ga, pt] = [3, 4, 5, 6, 7, 8, 10].map(i => +m[i]);
+      rows.push([nm, p, gf - ga, w, dr, l, gf, ga, pt]);
+    }
+    if (rows.length >= 20 && d.u21) {
+      d.u21.table = rows; d.u21.tableDate = 'Updated ' + stamp;
+      const i = rows.findIndex(r => r[0] === 'Leeds United U21');
+      if (i >= 0) Object.assign(d.u21, { pos: ord(i + 1), pts: rows[i][8], pl: rows[i][1] });
+      out.push('u21 table');
+    }
+  } catch (e) { console.warn('u21 table failed', e.message); }
+  return out.length ? out.join(', ') : 'academy tables kept';
+}
+
 const d = JSON.parse(await readFile(FILE, 'utf8'));
 const log = [];
 if (KEY) { try { log.push(...await football(d)); } catch (e) { console.error('football-data failed:', e.message); process.exitCode = 0; } }
 else console.warn('No FOOTBALL_DATA_KEY set: skipping fixtures, results and table.');
 log.push(await news(d));
 log.push(await videos(d));
+log.push(await academyTables(d));
 const out = JSON.stringify(d, null, 1);
 await writeFile(FILE, out);
 console.log('refreshed:', log.join(', '));
