@@ -67,6 +67,14 @@ async function buildSquad(d) {
     if (a.citizenship) { d.players = d.players || {}; const k = keep(a.displayName); d.players[k] = d.players[k] || {}; if (!d.players[k].nat) d.players[k].nat = a.citizenship === 'USA' ? 'United States' : a.citizenship; }
   }
   for (const f of fp) if (!used.has(f.id) && f.status !== 'u') out.push(['', keep(f.web_name.includes(' ') ? f.web_name : f.first_name + ' ' + f.second_name), ({ 1: 'GK', 2: 'DF', 3: 'MF', 4: 'FW' })[f.element_type]]);
+  // departures the Premier League feed knows about but our list doesn't yet
+  d.tout = d.tout || [];
+  for (const f of fp.filter(f => f.status === 'u')) {
+    const m = (f.news || '').match(/joined (.+?) (on loan|permanently)/i); if (!m) continue;
+    const nm = f.web_name.includes(' ') ? f.web_name : f.first_name + ' ' + f.second_name;
+    if (d.tout.some(x => fold(x[0]).split(' ').pop() === fold(nm).split(' ').pop())) continue;
+    d.tout.push([nm.replace(/^Wilfried Gnonto$/, 'Wilfried Gnonto'), m[1].replace(/^ACF /, '').replace(/ SV$/, ''), /loan/i.test(m[2]) ? 'Loan' : 'Undisclosed']);
+  }
   if (out.length < 18) return 'squad kept';
   out.sort((a, b) => order[a[2]] - order[b[2]] || (+a[0] || 999) - (+b[0] || 999));
   d.squad = out;
