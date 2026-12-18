@@ -233,7 +233,8 @@ async function feed(url, defSrc) {
     const date = new Date(strip(g('pubDate')));
     let s = strip(g('description'));
     if (s === t || s.startsWith(t) || t.startsWith(s) || s.startsWith(t.slice(0, 30)) || /^https?:/.test(s) || s.length < 25) s = '';
-    return { t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
+    const im = (b.match(/<media:(?:thumbnail|content)[^>]*url="([^"]+)"/) || b.match(/<enclosure[^>]*type="image[^"]*"[^>]*url="([^"]+)"/) || b.match(/<enclosure[^>]*url="([^"]+\.(?:jpg|jpeg|png|webp)[^"]*)"/) || [])[1] || '';
+    return { img: /^https:\/\//.test(unesc(im)) ? unesc(im) : '', t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
   }).filter(i => i.t && /^https:\/\//.test(i.url));
 }
 async function news(d) {
@@ -245,7 +246,16 @@ async function news(d) {
   for (const [u, s] of feeds) { try { items.push(...await feed(u, s)); } catch (e) { console.warn('feed failed', e.message); } }
   const seen = new Set();
   items = items.sort((a, b) => b.ts - a.ts).filter(i => { const k = fold(i.t).slice(0, 50); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 12);
-  if (items.length >= 3) { d.news = items.map(({ t, s, date, src, url }) => ({ t, s, date, src, url })); return 'news ' + items.length; }
+  // official club stories: read the cover image (and the direct link) from the club's own article page
+  for (const i of items.filter(i => i.src === 'Leeds United' && !i.img)) {
+    try {
+      const slug = fold(i.t).replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const h = await page('https://www.leedsunited.com/en/news/' + slug);
+      const m = h.match(/property="og:image"\s+content="([^"]+)"/) || h.match(/content="([^"]+)"\s+property="og:image"/);
+      if (m) { i.img = unesc(m[1]); i.url = 'https://www.leedsunited.com/en/news/' + slug; }
+    } catch (e) { /* no image */ }
+  }
+  if (items.length >= 3) { d.news = items.map(({ t, s, date, src, url, img }) => ({ t, s, date, src, url, ...(img ? { img } : {}) })); return 'news ' + items.length; }
   return 'news kept';
 }
 
