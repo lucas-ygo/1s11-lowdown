@@ -300,7 +300,7 @@ async function videos(d) {
     } catch (e) { console.warn('youtube failed', e.message); }
   }
   const seen = new Set(), per = {};
-  const items = all.sort((a, b) => b.ts - a.ts).filter(v => !seen.has(v.id) && seen.add(v.id) && (per[v.ch] = (per[v.ch] || 0) + 1) <= 5).slice(0, 18);
+  const items = all.sort((a, b) => b.ts - a.ts).filter(v => !seen.has(v.id) && seen.add(v.id) && (per[v.ch] = (per[v.ch] || 0) + 1) <= 3).slice(0, 36);
   if (items.length >= 3) { d.videos = items.map(({ id, t, ch, date }) => ({ id, t, ch, date })); return 'videos ' + items.length; }
   return 'videos kept';
 }
