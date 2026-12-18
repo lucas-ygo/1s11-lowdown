@@ -2371,32 +2371,38 @@
   [
    "The Square Ball",
    "Award-winning fan podcast from the team behind the fanzine.",
-   "https://podcasts.apple.com/podcast/id349091786"
+   "https://podcasts.apple.com/podcast/id349091786",
+   "podcasts/the-square-ball.jpg"
   ],
   [
    "Inside Elland Road",
    "The Yorkshire Evening Post's Leeds podcast.",
-   "https://podcasters.spotify.com/pod/show/inside-elland-road/"
+   "https://podcasters.spotify.com/pod/show/inside-elland-road/",
+   "podcasts/inside-elland-road.jpg"
   ],
   [
    "Don't Go To Bed Just Yet",
    "Analysis with Jonny Buchan, Adam Pope and Simon Rix, born on BBC Radio Leeds.",
-   "https://podcasts.apple.com/gb/podcast/dont-go-to-bed-just-yet-leeds-united/id1647544934"
+   "https://podcasts.apple.com/gb/podcast/dont-go-to-bed-just-yet-leeds-united/id1647544934",
+   "podcasts/don-t-go-to-bed-just-yet.jpg"
   ],
   [
    "Leeds, That!",
    "Independent fan show recorded after every game since 2016.",
-   "https://leedsthat.com/"
+   "https://leedsthat.com/",
+   "podcasts/leeds-that.jpg"
   ],
   [
    "The Roaring Peacock",
    "News, results, tactics and a weekly news roundup.",
-   "https://the-roaring-peacock.castos.com/"
+   "https://the-roaring-peacock.castos.com/",
+   "podcasts/the-roaring-peacock.jpg"
   ],
   [
    "The Damned United Podcast",
    "Weekly fan chat, match reaction and transfer talk.",
-   "https://podcasts.apple.com/gb/podcast/the-damned-united-podcast/id1701101887"
+   "https://podcasts.apple.com/gb/podcast/the-damned-united-podcast/id1701101887",
+   "podcasts/the-damned-united-podcast.jpg"
   ]
  ],
  "social": [
