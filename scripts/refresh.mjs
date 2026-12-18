@@ -112,11 +112,11 @@ async function feed(url, defSrc) {
   const xml = await r.text();
   return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
     const b = m[1], g = tag => (b.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)) || [])[1] || '';
-    let t = strip(g('title')), src = (strip(g('source')) || defSrc).split(' | ')[0];
-    if (src && t.endsWith(' - ' + src)) t = t.slice(0, -(src.length + 3));
+    let t = strip(g('title')); const full = strip(g('source')) || defSrc, src = full.split(' | ')[0];
+    if (full && t.endsWith(' - ' + full)) t = t.slice(0, -(full.length + 3));
     const date = new Date(strip(g('pubDate')));
     let s = strip(g('description'));
-    if (s === t || s.startsWith(t) || t.startsWith(s) || /^https?:/.test(s) || s.length < 25) s = '';
+    if (s === t || s.startsWith(t) || t.startsWith(s) || s.startsWith(t.slice(0, 30)) || /^https?:/.test(s) || s.length < 25) s = '';
     return { t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
   }).filter(i => i.t && /^https:\/\//.test(i.url));
 }
