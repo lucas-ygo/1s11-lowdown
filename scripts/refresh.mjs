@@ -276,6 +276,32 @@ async function womenMatches(d) {
   W.note = pp.join(' ');
   return 'women matches ' + (results.length + fixtures.length);
 }
+
+// U21 fixtures and results, read from the club's own U21 pages (server-rendered HTML).
+async function u21Matches(d) {
+  const flat = async u => unesc((await page(u)).replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<img[^>]*>/g, '').replace(/<[^>]+>/g, '|')).replace(/\s+/g, ' ').replace(/\|\s*/g, '|').replace(/\|+/g, '|');
+  const MON = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
+  const dt = (day, mon, yr) => `${yr}-${String(MON[mon]).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  const nm = n => /U21$/.test(n) || /^(Fleetwood|Hartlepool|Oldham|Barnsley)/.test(n) ? n : n + ' U21';
+  const yr = (new Date().getUTCMonth() >= 6 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1);
+  const rt = await flat(`https://www.leedsunited.com/en/matches/u21s-team/results/english-premier-league-2/${yr}${yr + 1}-premier-league-2`);
+  const results = [];
+  for (const m of rt.matchAll(/\|([HA])\|(\d+)\|([^|]+)\|(\d+)\|([^|]+)\|(?:HT\|\d+\|-\|\d+\|)?[^|]*\|([^|]+)\|\d{2}:\d{2}\|\/\|(\d+)(?:st|nd|rd|th) (\w{3}) (\d{4})\|/g)) {
+    const home = m[1] === 'H', hs = +m[2], as = +m[4];
+    results.push({ d: dt(m[7], m[8], m[9]), opp: nm(home ? m[5] : m[3]), ha: m[1], f: home ? hs : as, a: home ? as : hs, comp: m[6] });
+  }
+  const ft = await flat('https://www.leedsunited.com/en/matches/u21s-team/fixtures');
+  const fixtures = [];
+  for (const m of ft.matchAll(/\|(?:Home|Away)\|([HA])\|([^|]+)\|[^|]+\|([^|]+)\|(\d{2}:\d{2})\|\/\|(\d+)(?:st|nd|rd|th) (\w{3}) (\d{4})\|/g)) fixtures.push({ d: `${dt(m[5], m[6], m[7])} ${m[4]}`, opp: nm(m[2]), ha: m[1], comp: m[3] });
+  if (!results.length && !fixtures.length) throw new Error('nothing parsed');
+  const U = d.u21, keep = new Map((U.results || []).map(r => [r.d + r.opp.replace(/ U21$/, ''), r]));
+  for (const r of results) keep.set(r.d + r.opp.replace(/ U21$/, ''), r);
+  U.results = [...keep.values()].sort((x, y) => y.d.localeCompare(x.d)).slice(0, 10);
+  if (fixtures.length) U.fixtures = fixtures;
+  U.src = ['Leeds United', 'https://www.leedsunited.com/en/matches/u21s-team/fixtures'];
+  return 'u21 matches ' + (results.length + fixtures.length);
+}
+
 async function academyTables(d) {
   const out = [], stamp = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', day: 'numeric', month: 'short', year: 'numeric' }).format(new Date());
   try {
@@ -376,6 +402,7 @@ log.push(await news(d));
 log.push(await videos(d));
 log.push(await academyTables(d));
 try { log.push(await womenMatches(d)); } catch (e) { console.warn('women matches failed', e.message); }
+try { log.push(await u21Matches(d)); } catch (e) { console.warn('u21 matches failed', e.message); }
 try { log.push(await playerStats(d)); } catch (e) { console.warn('player stats failed', e.message); }
 const out = JSON.stringify(d, null, 1);
 await writeFile(FILE, out);

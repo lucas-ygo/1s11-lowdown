@@ -1735,12 +1735,52 @@
     "f": 1,
     "a": 3,
     "comp": "National League Cup"
+   },
+   {
+    "d": "2026-10-18",
+    "opp": "Crystal Palace U21",
+    "ha": "H",
+    "f": 1,
+    "a": 4,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-09-19",
+    "opp": "Newcastle United U21",
+    "ha": "H",
+    "f": 2,
+    "a": 0,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-09-13",
+    "opp": "Middlesbrough U21",
+    "ha": "A",
+    "f": 4,
+    "a": 4,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-08-30",
+    "opp": "Liverpool U21",
+    "ha": "A",
+    "f": 1,
+    "a": 2,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-08-23",
+    "opp": "West Brom U21",
+    "ha": "H",
+    "f": 4,
+    "a": 3,
+    "comp": "Premier League 2"
    }
   ],
   "fixtures": [
    {
     "d": "2026-12-18 19:00",
-    "opp": "West Ham United U21",
+    "opp": "West Ham U21",
     "ha": "A",
     "comp": "Premier League 2"
    },
@@ -1767,12 +1807,54 @@
     "opp": "Manchester City U21",
     "ha": "H",
     "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-02-15 19:00",
+    "opp": "Derby County U21",
+    "ha": "A",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-02-22 19:00",
+    "opp": "Burnley U21",
+    "ha": "H",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-02-26 19:00",
+    "opp": "Birmingham City U21",
+    "ha": "A",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-03-08 19:00",
+    "opp": "Ipswich Town U21",
+    "ha": "H",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-03-12 19:00",
+    "opp": "Arsenal U21",
+    "ha": "A",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-03-22 19:00",
+    "opp": "Sunderland U21",
+    "ha": "H",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-04-02 18:00",
+    "opp": "Aston Villa U21",
+    "ha": "A",
+    "comp": "Premier League 2"
    }
   ],
   "note": "",
   "src": [
-   "Crystal Palace FC league table",
-   "https://www.cpfc.co.uk/matches/tables/under-21/premier-league-2-division-1/2026-27/"
+   "Leeds United",
+   "https://www.leedsunited.com/en/matches/u21s-team/fixtures"
   ],
   "table": [
    [
