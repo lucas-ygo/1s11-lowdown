@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{var t=localStorage.getItem('ls11-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="theme-color" content="#0F2557">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="icons/favicon.svg"><link rel="icon" type="image/png" href="icons/icon-192.png">
@@ -29,12 +30,12 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stro
 @media(min-width:761px){.acl{display:flex;flex-direction:column;gap:16px;align-self:start}}
 @media(max-width:760px){.acl{display:contents}.acl>.card{grid-column:1/-1}.acl>.card:first-child{order:1}.acl>.tbc{order:3}.grid>.s8{order:2}}
 .pimg{width:56px;height:56px;border-radius:12px;object-fit:cover;background:#0F2557}.ph0{display:grid;place-items:center;color:#FFCD00;font:800 22px 'Barlow Condensed'}
-@media(min-width:761px){.wrap{max-width:1080px}.bar .wrap{justify-content:center;position:relative}.bar .upd{position:absolute;right:20px}.tabs .wrap{justify-content:center}.ph{flex-direction:column;align-items:center;text-align:center;gap:14px}.ph>div:first-child{width:100%;text-align:center}.ph p{margin-left:auto;margin-right:auto}#nf,#vf{display:flex!important;margin:0 auto 14px!important;width:fit-content}.ph .seg{margin:0 auto}.card .ch{align-items:center}}
+@media(min-width:761px){.wrap{max-width:1080px}.bar .wrap{justify-content:center;position:relative}.bar .upd{position:absolute;right:68px}.bar .thm{position:absolute;right:20px}.tabs .wrap{justify-content:center}.ph{flex-direction:column;align-items:center;text-align:center;gap:14px}.ph>div:first-child{width:100%;text-align:center}.ph p{margin-left:auto;margin-right:auto}#nf,#vf{display:flex!important;margin:0 auto 14px!important;width:fit-content}.ph .seg{margin:0 auto}.card .ch{align-items:center}}
 .article.n,article.n{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start}.nth{display:block;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#0F2557}.nth img{width:100%;height:100%;object-fit:cover;display:block}.nph{display:grid;place-items:center;width:100%;height:100%}.nph img{width:46px!important;height:46px!important;opacity:.9;border-radius:10px}@media(max-width:520px){article.n{grid-template-columns:96px minmax(0,1fr)}}
 .hn .nth{aspect-ratio:4/3}.hn .nph img{width:32px!important;height:32px!important}
 .brand{font:800 22px "Barlow Condensed";letter-spacing:.6px}
 .brand small{display:block;font:500 11.5px Inter;color:#9fb1d8;letter-spacing:0}
-.upd{margin-left:auto;font-size:12.5px;color:#9fb1d8;text-align:right}
+.thm{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:10px;width:36px;height:36px;font-size:18px;cursor:pointer;flex:none}.thm:hover{background:rgba(255,255,255,.22)}.upd{margin-left:auto;font-size:12.5px;color:#9fb1d8;text-align:right}
 .tabs{background:var(--navy);position:sticky;top:0;z-index:20;border-top:1px solid rgba(255,255,255,.08)}
 .tabs .wrap{display:flex;gap:2px}
 .tabs a{display:flex;align-items:center;color:#b8c6e4;text-decoration:none;padding:0 14px;height:48px;font:600 14px Inter;border-bottom:3px solid transparent}
@@ -97,7 +98,7 @@ section{display:none}section.on{display:block}
 .m .t.us{font-weight:700}
 .m .sc{font:800 22px "Barlow Condensed";min-width:64px;text-align:center;background:var(--soft);border-radius:8px;padding:4px 10px;font-variant-numeric:tabular-nums}
 .m .ko{font:700 18px "Barlow Condensed";min-width:64px;text-align:center;color:var(--acc)}
-.m .d .vn{display:none}.m .x{text-align:right;font-size:12px;color:var(--mute)}
+.fd{display:block;font-size:11.5px;margin-top:3px}.fd i{font-style:normal;font-weight:700;margin-left:2px}.fW{color:var(--win)}.fL{color:var(--loss)}.fD{color:var(--mute)}.fd.hard{color:var(--loss)}.fd.easy{color:var(--win)}.cal{display:block;font-size:11.5px;margin-top:3px;color:var(--acc);text-decoration:none;font-weight:600}.allcal{display:block;width:fit-content;margin:0 auto 14px;font:600 13px Inter;color:var(--acc)}.mx{display:none}.m .d .vn{display:none}.m .x{text-align:right;font-size:12px;color:var(--mute)}
 .pill{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;font:800 13px "Barlow Condensed";color:#fff}
 .pill.W{background:var(--win)}.pill.D{background:var(--draw)}.pill.L{background:var(--loss)}
 .note{color:var(--mute);font-size:12.5px;grid-column:2/5;margin-top:-4px;text-align:center}
@@ -155,7 +156,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
  .upd{font-size:11.5px}
  .m{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);padding:10px 12px;row-gap:8px}
  .m .d{grid-column:1/4;display:flex;justify-content:space-between;gap:8px}.m .d b{display:inline;font-size:12.5px}
- .m .x{display:none}.m .d .vn{display:block}.note{grid-column:1/4;margin:0}.ev{grid-column:1/4;margin:0;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr)}
+ .m .x{display:none}.m .d .vn{display:block}.mx{display:flex;grid-column:1/4;justify-content:space-between;align-items:center}.mx .fd,.mx .cal{margin-top:0;display:inline}.note{grid-column:1/4;margin:0}.ev{grid-column:1/4;margin:0;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr)}
  .m .t{font-size:13.5px;gap:8px}
  .hb{grid-template-columns:minmax(0,120px) minmax(0,1fr) 24px}
  .inst{display:block}
@@ -180,7 +181,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <div class="bar"><div class="wrap">
 <img src="icons/logo-mark.png" width="40" height="40" alt="" style="border-radius:10px;flex:none">
 <div class="brand"><img src="icons/wordmark.svg" alt="LS11 Lowdown" style="height:24px;width:auto;display:block"><small>Unofficial Leeds United fan app</small></div>
-<div class="upd" id="upd"></div>
+<div class="upd" id="upd"></div><button type="button" id="thm" class="thm" aria-label="Change theme" title="Theme: auto, light or dark">◐</button>
 </div></div>
 <nav class="tabs" aria-label="Sections"><div class="wrap" id="tabs"></div></nav>
 
@@ -252,6 +253,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <div class="ph"><div><h2>Matches</h2><p>UK kick-off times. TV picks can move them.</p></div>
 <div class="seg" role="group" aria-label="Show"><button type="button" id="bf" aria-pressed="true">Fixtures</button><button type="button" id="br" aria-pressed="false">Results</button></div></div>
 <div class="seg" id="mf" role="group" aria-label="Competition" style="margin:0 auto 14px;display:flex;width:fit-content;max-width:100%;flex-wrap:wrap"></div>
+<a class="allcal" id="acal" href="#" download="leeds-fixtures.ics" hidden>＋ Add all fixtures to calendar</a>
 <div id="ml"></div>
 </section>
 
@@ -383,12 +385,17 @@ function evs(x){const side=s=>{const m=new Map();for(const [w,ty,pl,mn] of x.ev)
  return [...m].map(([k,v])=>{const [nm,ty]=k.split('|');return `<div>${ty==='red'?'<i class="rc" title="Red card"></i>':''}${esc(nm)} ${esc(v.join(', '))}${ty==='pen'?' (pen)':ty==='og'?' (og)':ty==='mp'?' (missed pen)':''}</div>`}).join('')};
  const L=side('L'),O=side('O');const H=x.ha==='H'?L:O,A=x.ha==='H'?O:L;
  return `<div class="ev"><div class="eh">${H}</div><div></div><div>${A}</div></div>`}
+const posOf=n=>D.table.findIndex(r=>r[0]===n||r[0]===(n==='AFC Bournemouth'?'Bournemouth':n==='Brighton & Hove Albion'?'Brighton':n))+1;
+const ordn=n=>n+(['th','st','nd','rd'][(n%100-20)%10]||['th','st','nd','rd'][n%100]||'th');
+const icsTxt=l=>'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//LS11 Lowdown//EN\r\n'+l.map(x=>{const s=uk(x.d),z=t=>t.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');const ve=x.ha==='H'?'Elland Road':(GROUND[x.opp]||'Away');return `BEGIN:VEVENT\r\nUID:${x.d.replace(/\W/g,'')}-${slug(x.opp)}@ls11-lowdown\r\nDTSTAMP:${z(new Date())}\r\nDTSTART:${z(s)}\r\nDTEND:${z(new Date(s.getTime()+2*3600e3))}\r\nSUMMARY:${x.ha==='H'?'Leeds United v '+x.opp:x.opp+' v Leeds United'}\r\nLOCATION:${ve}\r\nDESCRIPTION:${x.comp}. Kick-off time may change.\r\nEND:VEVENT\r\n`}).join('')+'END:VCALENDAR\r\n';
+const calHref=l=>'data:text/calendar;charset=utf-8,'+encodeURIComponent(icsTxt(l));
+function fdiff(x){if(acad)return '';const p=posOf(x.opp);if(!p)return '';const f=(D.forms||{})[x.opp==='AFC Bournemouth'?'Bournemouth':x.opp==='Brighton & Hove Albion'?'Brighton':x.opp]||'';const c=p<=6?'hard':p>=15?'easy':'mid';return `<span class="fd ${c}" title="Their league position and last five results">${ordn(p)}${f?' · '+[...f].map(r=>`<i class="f${r}">${r}</i>`).join(''):''}</span>`}
 function row(x,isRes){const dt=isRes?uk(x.d.slice(0,10)+' 12:00'):uk(x.d);const H=x.ha==='H'?LEEDS:x.opp,A=x.ha==='H'?x.opp:LEEDS;
  const mid=isRes?`<span class="sc">${esc(score(x))}</span>`:`<span class="ko">${esc(fmt(dt,{hour:'2-digit',minute:'2-digit'}))}</span>`;
  const right=isRes?`<span class="pill ${res(x)}" title="${{W:'Win',D:'Draw',L:'Loss'}[res(x)]}">${res(x)}</span>`:(acad?(x.ha==='H'?'Home':'Away'):(x.ha==='H'?'Elland Road':(GROUND[x.opp]||'Away')));
  return `<div class="m"><div class="d"><b>${esc(fmt(dt,{weekday:'short',day:'numeric',month:'short'}))}</b><span>${esc(x.comp)}</span><span class="vn">${esc(acad?(x.ha==='H'?'Home':'Away'):(x.ha==='H'?'Elland Road':(GROUND[x.opp]||'Away')))}</span></div>
  <div class="t h ${H===LEEDS?'us':''}">${esc(H)}${badge(H)}</div>${mid}<div class="t ${A===LEEDS?'us':''}">${badge(A)}${esc(A)}</div>
- <div class="x">${right}</div>${isRes&&x.ev&&x.ev.length?evs(x):''}</div>`}
+ <div class="x">${right}${isRes?'':fdiff(x)}${isRes||acad?'':`<a class="cal" href="${calHref([x])}" download="leeds-${slug(x.opp)}.ics" title="Add to calendar">＋ Calendar</a>`}</div>${isRes||acad?'':`<div class="mx">${fdiff(x)}<a class="cal" href="${calHref([x])}" download="leeds-${slug(x.opp)}.ics">＋ Calendar</a></div>`}${isRes&&x.ev&&x.ev.length?evs(x):''}</div>`}
 let cF='all';const cg=c=>String(c).replace(/ (R\d+|Round \d+|QF|SF|Final)$/i,'');
 function matches(){const now=Date.now();let html='',m='';
  let list=showRes?[...D.results].sort((a,b)=>b.d.localeCompare(a.d)):D.fixtures.filter(f=>uk(f.d).getTime()+2*3600e3>now);
@@ -396,10 +403,12 @@ function matches(){const now=Date.now();let html='',m='';
  $('mf').hidden=comps.length<2;$('mf').innerHTML=['all',...comps].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cF}">${c==='all'?'All':esc(c)}</button>`).join('');
  if(cF!=='all')list=list.filter(x=>cg(x.comp)===cF);
  for(const x of list){const mm=fmt(uk(x.d.slice(0,10)+' 12:00'),{month:'long',year:'numeric'});if(mm!==m){if(m)html+='</div>';html+=`<div class="mon">${esc(mm)}</div><div class="ml">`;m=mm}html+=row(x,showRes)}
+ {const ac=$('acal');ac.hidden=showRes||!list.length;if(!ac.hidden)ac.href=calHref(list)}
  $('ml').innerHTML=html?html+'</div>':'<p class="sub">Nothing to show.</p>'}
 
 let timer;
 const nimg=x=>`<a class="nth" href="${url(x.url)}" tabindex="-1" aria-hidden="true">${x.img?`<img src="${esc(x.img.replace(/^(https:\/\/images\.ctfassets\.net\/[^?]+).*$/,'$1?w=480&fm=jpg&q=70'))}" alt="" loading="lazy">`:`<span class="nph"><img src="icons/logo-mark.png" alt=""></span>`}</a>`;
+{const th=$('thm'),R=document.documentElement,cyc=['auto','light','dark'],ic={auto:'◐',light:'☀',dark:'☾'};let cur=(()=>{try{return localStorage.getItem('ls11-theme')||'auto'}catch(e){return 'auto'}})();const ap=()=>{if(cur==='auto')delete R.dataset.theme;else R.dataset.theme=cur;th.textContent=ic[cur];th.title='Theme: '+cur};ap();th.addEventListener('click',()=>{cur=cyc[(cyc.indexOf(cur)+1)%3];try{cur==='auto'?localStorage.removeItem('ls11-theme'):localStorage.setItem('ls11-theme',cur)}catch(e){}ap()})}
 let vF='all',nF='all';
 function render(){
  $('upd').textContent='Updated '+fmt(uk(D.updated+' 12:00'),{day:'numeric',month:'short'});
@@ -439,8 +448,8 @@ function render(){
  const bars=a=>{const mx=Math.max(...a.map(x=>x[1]),1);return a.map(([nm,v])=>`<div class="hb"><a class="plink" href="#p-${slug(nm)}">${esc(nm)}</a><i style="width:${v/mx*100}%"></i><b>${v}</b></div>`).join('')};
  $('gs').innerHTML=bars(D.scorers);$('as').innerHTML=bars(D.assists);
  const w=lg.filter(r=>res(r)==='W').length,d=lg.filter(r=>res(r)==='D').length,lo=lg.length-w-d,gf=lg.reduce((s,r)=>s+r.f,0),ga=lg.reduce((s,r)=>s+r.a,0),cs=lg.filter(r=>r.a===0).length;
- const hw=lg.filter(r=>r.ha==='H'),aw=lg.filter(r=>r.ha==='A');const pts=a=>a.reduce((s,r)=>s+(res(r)==='W'?3:res(r)==='D'?1:0),0);
- $('rec').innerHTML=[['Won, drawn, lost',`${w} · ${d} · ${lo}`],['Goals for, against',`${gf} · ${ga}`],['Clean sheets',cs],['Home points',`${pts(hw)} from ${hw.length}`],['Away points',`${pts(aw)} from ${aw.length}`],['Goalkeeping',D.keeper]].map(([a,b])=>`<div class="li" style="grid-template-columns:minmax(0,1fr) auto;padding:9px 0"><span class="sub" style="font-size:14px">${a}</span><b>${esc(b)}</b></div>`).join('');
+ const hw=lg.filter(r=>r.ha==='H'),aw=lg.filter(r=>r.ha==='A');const wdl=a=>`${a.filter(r=>res(r)==='W').length}W ${a.filter(r=>res(r)==='D').length}D ${a.filter(r=>res(r)==='L').length}L`;const pts=a=>a.reduce((s,r)=>s+(res(r)==='W'?3:res(r)==='D'?1:0),0);
+ $('rec').innerHTML=[['Won, drawn, lost',`${w} · ${d} · ${lo}`],['Goals for, against',`${gf} · ${ga}`],['Clean sheets',cs],['Home record',`${wdl(hw)} · ${hw.reduce((s,r)=>s+r.f,0)}-${hw.reduce((s,r)=>s+r.a,0)}`],['Away record',`${wdl(aw)} · ${aw.reduce((s,r)=>s+r.f,0)}-${aw.reduce((s,r)=>s+r.a,0)}`],['Goals per game',lg.length?(gf/lg.length).toFixed(2):'–'],['Conceded per game',lg.length?(ga/lg.length).toFixed(2):'–'],['Points per game',lg.length?((pts(lg))/lg.length).toFixed(2):'–'],['Goalkeeping',D.keeper]].map(([a,b])=>`<div class="li" style="grid-template-columns:minmax(0,1fr) auto;padding:9px 0"><span class="sub" style="font-size:14px">${a}</span><b>${esc(b)}</b></div>`).join('');
 
  const pass=(f,o)=>f==='all'||(f==='off')===o;
  $('vg').innerHTML=(D.videos||[]).filter(v=>pass(vF,/^Leeds United (Official|Nightly)$/.test(v.ch))).map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)} · ${esc(short(v.date))}</span></a>`).join('')||'<p class="sub">No videos yet. They appear after the next refresh.</p>';

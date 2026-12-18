@@ -91,6 +91,11 @@ async function buildPreview(d, m, sc) {
   if (pos >= 0) { const r = d.table[pos]; M.oppPos = `${ord(pos + 1)} with ${r[7]} points from ${r[1]} games`; }
   try {
     const all = await api('/competitions/PL/matches?status=FINISHED');
+    d.forms = {};
+    for (const t of d.table.map(r => r[0])) {
+      const tm = all.matches.filter(x => [x.homeTeam.name, x.awayTeam.name].some(n => shortTable(club(n)) === t)).sort((a, b) => b.utcDate.localeCompare(a.utcDate)).slice(0, 5);
+      d.forms[t] = tm.map(x => { const h = shortTable(club(x.homeTeam.name)) === t, f = h ? x.score.fullTime.home : x.score.fullTime.away, a = h ? x.score.fullTime.away : x.score.fullTime.home; return f > a ? 'W' : f < a ? 'L' : 'D'; }).join('');
+    }
     M.oppForm = all.matches.filter(x => x.homeTeam.id === oppT.id || x.awayTeam.id === oppT.id).sort((a, b) => b.utcDate.localeCompare(a.utcDate)).slice(0, 5).map(x => {
       const h = x.homeTeam.id === oppT.id, f = h ? x.score.fullTime.home : x.score.fullTime.away, a = h ? x.score.fullTime.away : x.score.fullTime.home;
       return [shortTable(club(h ? x.awayTeam.name : x.homeTeam.name)), h ? 'H' : 'A', f + '-' + a, f > a ? 'W' : f < a ? 'L' : 'D'];
