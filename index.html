@@ -231,7 +231,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <section id="s-fans">
 <div class="ph"><div><h2>Fan zone</h2><p>Videos, podcasts, where to follow the club and Leeds history.</p></div>
 <div class="seg" role="group" aria-label="Show"><button type="button" id="fv" aria-pressed="true">Videos</button><button type="button" id="fp" aria-pressed="false">Podcasts</button><button type="button" id="ff" aria-pressed="false">Follow</button><button type="button" id="fh" aria-pressed="false">History</button></div></div>
-<div id="fpv"><div class="vg" id="vg"></div><p class="sub" style="margin:14px 0 0">Newest uploads from Leeds channels on YouTube. They open on YouTube.</p></div>
+<div id="fpv"><div class="seg" id="vf" role="group" aria-label="Source" style="margin:0 0 14px"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="off" aria-pressed="false">Official</button><button type="button" data-f="fan" aria-pressed="false">Fans &amp; media</button></div><div class="vg" id="vg"></div><p class="sub" style="margin:14px 0 0">Newest uploads from Leeds channels on YouTube. They open on YouTube.</p></div>
 <div id="fpp" hidden><div class="card"><div class="ch"><h3>Podcasts</h3></div><div id="pods"></div></div></div>
 <div id="fpf" hidden><div class="card"><div class="ch"><h3>Follow the club</h3></div><div id="soc"></div></div></div>
 <div id="fph" hidden><div class="grid">
@@ -261,6 +261,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <div class="ph"><div><h2>News and transfers</h2><p>Every story links to where it came from.</p></div>
 <div class="seg" role="group" aria-label="Show"><button type="button" id="bn" aria-pressed="true">News</button><button type="button" id="bt" aria-pressed="false">Transfers</button></div></div>
 <div id="pn">
+ <div class="seg" id="nf" role="group" aria-label="Source" style="margin:0 0 14px"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="off" aria-pressed="false">Official</button><button type="button" data-f="fan" aria-pressed="false">Fans &amp; media</button></div>
  <div class="nl" id="nw"></div>
 </div>
 <div id="pt" hidden><div class="grid">
@@ -326,6 +327,7 @@ addEventListener('hashchange',()=>{route();scrollTo({top:0})});
 let showRes=false;
 const seg=(a,b,fn)=>{a.addEventListener('click',()=>fn(false));b.addEventListener('click',()=>fn(true))};
 seg($('bf'),$('br'),v=>{showRes=v;$('bf').setAttribute('aria-pressed',!v);$('br').setAttribute('aria-pressed',v);matches()});
+[['nf',v=>nF=v],['vf',v=>vF=v]].forEach(([id,set])=>{const g=$(id);g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.f);g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()})});
 {const fs=[['fv','fpv'],['fp','fpp'],['ff','fpf'],['fh','fph']];const fsh=k=>fs.forEach(([b,p],i)=>{$(b).setAttribute('aria-pressed',i===k);$(p).hidden=i!==k});fs.forEach(([b],i)=>$(b).addEventListener('click',()=>fsh(i)))}
 {const bs=[['bn','pn'],['bt','pt']];const sh=k=>bs.forEach(([b,p],i)=>{$(b).setAttribute('aria-pressed',i===k);$(p).hidden=i!==k});bs.forEach(([b],i)=>$(b).addEventListener('click',()=>sh(i)))}
 let showU=false;seg($('bw'),$('bu'),v=>{showU=v;$('bw').setAttribute('aria-pressed',!v);$('bu').setAttribute('aria-pressed',v);academy()});
@@ -386,6 +388,7 @@ function matches(){const now=Date.now();let html='',m='';
  $('ml').innerHTML=html?html+'</div>':'<p class="sub">Nothing to show.</p>'}
 
 let timer;
+let vF='all',nF='all';
 function render(){
  $('upd').textContent='Updated '+fmt(uk(D.updated+' 12:00'),{day:'numeric',month:'short'});
  const now=Date.now();const nx=D.fixtures.find(f=>uk(f.d).getTime()+2*3600e3>now);
@@ -427,8 +430,9 @@ function render(){
  const hw=lg.filter(r=>r.ha==='H'),aw=lg.filter(r=>r.ha==='A');const pts=a=>a.reduce((s,r)=>s+(res(r)==='W'?3:res(r)==='D'?1:0),0);
  $('rec').innerHTML=[['Won, drawn, lost',`${w} · ${d} · ${lo}`],['Goals for, against',`${gf} · ${ga}`],['Clean sheets',cs],['Home points',`${pts(hw)} from ${hw.length}`],['Away points',`${pts(aw)} from ${aw.length}`],['Goalkeeping',D.keeper]].map(([a,b])=>`<div class="li" style="grid-template-columns:minmax(0,1fr) auto;padding:9px 0"><span class="sub" style="font-size:14px">${a}</span><b>${esc(b)}</b></div>`).join('');
 
- $('vg').innerHTML=(D.videos||[]).map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)} · ${esc(short(v.date))}</span></a>`).join('')||'<p class="sub">No videos yet. They appear after the next refresh.</p>';
- $('nw').innerHTML=D.news.map(x=>`<article class="n"><h3>${esc(x.t)}</h3>${x.s?`<p>${esc(x.s)}</p>`:''}<div class="src">${esc(short(x.date))} · <a href="${url(x.url)}">${esc(x.src)}</a></div></article>`).join('');
+ const pass=(f,o)=>f==='all'||(f==='off')===o;
+ $('vg').innerHTML=(D.videos||[]).filter(v=>pass(vF,/^Leeds United (Official|Nightly)$/.test(v.ch))).map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)} · ${esc(short(v.date))}</span></a>`).join('')||'<p class="sub">No videos yet. They appear after the next refresh.</p>';
+ $('nw').innerHTML=D.news.filter(x=>pass(nF,/^Leeds United\b|leedsunited/i.test(x.src||''))).map(x=>`<article class="n"><h3>${esc(x.t)}</h3>${x.s?`<p>${esc(x.s)}</p>`:''}<div class="src">${esc(short(x.date))} · <a href="${url(x.url)}">${esc(x.src)}</a></div></article>`).join('');
  matchCentre();academy();
  const O=otdList();$('otdd').textContent=O.today.length?'Today':'Closest anniversaries';
  $('hotd').innerHTML=(O.today.length?O.today:O.near.slice(0,1)).map(h=>otdRow(h,O.yr)).join('');
