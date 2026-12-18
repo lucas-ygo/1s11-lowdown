@@ -233,19 +233,42 @@ async function feed(url, defSrc) {
     const date = new Date(strip(g('pubDate')));
     let s = strip(g('description'));
     if (s === t || s.startsWith(t) || t.startsWith(s) || s.startsWith(t.slice(0, 30)) || /^https?:/.test(s) || s.length < 25) s = '';
-    const im = (b.match(/<media:(?:thumbnail|content)[^>]*url="([^"]+)"/) || b.match(/<enclosure[^>]*type="image[^"]*"[^>]*url="([^"]+)"/) || b.match(/<enclosure[^>]*url="([^"]+\.(?:jpg|jpeg|png|webp)[^"]*)"/) || [])[1] || '';
+    const mm = [...b.matchAll(/<media:(?:thumbnail|content)[^>]*url="([^"]+)"/g)];
+    const im = ((mm.length ? mm[mm.length - 1] : null) || b.match(/<enclosure[^>]*type="image[^"]*"[^>]*url="([^"]+)"/) || b.match(/<enclosure[^>]*url="([^"]+\.(?:jpg|jpeg|png|webp)[^"]*)"/) || [])[1] || '';
     return { img: /^https:\/\//.test(unesc(im)) ? unesc(im) : '', t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
   }).filter(i => i.t && /^https:\/\//.test(i.url));
 }
 async function news(d) {
   const feeds = [
     ['https://news.google.com/rss/search?q=%22Leeds+United%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en', 'News'],
-    ['https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml', 'BBC Sport']
+    ['https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml', 'BBC Sport'],
+    // direct publisher feeds carry cover images (each is optional: a failing feed is skipped)
+    ['https://www.theguardian.com/football/leeds/rss', 'The Guardian'],
+    ['https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/rss', 'Yorkshire Evening Post'],
+    ['https://www.leeds-live.co.uk/sport/football/football-news/?service=rss', 'Leeds Live'],
+    ['https://the72.co.uk/feed', 'The72'],
+    ['https://www.footballleagueworld.co.uk/feed/', 'Football League World']
   ];
   let items = [];
   for (const [u, s] of feeds) { try { items.push(...await feed(u, s)); } catch (e) { console.warn('feed failed', e.message); } }
   const seen = new Set();
-  items = items.sort((a, b) => b.ts - a.ts).filter(i => { const k = fold(i.t).slice(0, 50); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 12);
+  const keep = new Map();
+  for (const i of items.sort((a, b) => b.ts - a.ts)) {
+    if (/football-league-world|footballleagueworld|the72/i.test(i.url) && !/leeds/i.test(i.t + ' ' + i.s)) continue;   // general feeds: Leeds stories only
+    const k = fold(i.t).slice(0, 50), o = keep.get(k);
+    if (!o) keep.set(k, i); else if (!o.img && i.img) keep.set(k, { ...i, ts: o.ts });
+  }
+  items = [...keep.values()].sort((a, b) => b.ts - a.ts).slice(0, 16);
+  // other publishers' stories without an image: read og:image from the article page (direct links only, capped)
+  let tried = 0;
+  for (const i of items.filter(i => !i.img && i.src !== 'Leeds United' && !/news\.google\./.test(i.url))) {
+    if (tried++ >= 10) break;
+    try {
+      const h = await (await fetch(i.url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LS11-Lowdown/1.0)' }, signal: AbortSignal.timeout(8000) })).text();
+      const m = h.match(/property="og:image"\s+content="([^"]+)"/) || h.match(/content="([^"]+)"\s+property="og:image"/);
+      if (m && /^https:/.test(unesc(m[1]))) i.img = unesc(m[1]);
+    } catch (e) { /* no image */ }
+  }
   // official club stories: read the cover image (and the direct link) from the club's own article page
   for (const i of items.filter(i => i.src === 'Leeds United' && !i.img)) {
     try {
