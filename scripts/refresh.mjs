@@ -448,6 +448,8 @@ async function playerStats(d) {
     if (!e) continue;
     let g;
     try { g = await (await fetch(ES + '/summary?event=' + e.id)).json(); } catch { continue; }
+    if (g.gameInfo?.attendance) r.att = g.gameInfo.attendance;
+    if (g.gameInfo?.venue?.fullName) r.venue = g.gameInfo.venue.fullName;
     const side = (g.rosters || []).find(x => String(x.team?.id) === '357');
     if (!side) continue;
     used++;
