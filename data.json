@@ -1,0 +1,1720 @@
+{
+ "updated": "2026-12-18",
+ "season": "2026/27",
+ "manager": "Daniel Farke",
+ "fixtures": [
+  {
+   "d": "2026-12-19 15:00",
+   "opp": "Fulham",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2026-12-26 12:30",
+   "opp": "Aston Villa",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2026-12-29 19:30",
+   "opp": "Hull City",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-01-01 20:00",
+   "opp": "Everton",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-01-06 20:15",
+   "opp": "Manchester City",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-01-09 17:45",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "comp": "FA Cup R3"
+  },
+  {
+   "d": "2027-01-17 16:30",
+   "opp": "Tottenham Hotspur",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-01-25 20:00",
+   "opp": "Chelsea",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-01-31 14:00",
+   "opp": "Coventry City",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-02-06 15:00",
+   "opp": "AFC Bournemouth",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-02-10 20:00",
+   "opp": "Everton",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-02-20 15:00",
+   "opp": "Aston Villa",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-02-27 15:00",
+   "opp": "Fulham",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-03-03 20:00",
+   "opp": "Hull City",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-03-13 15:00",
+   "opp": "Brighton & Hove Albion",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-03-20 15:00",
+   "opp": "Newcastle United",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-04-10 15:00",
+   "opp": "Nottingham Forest",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-04-17 15:00",
+   "opp": "Brentford",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-04-24 15:00",
+   "opp": "Liverpool",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-05-01 15:00",
+   "opp": "Ipswich Town",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-05-08 15:00",
+   "opp": "Arsenal",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-05-15 15:00",
+   "opp": "Manchester United",
+   "ha": "A",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-05-23 15:00",
+   "opp": "Sunderland",
+   "ha": "H",
+   "comp": "Premier League"
+  },
+  {
+   "d": "2027-05-30 16:00",
+   "opp": "Crystal Palace",
+   "ha": "A",
+   "comp": "Premier League"
+  }
+ ],
+ "results": [
+  {
+   "d": "2026-12-12",
+   "opp": "Liverpool",
+   "ha": "A",
+   "f": 0,
+   "a": 0,
+   "comp": "Premier League",
+   "ev": []
+  },
+  {
+   "d": "2026-12-05",
+   "opp": "Ipswich Town",
+   "ha": "H",
+   "f": 2,
+   "a": 1,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "4"
+    ],
+    [
+     "O",
+     "g",
+     "Florentino Luís",
+     "68"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "90+1"
+    ]
+   ]
+  },
+  {
+   "d": "2026-12-02",
+   "opp": "Manchester City",
+   "ha": "A",
+   "f": 0,
+   "a": 2,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "O",
+     "g",
+     "Enzo Fernández",
+     "28"
+    ],
+    [
+     "O",
+     "g",
+     "Erling Haaland",
+     "40"
+    ]
+   ]
+  },
+  {
+   "d": "2026-11-28",
+   "opp": "Coventry City",
+   "ha": "H",
+   "f": 3,
+   "a": 0,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "40"
+    ],
+    [
+     "L",
+     "g",
+     "Sean Longstaff",
+     "45"
+    ],
+    [
+     "L",
+     "g",
+     "Sean Longstaff",
+     "66"
+    ]
+   ]
+  },
+  {
+   "d": "2026-11-21",
+   "opp": "Chelsea",
+   "ha": "A",
+   "f": 4,
+   "a": 1,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "O",
+     "g",
+     "Emanuel Emegha",
+     "25"
+    ],
+    [
+     "L",
+     "g",
+     "Noah Okafor",
+     "28"
+    ],
+    [
+     "L",
+     "pen",
+     "Dominic Calvert-Lewin",
+     "53"
+    ],
+    [
+     "L",
+     "g",
+     "Noah Okafor",
+     "58"
+    ],
+    [
+     "L",
+     "g",
+     "Brenden Aaronson",
+     "90+1"
+    ]
+   ]
+  },
+  {
+   "d": "2026-11-07",
+   "opp": "Tottenham Hotspur",
+   "ha": "H",
+   "f": 1,
+   "a": 0,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Noah Okafor",
+     "79"
+    ]
+   ]
+  },
+  {
+   "d": "2026-10-31",
+   "opp": "AFC Bournemouth",
+   "ha": "A",
+   "f": 0,
+   "a": 2,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "O",
+     "g",
+     "Evanilson",
+     "31"
+    ],
+    [
+     "O",
+     "g",
+     "Amine Adli",
+     "90+5"
+    ]
+   ]
+  },
+  {
+   "d": "2026-10-25",
+   "opp": "Sunderland",
+   "ha": "A",
+   "f": 0,
+   "a": 0,
+   "comp": "Premier League",
+   "ev": []
+  },
+  {
+   "d": "2026-10-18",
+   "opp": "Manchester United",
+   "ha": "H",
+   "f": 1,
+   "a": 1,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "O",
+     "g",
+     "Bryan Mbeumo",
+     "35"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "51"
+    ]
+   ]
+  },
+  {
+   "d": "2026-10-10",
+   "opp": "Arsenal",
+   "ha": "A",
+   "f": 1,
+   "a": 2,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "James Justin",
+     "55"
+    ],
+    [
+     "O",
+     "g",
+     "Riccardo Calafiori",
+     "62"
+    ],
+    [
+     "O",
+     "g",
+     "Bruno Guimarães",
+     "70"
+    ]
+   ]
+  },
+  {
+   "d": "2026-09-20",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "f": 0,
+   "a": 0,
+   "comp": "Premier League",
+   "ev": []
+  },
+  {
+   "d": "2026-09-14",
+   "opp": "Newcastle United",
+   "ha": "H",
+   "f": 4,
+   "a": 1,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "og",
+     "Lewis Miley",
+     "32"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "34"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "45+1"
+    ],
+    [
+     "L",
+     "g",
+     "Noah Okafor",
+     "59"
+    ],
+    [
+     "O",
+     "g",
+     "Bazoumana Touré",
+     "90"
+    ]
+   ]
+  },
+  {
+   "d": "2026-09-09",
+   "opp": "Chelsea",
+   "ha": "A",
+   "f": 3,
+   "a": 6,
+   "comp": "Carabao Cup R3",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Tarik Muharemović",
+     "23"
+    ],
+    [
+     "L",
+     "g",
+     "Brenden Aaronson",
+     "48"
+    ],
+    [
+     "O",
+     "pen",
+     "Cole Palmer",
+     "53"
+    ],
+    [
+     "O",
+     "g",
+     "Cole Palmer",
+     "55"
+    ],
+    [
+     "O",
+     "g",
+     "Pedro Neto",
+     "60"
+    ],
+    [
+     "O",
+     "g",
+     "Danny Welbeck",
+     "65"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "75"
+    ],
+    [
+     "O",
+     "g",
+     "Valentín Barco",
+     "80"
+    ],
+    [
+     "O",
+     "g",
+     "Danny Welbeck",
+     "90+4"
+    ]
+   ]
+  },
+  {
+   "d": "2026-09-05",
+   "opp": "Brighton & Hove Albion",
+   "ha": "A",
+   "f": 1,
+   "a": 1,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Jayden Bogle",
+     "15"
+    ],
+    [
+     "O",
+     "g",
+     "Luka Vušković",
+     "71"
+    ]
+   ]
+  },
+  {
+   "d": "2026-08-30",
+   "opp": "Brentford",
+   "ha": "H",
+   "f": 1,
+   "a": 1,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "O",
+     "g",
+     "Kevin Schade",
+     "41"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "79"
+    ]
+   ]
+  },
+  {
+   "d": "2026-08-25",
+   "opp": "Nottingham Forest",
+   "ha": "A",
+   "f": 2,
+   "a": 0,
+   "comp": "Carabao Cup R2",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Daniel James",
+     "50"
+    ],
+    [
+     "L",
+     "g",
+     "James Justin",
+     "75"
+    ]
+   ]
+  },
+  {
+   "d": "2026-08-22",
+   "opp": "Nottingham Forest",
+   "ha": "A",
+   "f": 1,
+   "a": 0,
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Anton Stach",
+     "88"
+    ]
+   ]
+  }
+ ],
+ "tableDate": "14 Dec 2026",
+ "table": [
+  [
+   "Arsenal",
+   15,
+   10,
+   4,
+   1,
+   25,
+   12,
+   34
+  ],
+  [
+   "Manchester City",
+   15,
+   8,
+   4,
+   3,
+   30,
+   20,
+   28
+  ],
+  [
+   "Brighton",
+   15,
+   8,
+   3,
+   4,
+   28,
+   11,
+   27
+  ],
+  [
+   "Liverpool",
+   15,
+   7,
+   5,
+   3,
+   21,
+   15,
+   26
+  ],
+  [
+   "Brentford",
+   15,
+   6,
+   7,
+   2,
+   28,
+   13,
+   25
+  ],
+  [
+   "Hull City",
+   15,
+   6,
+   6,
+   3,
+   21,
+   14,
+   24
+  ],
+  [
+   "Leeds United",
+   15,
+   6,
+   6,
+   3,
+   19,
+   12,
+   24
+  ],
+  [
+   "Chelsea",
+   15,
+   7,
+   2,
+   6,
+   30,
+   27,
+   23
+  ],
+  [
+   "Aston Villa",
+   15,
+   5,
+   7,
+   3,
+   27,
+   23,
+   22
+  ],
+  [
+   "Newcastle United",
+   15,
+   6,
+   4,
+   5,
+   21,
+   20,
+   22
+  ],
+  [
+   "Bournemouth",
+   15,
+   6,
+   4,
+   5,
+   21,
+   21,
+   22
+  ],
+  [
+   "Tottenham Hotspur",
+   15,
+   5,
+   5,
+   5,
+   16,
+   15,
+   20
+  ],
+  [
+   "Everton",
+   15,
+   4,
+   6,
+   5,
+   17,
+   21,
+   18
+  ],
+  [
+   "Nottingham Forest",
+   15,
+   3,
+   6,
+   6,
+   15,
+   20,
+   15
+  ],
+  [
+   "Coventry City",
+   15,
+   5,
+   0,
+   10,
+   16,
+   33,
+   15
+  ],
+  [
+   "Fulham",
+   15,
+   2,
+   7,
+   6,
+   15,
+   20,
+   13
+  ],
+  [
+   "Sunderland",
+   15,
+   3,
+   4,
+   8,
+   12,
+   23,
+   13
+  ],
+  [
+   "Ipswich Town",
+   15,
+   3,
+   3,
+   9,
+   18,
+   31,
+   12
+  ],
+  [
+   "Manchester United",
+   15,
+   2,
+   5,
+   8,
+   19,
+   32,
+   11
+  ],
+  [
+   "Crystal Palace",
+   15,
+   3,
+   2,
+   10,
+   20,
+   36,
+   11
+  ]
+ ],
+ "scorers": [
+  [
+   "Dominic Calvert-Lewin",
+   8
+  ],
+  [
+   "Noah Okafor",
+   4
+  ],
+  [
+   "Sean Longstaff",
+   2
+  ],
+  [
+   "Anton Stach",
+   1
+  ],
+  [
+   "Brenden Aaronson",
+   1
+  ],
+  [
+   "James Justin",
+   1
+  ],
+  [
+   "Jayden Bogle",
+   1
+  ]
+ ],
+ "assists": [
+  [
+   "Dominic Calvert-Lewin",
+   2
+  ],
+  [
+   "Ethan Ampadu",
+   2
+  ],
+  [
+   "Gabriel Gudmundsson",
+   2
+  ],
+  [
+   "Harry Wilson",
+   2
+  ],
+  [
+   "Lukas Nmecha",
+   2
+  ],
+  [
+   "Tarik Muharemović",
+   2
+  ]
+ ],
+ "keeper": "James Trafford: 49 saves, 6 clean sheets",
+ "squad": [
+  [
+   1,
+   "James Trafford",
+   "GK"
+  ],
+  [
+   "",
+   "Michael Zetterer",
+   "GK"
+  ],
+  [
+   2,
+   "Jayden Bogle",
+   "DF"
+  ],
+  [
+   3,
+   "Gabriel Gudmundsson",
+   "DF"
+  ],
+  [
+   5,
+   "Tarik Muharemović",
+   "DF"
+  ],
+  [
+   6,
+   "Joe Rodon",
+   "DF"
+  ],
+  [
+   15,
+   "Jaka Bijol",
+   "DF"
+  ],
+  [
+   24,
+   "James Justin",
+   "DF"
+  ],
+  [
+   30,
+   "Nico Elvedi",
+   "DF"
+  ],
+  [
+   4,
+   "Ethan Ampadu",
+   "MF"
+  ],
+  [
+   7,
+   "Daniel James",
+   "MF"
+  ],
+  [
+   8,
+   "Sean Longstaff",
+   "MF"
+  ],
+  [
+   11,
+   "Brenden Aaronson",
+   "MF"
+  ],
+  [
+   18,
+   "Anton Stach",
+   "MF"
+  ],
+  [
+   22,
+   "Ao Tanaka",
+   "MF"
+  ],
+  [
+   44,
+   "Ilia Gruev",
+   "MF"
+  ],
+  [
+   9,
+   "Dominic Calvert-Lewin",
+   "FW"
+  ],
+  [
+   10,
+   "Harry Wilson",
+   "FW"
+  ],
+  [
+   14,
+   "Lukas Nmecha",
+   "FW"
+  ],
+  [
+   19,
+   "Noah Okafor",
+   "FW"
+  ],
+  [
+   29,
+   "Wilfried Gnonto",
+   "FW"
+  ],
+  [
+   "",
+   "Ditmir Hodja",
+   "FW"
+  ]
+ ],
+ "injuries": [
+  {
+   "name": "Brenden Aaronson",
+   "issue": "Mid-foot fracture, needs surgery",
+   "ret": "About three months (mid-March)",
+   "s": "out"
+  },
+  {
+   "name": "Noah Okafor",
+   "issue": "Adductor strain",
+   "ret": "About three weeks (early January)",
+   "s": "out"
+  },
+  {
+   "name": "Mateo Joseph",
+   "issue": "Knee injury",
+   "ret": "Expected to miss the rest of the season",
+   "s": "out"
+  },
+  {
+   "name": "Dominic Calvert-Lewin",
+   "issue": "Fitness doubt",
+   "ret": "Late call for Fulham",
+   "s": "doubt"
+  },
+  {
+   "name": "Gabriel Gudmundsson",
+   "issue": "Fitness doubt",
+   "ret": "Late call for Fulham",
+   "s": "doubt"
+  },
+  {
+   "name": "James Justin",
+   "issue": "Fitness doubt",
+   "ret": "Late call for Fulham",
+   "s": "doubt"
+  },
+  {
+   "name": "Anton Stach",
+   "issue": "Hip niggles",
+   "ret": "Trained fully all week",
+   "s": "back"
+  },
+  {
+   "name": "Daniel James",
+   "issue": "Returning from injury",
+   "ret": "Back in training",
+   "s": "back"
+  }
+ ],
+ "injurySrc": [
+  [
+   "Leeds United (11 Dec)",
+   "https://www.leedsunited.com/en/news/daniel-farke-reveals-injury-update-ahead-of-liverpool-with-attackers-out-and-surgery-required"
+  ],
+  [
+   "Yahoo Sports (17 Dec)",
+   "https://sports.yahoo.com/soccer/articles/no-indication-anyone-wants-january-142024603.html"
+  ],
+  [
+   "MOT Leeds News (16 Dec)",
+   "https://motleedsnews.com/injuries/early-leeds-united-team-news-vs-fulham-three-players-already-ruled-out-with-duo-long-term"
+  ]
+ ],
+ "tin": [
+  [
+   "James Trafford",
+   "Manchester City",
+   "£45m"
+  ],
+  [
+   "Tarik Muharemović",
+   "Sassuolo",
+   "£34m"
+  ],
+  [
+   "Nico Elvedi",
+   "Borussia Mönchengladbach",
+   "£8.5m"
+  ],
+  [
+   "Harry Wilson",
+   "Fulham",
+   "Free"
+  ],
+  [
+   "Michael Zetterer",
+   "Eintracht Frankfurt",
+   "Undisclosed"
+  ],
+  [
+   "Ditmir Hodja",
+   "Rabotnicki",
+   "Undisclosed"
+  ]
+ ],
+ "tout": [
+  [
+   "Pascal Struijk",
+   "Brighton",
+   "£15m"
+  ],
+  [
+   "Joe Gelhardt",
+   "Hull City",
+   "£6.5m"
+  ],
+  [
+   "Isaac Schmidt",
+   "Young Boys",
+   "£2m"
+  ],
+  [
+   "Jack Harrison",
+   "New England Revolution",
+   "Undisclosed"
+  ],
+  [
+   "Karl Darlow",
+   "Manchester United",
+   "Free"
+  ],
+  [
+   "Joël Piroe",
+   "West Ham United",
+   "Loan"
+  ],
+  [
+   "Sebastiaan Bornauw",
+   "Hamburg",
+   "Loan"
+  ],
+  [
+   "Lucas Perri",
+   "Torino",
+   "Loan"
+  ],
+  [
+   "Harry Gray",
+   "Sheffield Wednesday",
+   "Loan"
+  ]
+ ],
+ "rumours": [
+  {
+   "t": "Scouts watching Shakhtar's Alisson Santana and Marlon Gomes",
+   "d": "Rated at a combined £83m. Shakhtar want to keep both until the summer and interest is described as early, so a January move looks unlikely.",
+   "src": "TEAMtalk",
+   "url": "https://www.teamtalk.com/leeds-united/scouts-multiple-checks-83m-rated-brazil-pair-january-transfer-chances-revealed",
+   "date": "2026-12-16",
+   "heat": 1
+  },
+  {
+   "t": "Muharemović linked with Barcelona",
+   "d": "The defender says he has always followed Barça. He is contracted until 2031.",
+   "src": "LiveScore",
+   "url": "https://livescore.com/en/news/football/team/leeds-united/daily/friday-leeds-united-daily-news-20261218",
+   "date": "2026-12-18",
+   "heat": 1
+  },
+  {
+   "t": "Daniel James could leave in January",
+   "d": "Report says he may be moved on to make room for new signings.",
+   "src": "The False 9, citing GiveMeSport",
+   "url": "https://thefalse9.com/2026/12/leeds-news-today-1-december-2026.html",
+   "date": "2026-12-01",
+   "heat": 2
+  },
+  {
+   "t": "Nmecha sale only if a striker comes in",
+   "d": "Contract ends in the summer. German clubs are said to be interested.",
+   "src": "The Leeds Press, citing Football Insider",
+   "url": "https://www.theleedspress.com/leeds-transfer-bombshell-as-27-year-old-faces-elland-road-exit-after-replacement-deal-54232",
+   "date": "2026-10-21",
+   "heat": 2
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-18",
+   "t": "Stach boost as Farke addresses exits",
+   "s": "Anton Stach trained fully all week and there are no new injuries before Fulham. The Athletic rates Muharemović the Premier League's best defender.",
+   "src": "LiveScore",
+   "url": "https://livescore.com/en/news/football/team/leeds-united/daily/friday-leeds-united-daily-news-20261218"
+  },
+  {
+   "date": "2026-12-17",
+   "t": "Farke: no one has asked to leave in January",
+   "s": "Farke says it makes no sense to add five or six players and stresses the squad's unity. Calvert-Lewin, Gudmundsson and Justin are doubts for Fulham.",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/no-indication-anyone-wants-january-142024603.html"
+  },
+  {
+   "date": "2026-12-16",
+   "t": "Early team news for Fulham",
+   "s": "Okafor and Aaronson are out, and Mateo Joseph is expected to miss the rest of the season.",
+   "src": "MOT Leeds News",
+   "url": "https://motleedsnews.com/injuries/early-leeds-united-team-news-vs-fulham-three-players-already-ruled-out-with-duo-long-term"
+  },
+  {
+   "date": "2026-12-11",
+   "t": "Aaronson needs surgery on foot fracture",
+   "s": "Farke confirms about three months out for Aaronson and three weeks for Okafor.",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-injury-update-ahead-of-liverpool-with-attackers-out-and-surgery-required"
+  },
+  {
+   "date": "2026-12-05",
+   "t": "Calvert-Lewin heads late winner against Ipswich",
+   "s": "Leeds edge Ipswich 2-1 at Elland Road.",
+   "src": "Karlobag",
+   "url": "https://karlobag.eu/en/sports/leeds-edge-ipswich-2-1-as-dominic-calvert-lewin-scores-decisive-late-header-in-p-w0wfs/"
+  },
+  {
+   "date": "2026-11-07",
+   "t": "Okafor fires Leeds past Spurs from the bench",
+   "s": "A 1-0 win ends Tottenham's three-game winning run.",
+   "src": "Irish News",
+   "url": "https://www.irishnews.com/sport/soccer/noah-okafor-fires-leeds-to-victory-from-bench-as-tottenham-winning-run-ends-7DWCCRIVV5LNDIDBF64HNPYVTM/"
+  }
+ ],
+ "match": {
+  "opp": "Fulham",
+  "oppMgr": "Alvaro Arbeloa",
+  "oppPos": "16th, one point above the relegation places",
+  "oppForm": [
+   [
+    "Man City",
+    "A",
+    "1-1",
+    "D"
+   ],
+   [
+    "Bournemouth",
+    "H",
+    "1-2",
+    "L"
+   ],
+   [
+    "Tottenham",
+    "A",
+    "1-1",
+    "D"
+   ],
+   [
+    "Everton",
+    "A",
+    "2-2",
+    "D"
+   ],
+   [
+    "Brentford",
+    "H",
+    "0-2",
+    "L"
+   ]
+  ],
+  "h2h": [
+   "Leeds have won four of their last five top-flight home games against Fulham.",
+   "The one defeat in that run was 3-2 in October 2022.",
+   "Last season at Elland Road Leeds won 1-0, Lukas Nmecha scoring in the 91st minute in January."
+  ],
+  "oppOut": [
+   [
+    "Joshua King",
+    "Ankle",
+    "out"
+   ],
+   [
+    "Ryan Sessegnon",
+    "Hamstring",
+    "out"
+   ],
+   [
+    "Oscar Bobb",
+    "Groin",
+    "out"
+   ],
+   [
+    "Benjamin Lecomte",
+    "Achilles",
+    "out"
+   ],
+   [
+    "Hugo Larsson",
+    "Muscle",
+    "doubt"
+   ],
+   [
+    "Emile Smith Rowe",
+    "Groin",
+    "doubt"
+   ],
+   [
+    "Calvin Bassey",
+    "Back from suspension",
+    "back"
+   ]
+  ],
+  "oppXI": "Leno; Tete, Affengruber, Bassey, Robinson; Berge, Charles; Iwobi, Palacios, Kevin; Muniz",
+  "oppKey": "Rodrigo Muniz leads the line, with Alex Iwobi and Kevin the main creative threats.",
+  "ref": "To be confirmed",
+  "tv": "Not live on UK TV. Saturday 15:00 kick-offs are blacked out in the UK. Highlights on Match of the Day.",
+  "prediction": "Sports Mole predicts Leeds 2-0 Fulham",
+  "src": [
+   [
+    "Sports Mole preview",
+    "https://www.sportsmole.co.uk/football/leeds-united/preview/leeds-vs-fulham-prediction-team-news-lineups_611335.html"
+   ]
+  ]
+ },
+ "matchday": {
+  "venue": "Elland Road",
+  "address": "Elland Road, Leeds LS11 0ES",
+  "items": [
+   [
+    "Park and ride",
+    "Pre-book online with Hunters Coaches from Stourton (LS10 1FF) or Temple Green (LS9 0AA, no Sunday service). £7 a person or £21.50 a car of four. Buses start 2½ hours before kick-off."
+   ],
+   [
+    "Matchday buses",
+    "First Bus R2 from Sovereign Street in the city centre, R3 from Thornbury Barracks and Pudsey, and R4 back to Morley after the match. MCards and Metrocards are not valid."
+   ],
+   [
+    "Train",
+    "Leeds station is a 35 to 40 minute walk, or take the R2 bus from nearby Sovereign Street."
+   ],
+   [
+    "Parking",
+    "Council Grey, Green and Purple car parks are £13 and must be booked in advance. The pass goes in Google or Apple Wallet. Screenshots are not accepted. White Rose Office Park is £9.50."
+   ],
+   [
+    "Road closures",
+    "Lowfields Road closes one hour before kick-off. Elland Road closes about 15 minutes before full time for at least an hour."
+   ]
+  ],
+  "src": [
+   [
+    "Leeds United travel and transport",
+    "https://www.leedsunited.com/en/matchday-travel-and-transport"
+   ]
+  ]
+ },
+ "players": {
+  "James Trafford": {
+   "nat": "England",
+   "apps": 15,
+   "mins": 1350,
+   "saves": 49,
+   "cs": 6
+  },
+  "Michael Zetterer": {
+   "nat": "Germany"
+  },
+  "Jayden Bogle": {
+   "nat": "England",
+   "apps": 14,
+   "mins": 1171,
+   "g": 1,
+   "y": 5
+  },
+  "Gabriel Gudmundsson": {
+   "nat": "Sweden",
+   "apps": 12,
+   "mins": 985,
+   "a": 2,
+   "y": 2
+  },
+  "Tarik Muharemović": {
+   "nat": "Bosnia and Herzegovina",
+   "apps": 15,
+   "mins": 1350,
+   "a": 2,
+   "y": 1
+  },
+  "Joe Rodon": {
+   "nat": "Wales"
+  },
+  "Jaka Bijol": {
+   "nat": "Slovenia"
+  },
+  "James Justin": {
+   "nat": "England",
+   "apps": 15,
+   "mins": 1274,
+   "g": 1,
+   "y": 2
+  },
+  "Nico Elvedi": {
+   "nat": "Switzerland",
+   "apps": 13,
+   "mins": 1120,
+   "a": 1,
+   "y": 1
+  },
+  "Ethan Ampadu": {
+   "nat": "Wales",
+   "apps": 15,
+   "mins": 1350,
+   "a": 2,
+   "y": 4
+  },
+  "Daniel James": {
+   "nat": "Wales"
+  },
+  "Sean Longstaff": {
+   "nat": "England",
+   "apps": 11,
+   "mins": 494,
+   "g": 2,
+   "a": 1,
+   "y": 3
+  },
+  "Brenden Aaronson": {
+   "nat": "United States",
+   "apps": 12,
+   "mins": 381,
+   "g": 1
+  },
+  "Anton Stach": {
+   "nat": "Germany",
+   "apps": 13,
+   "mins": 772,
+   "g": 1
+  },
+  "Ao Tanaka": {
+   "nat": "Japan",
+   "apps": 14,
+   "mins": 996,
+   "a": 1,
+   "y": 2
+  },
+  "Ilia Gruev": {
+   "nat": "Bulgaria"
+  },
+  "Dominic Calvert-Lewin": {
+   "nat": "England",
+   "apps": 15,
+   "mins": 1303,
+   "g": 8,
+   "a": 2,
+   "y": 3
+  },
+  "Harry Wilson": {
+   "nat": "Wales",
+   "apps": 13,
+   "mins": 485,
+   "a": 2,
+   "y": 2
+  },
+  "Lukas Nmecha": {
+   "nat": "Germany",
+   "apps": 13,
+   "mins": 263,
+   "a": 2
+  },
+  "Noah Okafor": {
+   "nat": "Switzerland",
+   "apps": 13,
+   "mins": 744,
+   "g": 4,
+   "y": 1
+  },
+  "Wilfried Gnonto": {
+   "nat": "Italy"
+  },
+  "Ditmir Hodja": {}
+ },
+ "playersSrc": [
+  "VAVEL Leeds United stats",
+  "https://www.vavel.com/en/data/leeds-united/stats"
+ ],
+ "women": {
+  "name": "Leeds United Women",
+  "div": "FA Women's National League Division One North",
+  "pos": "1st",
+  "pts": 31,
+  "pl": 11,
+  "form": "DWWWW",
+  "results": [
+   {
+    "d": "2026-12-13",
+    "opp": "Derby County",
+    "ha": "A",
+    "f": 1,
+    "a": 4,
+    "comp": "Women's FA Cup"
+   },
+   {
+    "d": "2026-12-06",
+    "opp": "Thornaby",
+    "ha": "A",
+    "f": 4,
+    "a": 0,
+    "comp": "Division One North"
+   }
+  ],
+  "fixtures": [
+   {
+    "d": "2026-12-20 14:00",
+    "opp": "Blackburn Rovers",
+    "ha": "A",
+    "comp": "Division One North"
+   },
+   {
+    "d": "2027-01-10 14:00",
+    "opp": "Stockport County",
+    "ha": "A",
+    "comp": "Division One North"
+   },
+   {
+    "d": "2027-01-24 14:00",
+    "opp": "Chorley",
+    "ha": "H",
+    "comp": "Division One North"
+   }
+  ],
+  "note": "Home game against Chester-le-Street Town on 13 Dec was postponed.",
+  "src": [
+   "FA Women's National League",
+   "https://wnl.thefa.com/clubs/leeds-united"
+  ]
+ },
+ "u21": {
+  "name": "Leeds United U21",
+  "div": "Premier League 2",
+  "pos": "12th",
+  "pts": 12,
+  "pl": 8,
+  "form": "",
+  "results": [
+   {
+    "d": "2026-12-14",
+    "opp": "Brentford U21",
+    "ha": "H",
+    "f": 2,
+    "a": 2,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-11-30",
+    "opp": "Everton U21",
+    "ha": "A",
+    "f": 1,
+    "a": 1,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-11-25",
+    "opp": "Fleetwood Town",
+    "ha": "A",
+    "f": 1,
+    "a": 2,
+    "comp": "EFL Trophy"
+   },
+   {
+    "d": "2026-11-08",
+    "opp": "Bournemouth U21",
+    "ha": "H",
+    "f": 5,
+    "a": 1,
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2026-11-03",
+    "opp": "Hartlepool United",
+    "ha": "A",
+    "f": 1,
+    "a": 3,
+    "comp": "National League Cup"
+   }
+  ],
+  "fixtures": [
+   {
+    "d": "2026-12-18 19:00",
+    "opp": "West Ham United U21",
+    "ha": "A",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-01-08 12:30",
+    "opp": "Tottenham Hotspur U21",
+    "ha": "H",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-01-15 19:00",
+    "opp": "Leicester City U21",
+    "ha": "A",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-01-25 19:00",
+    "opp": "Blackburn Rovers U21",
+    "ha": "A",
+    "comp": "Premier League 2"
+   },
+   {
+    "d": "2027-02-06 15:00",
+    "opp": "Manchester City U21",
+    "ha": "H",
+    "comp": "Premier League 2"
+   }
+  ],
+  "note": "",
+  "src": [
+   "FotMob",
+   "https://www.fotmob.com/teams/1177187/overview/leeds-united-u21"
+  ]
+ },
+ "history": [
+  [
+   "10-17",
+   1919,
+   "Leeds United are formed, after Leeds City were wound up by the Football League."
+  ],
+  [
+   "05-31",
+   1920,
+   "Leeds United are elected to the Football League."
+  ],
+  [
+   "07-10",
+   1927,
+   "Don Revie, the manager behind the club's golden era, is born in Middlesbrough."
+  ],
+  [
+   "12-27",
+   1931,
+   "John Charles, 'Il Gigante', is born in Swansea."
+  ],
+  [
+   "05-08",
+   1935,
+   "Jack Charlton, who played a record 773 games for Leeds, is born in Ashington."
+  ],
+  [
+   "12-09",
+   1942,
+   "Billy Bremner, captain of the Revie side, is born in Stirling."
+  ],
+  [
+   "03-15",
+   1967,
+   "Elland Road's record crowd of 57,892 watches an FA Cup replay against Sunderland."
+  ],
+  [
+   "03-02",
+   1968,
+   "Terry Cooper's volley beats Arsenal 1-0 at Wembley to win the League Cup, Leeds' first major trophy."
+  ],
+  [
+   "09-11",
+   1968,
+   "A 0-0 draw in Budapest against Ferencváros wins the Fairs Cup, the club's first European trophy."
+  ],
+  [
+   "04-28",
+   1969,
+   "A 0-0 draw at Anfield clinches Leeds' first league title."
+  ],
+  [
+   "03-04",
+   1972,
+   "Leeds thrash Southampton 7-0 at Elland Road, the day of the famous keep-ball display."
+  ],
+  [
+   "05-06",
+   1972,
+   "Allan Clarke's diving header beats Arsenal 1-0 in the Centenary FA Cup final."
+  ],
+  [
+   "05-28",
+   1975,
+   "Leeds lose the European Cup final 2-0 to Bayern Munich in Paris."
+  ],
+  [
+   "04-26",
+   1992,
+   "A 3-2 win at Bramall Lane and Manchester United's defeat at Anfield make Leeds the last First Division champions."
+  ],
+  [
+   "12-07",
+   1997,
+   "Billy Bremner dies aged 54. His statue stands outside Elland Road."
+  ],
+  [
+   "06-15",
+   2018,
+   "Marcelo Bielsa is appointed head coach."
+  ],
+  [
+   "07-17",
+   2020,
+   "Promotion is confirmed after 16 years away from the top flight."
+  ],
+  [
+   "07-18",
+   2020,
+   "Leeds are crowned Championship champions."
+  ],
+  [
+   "07-04",
+   2023,
+   "Daniel Farke is appointed manager."
+  ]
+ ],
+ "podcasts": [
+  [
+   "The Square Ball",
+   "Award-winning fan podcast from the team behind the fanzine.",
+   "https://podcasts.apple.com/podcast/id349091786"
+  ],
+  [
+   "Inside Elland Road",
+   "The Yorkshire Evening Post's Leeds podcast.",
+   "https://podcasters.spotify.com/pod/show/inside-elland-road/"
+  ],
+  [
+   "Don't Go To Bed Just Yet",
+   "Analysis with Jonny Buchan, Adam Pope and Simon Rix, born on BBC Radio Leeds.",
+   "https://podcasts.apple.com/gb/podcast/dont-go-to-bed-just-yet-leeds-united/id1647544934"
+  ],
+  [
+   "Leeds, That!",
+   "Independent fan show recorded after every game since 2016.",
+   "https://leedsthat.com/"
+  ],
+  [
+   "The Roaring Peacock",
+   "News, results, tactics and a weekly news roundup.",
+   "https://the-roaring-peacock.castos.com/"
+  ],
+  [
+   "The Damned United Podcast",
+   "Weekly fan chat, match reaction and transfer talk.",
+   "https://podcasts.apple.com/gb/podcast/the-damned-united-podcast/id1701101887"
+  ]
+ ],
+ "social": [
+  [
+   "Official website",
+   "leedsunited.com",
+   "https://www.leedsunited.com/"
+  ],
+  [
+   "X",
+   "@LUFC",
+   "https://x.com/LUFC"
+  ],
+  [
+   "Instagram",
+   "@officialleedsunited",
+   "https://www.instagram.com/officialleedsunited/"
+  ],
+  [
+   "TikTok",
+   "@leedsunited",
+   "https://www.tiktok.com/@leedsunited"
+  ],
+  [
+   "YouTube",
+   "Search Leeds United official",
+   "https://www.youtube.com/results?search_query=Leeds+United+official"
+  ]
+ ],
+ "resultsSrc": [
+  [
+   "11v11",
+   "https://www.11v11.com/teams/leeds-united/tab/matches/season/2027/"
+  ],
+  [
+   "Football Web Pages",
+   "https://www.footballwebpages.co.uk/"
+  ]
+ ]
+}

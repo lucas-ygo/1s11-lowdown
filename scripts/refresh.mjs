@@ -1,0 +1,136 @@
+// Daily data refresh for LS11 Lowdown. Node 20+, no dependencies.
+// Needs FOOTBALL_DATA_KEY (free key from football-data.org). Without it, only news is refreshed.
+import { readFile, writeFile } from 'node:fs/promises';
+
+const API = process.env.API_BASE || 'https://api.football-data.org/v4';
+const KEY = process.env.FOOTBALL_DATA_KEY || '';
+const FILE = new URL('../data.json', import.meta.url);
+const LEEDS_ID = 341;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+const NAME = { 'Leeds United FC':'Leeds United','Arsenal FC':'Arsenal','Aston Villa FC':'Aston Villa','AFC Bournemouth':'AFC Bournemouth','Brentford FC':'Brentford','Brighton & Hove Albion FC':'Brighton & Hove Albion','Chelsea FC':'Chelsea','Coventry City FC':'Coventry City','Crystal Palace FC':'Crystal Palace','Everton FC':'Everton','Fulham FC':'Fulham','Hull City AFC':'Hull City','Ipswich Town FC':'Ipswich Town','Liverpool FC':'Liverpool','Manchester City FC':'Manchester City','Manchester United FC':'Manchester United','Newcastle United FC':'Newcastle United','Nottingham Forest FC':'Nottingham Forest','Sunderland AFC':'Sunderland','Tottenham Hotspur FC':'Tottenham Hotspur' };
+const club = n => NAME[n] || String(n).replace(/ (FC|AFC)$/, '');
+const shortTable = n => ({ 'Brighton & Hove Albion':'Brighton','AFC Bournemouth':'Bournemouth' }[n] || n);
+const fold = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+async function api(path) {
+  const r = await fetch(API + path, { headers: { 'X-Auth-Token': KEY } });
+  if (r.status === 429) { await sleep(65000); return api(path); }
+  if (!r.ok) throw new Error(`${path} -> ${r.status}`);
+  return r.json();
+}
+function ukLocal(iso) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23' }).formatToParts(new Date(iso)).map(x => [x.type, x.value]));
+  return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
+}
+const today = () => ukLocal(new Date().toISOString()).date;
+
+async function football(d) {
+  const log = [];
+  // standings
+  const st = await api('/competitions/PL/standings');
+  const rows = st.standings.find(s => s.type === 'TOTAL')?.table || [];
+  if (rows.length) {
+    d.table = rows.map(r => [shortTable(club(r.team.name)), r.playedGames, r.won, r.draw, r.lost, r.goalsFor, r.goalsAgainst, r.points]);
+    d.tableDate = new Intl.DateTimeFormat('en-GB', { timeZone:'Europe/London', day:'numeric', month:'short', year:'numeric' }).format(new Date());
+    log.push('table');
+  }
+  // Leeds matches
+  const season = new Date().getUTCMonth() >= 6 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1;
+  const m = await api(`/teams/${LEEDS_ID}/matches?season=${season}&competitions=PL`);
+  const known = new Map((d.results || []).map(r => [r.d + '|' + r.opp, r]));
+  const fixtures = [], newRes = [];
+  for (const x of m.matches) {
+    const home = club(x.homeTeam.name) === 'Leeds United', opp = club(home ? x.awayTeam.name : x.homeTeam.name), t = ukLocal(x.utcDate);
+    if (x.status === 'FINISHED') {
+      const f = home ? x.score.fullTime.home : x.score.fullTime.away, a = home ? x.score.fullTime.away : x.score.fullTime.home;
+      const old = known.get(t.date + '|' + opp);
+      const r = old || { d: t.date, opp, ha: home ? 'H' : 'A', comp: 'Premier League', ev: null, id: x.id };
+      Object.assign(r, { f, a, id: x.id });
+      if (!old) newRes.push(r);
+      known.set(t.date + '|' + opp, r);
+    } else if (['SCHEDULED', 'TIMED'].includes(x.status)) {
+      fixtures.push({ d: `${t.date} ${t.time}`, opp, ha: home ? 'H' : 'A', comp: 'Premier League' });
+    }
+  }
+  // cup fixtures we already have stay unless played
+  const cups = (d.fixtures || []).filter(f => f.comp !== 'Premier League' && f.d.slice(0, 10) >= today());
+  d.fixtures = [...fixtures, ...cups].sort((a, b) => a.d.localeCompare(b.d));
+  d.results = [...known.values()].sort((a, b) => b.d.localeCompare(a.d));
+  log.push(`fixtures ${d.fixtures.length}`, `results ${d.results.length}`);
+  // goals and red cards for results that have no events yet (free tier is 10 calls a minute)
+  for (const r of d.results.filter(r => r.ev == null && r.id)) {
+    try {
+      await sleep(7000);
+      const g = await api('/matches/' + r.id);
+      const mine = t => club(t.name) === 'Leeds United';
+      const ev = [];
+      for (const x of g.goals || []) {
+        const side = mine(x.team) ? 'L' : 'O';
+        const type = x.type === 'PENALTY' ? 'pen' : x.type === 'OWN' ? 'og' : 'g';
+        ev.push([type === 'og' ? (side === 'L' ? 'O' : 'L') : side, type, x.scorer?.name || '', String(x.minute + (x.injuryTime ? '+' + x.injuryTime : ''))]);
+      }
+      for (const b of g.bookings || []) if (/RED/.test(b.card)) ev.push([mine(b.team) ? 'L' : 'O', 'red', b.player?.name || '', String(b.minute)]);
+      ev.sort((a, b) => parseInt(a[3]) - parseInt(b[3]));
+      const lg = ev.filter(e => e[0] === 'L' && ['g', 'pen', 'og'].includes(e[1])).length, og = ev.filter(e => e[0] === 'O' && ['g', 'pen', 'og'].includes(e[1])).length;
+      r.ev = (lg === r.f && og === r.a) ? ev : [];   // only keep events that add up to the score
+      if (r.ev.length) log.push('events ' + r.d);
+    } catch (e) { r.ev = []; }
+  }
+  // scorers and assists
+  try {
+    const sc = await api('/competitions/PL/scorers?limit=200');
+    const mine = sc.scorers.filter(s => club(s.team.name) === 'Leeds United');
+    if (mine.length) {
+      d.scorers = mine.filter(s => s.goals).map(s => [s.player.name, s.goals]);
+      d.assists = mine.filter(s => s.assists).sort((a, b) => b.assists - a.assists).map(s => [s.player.name, s.assists]);
+      d.players = d.players || {};
+      for (const s of mine) {
+        const key = Object.keys(d.players).find(k => fold(k) === fold(s.player.name)) || s.player.name;
+        const p = d.players[key] = d.players[key] || {};
+        if (p.apps !== s.playedMatches) delete p.mins;   // minutes are not in the free feed, so drop stale ones
+        Object.assign(p, { apps: s.playedMatches, g: s.goals || 0, a: s.assists || 0 });
+      }
+      log.push('scorers');
+    }
+  } catch (e) { /* optional */ }
+  d.updated = today();
+  return log;
+}
+
+function strip(s) { return s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim(); }
+async function feed(url, defSrc) {
+  const r = await fetch(url, { headers: { 'User-Agent': 'LS11-Lowdown/1.0' } });
+  if (!r.ok) throw new Error(url + ' ' + r.status);
+  const xml = await r.text();
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
+    const b = m[1], g = tag => (b.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)) || [])[1] || '';
+    let t = strip(g('title')), src = strip(g('source')) || defSrc;
+    if (src && t.endsWith(' - ' + src)) t = t.slice(0, -(src.length + 3));
+    const date = new Date(strip(g('pubDate')));
+    let s = strip(g('description'));
+    if (s === t || s.startsWith(t) || /^https?:/.test(s) || s.length < 25) s = '';
+    return { t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
+  }).filter(i => i.t && /^https:\/\//.test(i.url));
+}
+async function news(d) {
+  const feeds = [
+    ['https://news.google.com/rss/search?q=%22Leeds+United%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en', 'News'],
+    ['https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml', 'BBC Sport']
+  ];
+  let items = [];
+  for (const [u, s] of feeds) { try { items.push(...await feed(u, s)); } catch (e) { console.warn('feed failed', e.message); } }
+  const seen = new Set();
+  items = items.sort((a, b) => b.ts - a.ts).filter(i => { const k = fold(i.t).slice(0, 50); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 12);
+  if (items.length >= 3) { d.news = items.map(({ t, s, date, src, url }) => ({ t, s, date, src, url })); return 'news ' + items.length; }
+  return 'news kept';
+}
+
+const d = JSON.parse(await readFile(FILE, 'utf8'));
+const log = [];
+if (KEY) { try { log.push(...await football(d)); } catch (e) { console.error('football-data failed:', e.message); process.exitCode = 0; } }
+else console.warn('No FOOTBALL_DATA_KEY set: skipping fixtures, results and table.');
+log.push(await news(d));
+const out = JSON.stringify(d, null, 1);
+await writeFile(FILE, out);
+console.log('refreshed:', log.join(', '));
