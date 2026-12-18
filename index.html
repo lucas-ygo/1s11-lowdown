@@ -195,6 +195,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
  <div class="card s4"><div class="ch"><h3>Form</h3><span class="sub">Last 5 league games</span></div><div id="form"></div></div>
  <div class="card s7"><div class="ch"><h3>Latest news</h3><a href="#news">More news</a></div><div id="hnews"></div></div>
  <div class="card s5"><div class="ch"><h3>Team news</h3><a href="#match">Match centre</a></div><div id="hinj"></div></div>
+ <div class="card s12"><div class="ch"><h3>Squad and player stats</h3><a href="#team">Open squad</a></div><p class="sub" style="margin:0">Tap any player for appearances, starts, minutes, goals, assists and cards. Updated after every game.</p></div>
  <div class="card s12"><div class="ch"><h3>On this day</h3><a href="#fans">Fan zone</a></div><div id="hotd"></div></div>
  <div class="card s12 inst"><div class="ch"><h3>Put LS11 Lowdown on your home screen</h3></div><p class="sub" style="margin:0">In Chrome, tap the ⋮ menu, then <b>Add to Home screen</b>. It then opens from its own icon like any other app.</p></div>
 </div>
@@ -227,14 +228,15 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 </section>
 
 <section id="s-fans">
-<div class="ph"><div><h2>Fan zone</h2><p>Club history, podcasts worth a listen and where to follow the club.</p></div></div>
-<div class="grid">
+<div class="ph"><div><h2>Fan zone</h2><p>Videos, podcasts, where to follow the club and Leeds history.</p></div>
+<div class="seg" role="group" aria-label="Show"><button type="button" id="fv" aria-pressed="true">Videos</button><button type="button" id="fp" aria-pressed="false">Podcasts</button><button type="button" id="ff" aria-pressed="false">Follow</button><button type="button" id="fh" aria-pressed="false">History</button></div></div>
+<div id="fpv"><div class="vg" id="vg"></div><p class="sub" style="margin:14px 0 0">Newest uploads from Leeds channels on YouTube. They open on YouTube.</p></div>
+<div id="fpp" hidden><div class="card"><div class="ch"><h3>Podcasts</h3></div><div id="pods"></div></div></div>
+<div id="fpf" hidden><div class="card"><div class="ch"><h3>Follow the club</h3></div><div id="soc"></div></div></div>
+<div id="fph" hidden><div class="grid">
  <div class="card s12"><div class="ch"><h3>On this day</h3><span class="sub" id="otdd"></span></div><div id="otd"></div></div>
- <div class="card s7"><div class="ch"><h3>Podcasts</h3></div><div id="pods"></div></div>
- <div class="card s5"><div class="ch"><h3>Official channels</h3></div><div id="soc"></div></div>
- <div class="card s12"><div class="ch"><h3>Latest videos</h3><span class="sub">From Leeds channels on YouTube</span></div><div class="vg" id="vg"></div></div>
- <div class="card s12"><div class="ch"><h3>Leeds history calendar</h3></div><div id="hist"></div></div>
-</div>
+ <div class="card s12"><div class="ch"><h3>More from the Leeds calendar</h3><span class="sub">In date order</span></div><div id="hist"></div></div>
+</div></div>
 </section>
 
 <section id="s-more">
@@ -278,7 +280,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 </div>
 </section>
 </main>
-<footer class="wrap">LS11 Lowdown is an unofficial fan project and is not affiliated with or endorsed by Leeds United FC or any other club. Club crests and names belong to their clubs and are shown only to identify teams. Fixtures, results, the table and scorers come from football-data.org, with goals and cards from ESPN, and refresh automatically through the day. Injury news, previews, history and women's and U21 fixtures and results are updated by hand (their league tables refresh automatically), so check dates.</footer>
+<footer class="wrap">LS11 Lowdown is an unofficial fan project and is not affiliated with or endorsed by Leeds United FC or any other club. Club crests and names belong to their clubs and are shown only to identify teams. Fixtures, results, the table and scorers come from football-data.org, with goals and cards from ESPN, and refresh automatically through the day. Injury news comes from the Premier League's availability feed, previews are built from the same data, and women's fixtures from the FA Women's National League site. Only the U21 fixtures and results, the club history and the podcast and social lists are kept by hand, so check dates on those.</footer>
 <nav class="bnav" aria-label="Sections" id="bnav"></nav>
 
 <script>
@@ -323,13 +325,14 @@ addEventListener('hashchange',()=>{route();scrollTo({top:0})});
 let showRes=false;
 const seg=(a,b,fn)=>{a.addEventListener('click',()=>fn(false));b.addEventListener('click',()=>fn(true))};
 seg($('bf'),$('br'),v=>{showRes=v;$('bf').setAttribute('aria-pressed',!v);$('br').setAttribute('aria-pressed',v);matches()});
+{const fs=[['fv','fpv'],['fp','fpp'],['ff','fpf'],['fh','fph']];const fsh=k=>fs.forEach(([b,p],i)=>{$(b).setAttribute('aria-pressed',i===k);$(p).hidden=i!==k});fs.forEach(([b],i)=>$(b).addEventListener('click',()=>fsh(i)))}
 {const bs=[['bn','pn'],['bt','pt']];const sh=k=>bs.forEach(([b,p],i)=>{$(b).setAttribute('aria-pressed',i===k);$(p).hidden=i!==k});bs.forEach(([b],i)=>$(b).addEventListener('click',()=>sh(i)))}
 let showU=false;seg($('bw'),$('bu'),v=>{showU=v;$('bw').setAttribute('aria-pressed',!v);$('bu').setAttribute('aria-pressed',v);academy()});
 const plink=n=>`<a class="plink" href="#p-${slug(n)}"><b>${esc(n)}</b></a>`;
 function player(s){const p=D.squad.find(x=>slug(x[1])===s);if(!p)return false;
  const st=(D.players||{})[p[1]]||{};const inj=D.injuries.find(x=>x.name===p[1]);const pos={GK:'Goalkeeper',DF:'Defender',MF:'Midfielder',FW:'Forward'}[p[2]];
  const tg=D.results.filter(r=>r.comp==='Premier League').reduce((a,r)=>a+r.f,0);
- const cells=p[2]==='GK'?[['Appearances',st.apps],['Minutes',st.mins],['Saves',st.saves],['Clean sheets',st.cs]]:[['Appearances',st.apps],['Minutes',st.mins],['Goals',st.g||(st.apps?0:undefined)],['Assists',st.a||(st.apps?0:undefined)],['Yellow cards',st.y||(st.apps?0:undefined)],['Minutes per goal involvement',(st.mins&&(st.g||st.a))?Math.round(st.mins/((st.g||0)+(st.a||0))):undefined]];
+ const cells=p[2]==='GK'?[['Appearances',st.apps],['Minutes',st.mins],['Saves',st.saves],['Clean sheets',st.cs],['Yellow cards',st.y],['Red cards',st.r]]:[['Appearances',st.apps],['Starts',st.starts],['Minutes',st.mins],['Goals',st.g||(st.apps?0:undefined)],['Assists',st.a||(st.apps?0:undefined)],['Yellow cards',st.y||(st.apps?0:undefined)],['Red cards',st.r||(st.apps?0:undefined)],['Minutes per goal involvement',(st.mins&&(st.g||st.a))?Math.round(st.mins/((st.g||0)+(st.a||0))):undefined]];
  $('pp').innerHTML=`<div class="card"><div class="phd"><span class="bign">${esc(p[0])||'–'}</span><div><h2 style="font-size:clamp(32px,5vw,46px)">${esc(p[1])}</h2><p class="sub" style="margin:6px 0 0;font-size:15px">${esc(pos)}${st.nat?' · '+esc(st.nat):''} · Leeds United</p></div>${inj?`<span class="st ${esc(inj.s)}" style="margin-left:auto">${{out:'Injured',doubt:'Doubt',back:'Returning'}[inj.s]}</span>`:''}</div>
  ${inj?`<p style="margin:14px 0 0"><b>Fitness:</b> ${esc(inj.issue)}. ${esc(inj.ret)}.</p>`:''}
  <h3 style="font-size:22px;margin-top:22px">Premier League ${esc(D.season)}</h3>
@@ -353,13 +356,13 @@ function matchCentre(){const M=D.match;const now=Date.now();const nx=D.fixtures.
  $('mchead').innerHTML=`<div class="mc" style="margin:4px auto"><div class="tm">${badge(H,'lg')}<b class="c" style="font-size:28px">${esc(H)}</b><span class="sub">${tr(H)?ord(tr(H))+' in the table':''}</span></div><div style="text-align:center"><div class="kpi" style="font-size:40px">${esc(fmt(uk(nx.d),{hour:'2-digit',minute:'2-digit'}))}</div><span class="sub">UK time</span></div><div class="tm">${badge(A,'lg')}<b class="c" style="font-size:28px">${esc(A)}</b><span class="sub">${tr(A)?ord(tr(A))+' in the table':''}</span></div></div>`;
  const same=M&&M.opp===nx.opp;
  const kv=(k,v)=>`<div class="li" style="grid-template-columns:minmax(0,120px) minmax(0,1fr);padding:9px 0"><span class="sub" style="font-size:14px">${k}</span><span>${esc(v)}</span></div>`;
- $('mcinfo').innerHTML=kv('Kick-off',fmt(uk(nx.d),{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}))+kv('Venue',nx.ha==='H'?(D.matchday?.address||'Elland Road'):'Away')+kv('Competition',nx.comp)+(same?kv('Referee',M.ref)+kv('TV',M.tv)+kv('Prediction',M.prediction):'');
+ $('mcinfo').innerHTML=kv('Kick-off',fmt(uk(nx.d),{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}))+kv('Venue',nx.ha==='H'?(D.matchday?.address||'Elland Road'):'Away')+kv('Competition',nx.comp)+(same?[['Referee',M.ref],['TV',M.tv],['Prediction',M.prediction]].filter(x=>x[1]).map(x=>kv(x[0],x[1])).join(''):'');
  $('mch2h').innerHTML=same?M.h2h.map(s=>`<p style="margin:0 0 10px">${esc(s)}</p>`).join(''):'<p class="sub">Preview coming before the match.</p>';
  $('mcl').innerHTML=D.injuries.map(x=>`<div class="li"><span class="dot ${esc(x.s)}"></span><div>${plink(x.name)}<span class="sub">${esc(x.issue)}</span></div><span class="st ${esc(x.s)}">${{out:'Out',doubt:'Doubt',back:'Returning'}[x.s]||''}</span></div>`).join('');
  $('mcoh').textContent=nx.opp+' team news';$('mcfh').textContent=nx.opp+' form';
- if(same){$('mco').innerHTML=M.oppOut.map(([n,i,s])=>`<div class="li"><span class="dot ${esc(s)}"></span><div><b>${esc(n)}</b><span class="sub">${esc(i)}</span></div><span class="st ${esc(s)}">${{out:'Out',doubt:'Doubt',back:'Available'}[s]||''}</span></div>`).join('')+`<p class="sub" style="margin:12px 0 0"><b>Predicted XI:</b> ${esc(M.oppXI)}</p>`;
+ if(same){$('mco').innerHTML=M.oppOut.map(([n,i,s])=>`<div class="li"><span class="dot ${esc(s)}"></span><div><b>${esc(n)}</b><span class="sub">${esc(i)}</span></div><span class="st ${esc(s)}">${{out:'Out',doubt:'Doubt',back:'Available'}[s]||''}</span></div>`).join('')+(M.oppXI?`<p class="sub" style="margin:12px 0 0"><b>Predicted XI:</b> ${esc(M.oppXI)}</p>`:'');
   $('mcform').innerHTML=M.oppForm.map(([o,ha,s,r])=>`<div class="li" style="padding:8px 0"><span class="pill ${esc(r)}">${esc(r)}</span><span>${ha==='H'?'v':'at'} ${esc(o)}</span><b class="c" style="font-size:18px">${esc(s)}</b></div>`).join('');
-  $('mcmgr').textContent=`Head coach ${M.oppMgr}. Currently ${M.oppPos}. ${M.oppKey}`;
+  $('mcmgr').textContent=`${M.oppMgr?'Head coach '+M.oppMgr+'. ':''}Currently ${M.oppPos}. ${M.oppKey||''}`;
   $('mcsrc').innerHTML='Preview sources: '+M.src.map(([n,u])=>`<a class="lk" href="${url(u)}">${esc(n)}</a>`).join(', ')}
  else{$('mco').innerHTML='<p class="sub">Opponent preview coming before the match.</p>';$('mcform').innerHTML='';$('mcmgr').textContent='';$('mcsrc').textContent=''}
  const MD=D.matchday;$('mctravel').innerHTML=MD&&nx.ha==='H'?MD.items.map(([k,v])=>`<div class="li" style="grid-template-columns:minmax(0,1fr);padding:9px 0"><div><b>${esc(k)}</b><span class="sub">${esc(v)}</span></div></div>`).join('')+`<p class="sub" style="margin:8px 0 0">Source: ${MD.src.map(([n,u])=>`<a class="lk" href="${url(u)}">${esc(n)}</a>`).join(', ')}</p>`:'<p class="sub">Away match. Check the home club\'s away fan guide.</p>';
@@ -429,7 +432,7 @@ function render(){
  const O=otdList();$('otdd').textContent=O.today.length?'Today':'Closest anniversaries';
  $('hotd').innerHTML=(O.today.length?O.today:O.near.slice(0,1)).map(h=>otdRow(h,O.yr)).join('');
  $('otd').innerHTML=(O.today.length?O.today:O.near).map(h=>otdRow(h,O.yr)).join('');
- $('hist').innerHTML=[...(D.history||[])].sort((a,b)=>a[0].localeCompare(b[0])).map(h=>otdRow(h,O.yr)).join('');
+ {const shown=new Set((O.today.length?O.today:O.near).map(x=>x[0]+x[1]));const mn=['January','February','March','April','May','June','July','August','September','October','November','December'];let last='';$('hist').innerHTML=[...(D.history||[])].filter(x=>!shown.has(x[0]+x[1])).sort((a,b)=>a[0].localeCompare(b[0])||a[1]-b[1]).map(x=>{const m=+x[0].slice(0,2);const hd=m!==last?`<div class="mon" style="margin:14px 0 4px">${mn[m-1]}</div>`:'';last=m;return hd+otdRow(x,O.yr)}).join('')}
  $('pods').innerHTML=(D.podcasts||[]).map(([n,d,u])=>`<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><b>${esc(n)}</b><span class="sub">${esc(d)}</span></div><a class="lk" href="${url(u)}">Listen</a></div>`).join('');
  $('soc').innerHTML=(D.social||[]).map(([n,h,u])=>`<div class="li" style="grid-template-columns:minmax(0,1fr) auto"><div><b>${esc(n)}</b><span class="sub">${esc(h)}</span></div><a class="lk" href="${url(u)}">Open</a></div>`).join('');
 }

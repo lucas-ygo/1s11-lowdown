@@ -942,66 +942,46 @@
  ],
  "injuries": [
   {
-   "name": "Brenden Aaronson",
-   "issue": "Mid-foot fracture, needs surgery",
-   "ret": "About three months (mid-March)",
+   "name": "Noah Okafor",
+   "issue": "Thigh injury",
+   "ret": "Expected back 1 Jan",
    "s": "out"
   },
   {
-   "name": "Noah Okafor",
-   "issue": "Adductor strain",
-   "ret": "About three weeks (early January)",
+   "name": "Brenden Aaronson",
+   "issue": "Foot injury",
+   "ret": "Unknown return date",
    "s": "out"
   },
   {
    "name": "Mateo Joseph",
    "issue": "Knee injury",
-   "ret": "Expected to miss the rest of the season",
+   "ret": "Unknown return date",
    "s": "out"
   },
   {
-   "name": "Dominic Calvert-Lewin",
-   "issue": "Fitness doubt",
-   "ret": "Late call for Fulham",
-   "s": "doubt"
-  },
-  {
    "name": "Gabriel Gudmundsson",
-   "issue": "Fitness doubt",
-   "ret": "Late call for Fulham",
+   "issue": "Knock",
+   "ret": "75% chance of playing",
    "s": "doubt"
   },
   {
    "name": "James Justin",
-   "issue": "Fitness doubt",
-   "ret": "Late call for Fulham",
+   "issue": "Knock",
+   "ret": "75% chance of playing",
    "s": "doubt"
   },
   {
-   "name": "Anton Stach",
-   "issue": "Hip niggles",
-   "ret": "Trained fully all week",
-   "s": "back"
-  },
-  {
-   "name": "Daniel James",
-   "issue": "Returning from injury",
-   "ret": "Back in training",
-   "s": "back"
+   "name": "Dominic Calvert-Lewin",
+   "issue": "Knock",
+   "ret": "75% chance of playing",
+   "s": "doubt"
   }
  ],
  "injurySrc": [
   [
-   "Leeds United (11 Dec)",
-   "https://www.leedsunited.com/en/news/daniel-farke-reveals-injury-update-ahead-of-liverpool-with-attackers-out-and-surgery-required"
-  ],
-  [
-   "Yahoo Sports (17 Dec)",
-   "https://sports.yahoo.com/soccer/articles/no-indication-anyone-wants-january-142024603.html"
-  ],
-  [
-   "MOT Leeds News (16 Dec)",
-   "https://motleedsnews.com/injuries/early-leeds-united-team-news-vs-fulham-three-players-already-ruled-out-with-duo-long-term"
+   "Premier League injury and availability feed",
+   "https://fantasy.premierleague.com/"
   ]
  ],
  "tin": [
@@ -1206,10 +1186,22 @@
  "match": {
   "opp": "Fulham",
   "oppMgr": "Alvaro Arbeloa",
-  "oppPos": "16th, one point above the relegation places",
+  "oppPos": "16th with 13 points from 15 games",
   "oppForm": [
    [
-    "Man City",
+    "Brentford",
+    "H",
+    "0-2",
+    "L"
+   ],
+   [
+    "Everton",
+    "A",
+    "2-2",
+    "D"
+   ],
+   [
+    "Tottenham Hotspur",
     "A",
     "1-1",
     "D"
@@ -1221,77 +1213,59 @@
     "L"
    ],
    [
-    "Tottenham",
+    "Manchester City",
     "A",
     "1-1",
     "D"
-   ],
-   [
-    "Everton",
-    "A",
-    "2-2",
-    "D"
-   ],
-   [
-    "Brentford",
-    "H",
-    "0-2",
-    "L"
    ]
   ],
   "h2h": [
-   "Leeds have won four of their last five top-flight home games against Fulham.",
-   "The one defeat in that run was 3-2 in October 2022.",
-   "Last season at Elland Road Leeds won 1-0, Lukas Nmecha scoring in the 91st minute in January."
+   "Recent Premier League meetings: Leeds 1-0 Fulham (Jan 2026, Leeds won); Fulham 1-0 Leeds (Sept 2025, Fulham won)."
   ],
   "oppOut": [
    [
-    "Joshua King",
-    "Ankle",
+    "Benjamin Lecomte",
+    "Achilles injury, unknown return date",
+    "out"
+   ],
+   [
+    "Smith Rowe",
+    "Hip injury, 75% chance of playing",
+    "doubt"
+   ],
+   [
+    "Oscar Bobb",
+    "Groin injury, expected back 16 Jan",
+    "out"
+   ],
+   [
+    "Josh King",
+    "Ankle injury, expected back 16 Jan",
     "out"
    ],
    [
     "Ryan Sessegnon",
-    "Hamstring",
-    "out"
-   ],
-   [
-    "Oscar Bobb",
-    "Groin",
-    "out"
-   ],
-   [
-    "Benjamin Lecomte",
-    "Achilles",
+    "Thigh injury, unknown return date",
     "out"
    ],
    [
     "Hugo Larsson",
-    "Muscle",
+    "Muscular injury, 75% chance of playing",
     "doubt"
-   ],
-   [
-    "Emile Smith Rowe",
-    "Groin",
-    "doubt"
-   ],
-   [
-    "Calvin Bassey",
-    "Back from suspension",
-    "back"
    ]
   ],
   "oppXI": "Leno; Tete, Affengruber, Bassey, Robinson; Berge, Charles; Iwobi, Palacios, Kevin; Muniz",
-  "oppKey": "Rodrigo Muniz leads the line, with Alex Iwobi and Kevin the main creative threats.",
+  "oppKey": "Rodrigo Muniz is their top scorer with 4 league goals and 1 assist.",
   "ref": "To be confirmed",
   "tv": "Not live on UK TV. Saturday 15:00 kick-offs are blacked out in the UK. Highlights on Match of the Day.",
   "prediction": "Sports Mole predicts Leeds 2-0 Fulham",
   "src": [
    [
-    "Sports Mole preview",
-    "https://www.sportsmole.co.uk/football/leeds-united/preview/leeds-vs-fulham-prediction-team-news-lineups_611335.html"
+    "Premier League, football-data.org and ESPN",
+    "https://www.premierleague.com/"
    ]
-  ]
+  ],
+  "auto": true
  },
  "matchday": {
   "venue": "Elland Road",
@@ -1331,10 +1305,22 @@
    "apps": 15,
    "mins": 1350,
    "saves": 49,
-   "cs": 6
+   "cs": 6,
+   "starts": 15,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
   },
   "Michael Zetterer": {
-   "nat": "Germany"
+   "nat": "Germany",
+   "apps": 0,
+   "starts": 0,
+   "mins": 0,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
   },
   "Jayden Bogle": {
    "nat": "England",
@@ -1342,27 +1328,59 @@
    "mins": 1171,
    "g": 2,
    "y": 5,
-   "a": 0
+   "a": 0,
+   "starts": 14,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Gabriel Gudmundsson": {
    "nat": "Sweden",
    "apps": 12,
    "mins": 985,
    "a": 2,
-   "y": 2
+   "y": 2,
+   "starts": 12,
+   "g": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Tarik Muharemović": {
    "nat": "Bosnia and Herzegovina",
    "apps": 15,
    "mins": 1350,
    "a": 2,
-   "y": 1
+   "y": 1,
+   "starts": 15,
+   "g": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Joe Rodon": {
-   "nat": "Wales"
+   "nat": "Wales",
+   "apps": 5,
+   "starts": 3,
+   "mins": 218,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Jaka Bijol": {
-   "nat": "Slovenia"
+   "nat": "Slovenia",
+   "apps": 6,
+   "starts": 3,
+   "mins": 258,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "James Justin": {
    "nat": "England",
@@ -1370,53 +1388,107 @@
    "mins": 1274,
    "g": 1,
    "y": 2,
-   "a": 0
+   "a": 0,
+   "starts": 15,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Nico Elvedi": {
    "nat": "Switzerland",
    "apps": 13,
    "mins": 1120,
    "a": 1,
-   "y": 1
+   "y": 1,
+   "starts": 12,
+   "g": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Ethan Ampadu": {
    "nat": "Wales",
    "apps": 15,
    "mins": 1350,
-   "a": 2,
-   "y": 4
+   "a": 1,
+   "y": 4,
+   "starts": 15,
+   "g": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Daniel James": {
-   "nat": "Wales"
+   "nat": "Wales",
+   "apps": 5,
+   "starts": 1,
+   "mins": 162,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Sean Longstaff": {
    "nat": "England",
-   "apps": 15,
+   "apps": 11,
    "g": 2,
    "a": 1,
-   "y": 3
+   "y": 3,
+   "starts": 6,
+   "r": 0,
+   "saves": 0,
+   "cs": 0,
+   "mins": 494
   },
   "Brenden Aaronson": {
    "nat": "United States",
-   "apps": 14,
+   "apps": 12,
    "g": 1,
-   "a": 0
+   "a": 0,
+   "starts": 3,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0,
+   "mins": 380
   },
   "Anton Stach": {
    "nat": "Germany",
-   "apps": 14,
+   "apps": 13,
    "g": 1,
-   "a": 0
+   "a": 0,
+   "starts": 7,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0,
+   "mins": 772
   },
   "Ao Tanaka": {
    "nat": "Japan",
    "apps": 14,
-   "mins": 996,
+   "mins": 997,
    "a": 1,
-   "y": 2
+   "y": 2,
+   "starts": 13,
+   "g": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Ilia Gruev": {
-   "nat": "Bulgaria"
+   "nat": "Bulgaria",
+   "apps": 2,
+   "starts": 0,
+   "mins": 10,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Dominic Calvert-Lewin": {
    "nat": "England",
@@ -1424,20 +1496,35 @@
    "mins": 1303,
    "g": 7,
    "a": 2,
-   "y": 3
+   "y": 3,
+   "starts": 15,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Harry Wilson": {
    "nat": "Wales",
    "apps": 13,
    "mins": 485,
-   "a": 2,
-   "y": 2
+   "a": 1,
+   "y": 2,
+   "starts": 4,
+   "g": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Lukas Nmecha": {
    "nat": "Germany",
    "apps": 13,
-   "mins": 263,
-   "a": 2
+   "mins": 257,
+   "a": 2,
+   "starts": 1,
+   "g": 0,
+   "y": 0,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Noah Okafor": {
    "nat": "Switzerland",
@@ -1445,16 +1532,35 @@
    "mins": 744,
    "g": 4,
    "y": 1,
-   "a": 0
+   "a": 0,
+   "starts": 10,
+   "r": 0,
+   "saves": 0,
+   "cs": 0
   },
   "Wilfried Gnonto": {
-   "nat": "Italy"
+   "nat": "Italy",
+   "apps": 0,
+   "starts": 0,
+   "mins": 0,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
   },
-  "Ditmir Hodja": {}
+  "Ditmir Hodja": {
+   "apps": 0,
+   "starts": 0,
+   "mins": 0,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
+  }
  },
  "playersSrc": [
-  "VAVEL Leeds United stats",
-  "https://www.vavel.com/en/data/leeds-united/stats"
+  "ESPN match data (league games only)",
+  "https://www.espn.com/soccer/team/_/id/357/leeds-united"
  ],
  "women": {
   "name": "Leeds United Women",
