@@ -16,3 +16,6 @@ Goal and red-card events for new league results are fetched automatically from E
 
 ## Local preview
 `python3 -m http.server` then open http://localhost:8000
+
+## YouTube videos
+The News tab has a Videos view fed by `youtube-channels.json` (channel name and channel id). To add a channel, add an entry with its id (it starts with UC and is in the channel's page source) and the next refresh picks it up. Shorts are skipped.

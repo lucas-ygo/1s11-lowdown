@@ -25,6 +25,7 @@ a{color:inherit}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .bar{background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top)}
 .bar .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}.vd{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit}.vd img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#0F2557}.vd b{font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vd:hover b{text-decoration:underline}
 .brand{font:800 22px "Barlow Condensed";letter-spacing:.6px}
 .brand small{display:block;font:500 11.5px Inter;color:#9fb1d8;letter-spacing:0}
 .upd{margin-left:auto;font-size:12.5px;color:#9fb1d8;text-align:right}
@@ -252,7 +253,8 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 
 <section id="s-news">
 <div class="ph"><div><h2>News and transfers</h2><p>Every story links to where it came from.</p></div>
-<div class="seg" role="group" aria-label="Show"><button type="button" id="bn" aria-pressed="true">News</button><button type="button" id="bt" aria-pressed="false">Transfers</button></div></div>
+<div class="seg" role="group" aria-label="Show"><button type="button" id="bn" aria-pressed="true">News</button><button type="button" id="bt" aria-pressed="false">Transfers</button><button type="button" id="bv" aria-pressed="false">Videos</button></div></div>
+<div id="pv" hidden><div class="vg" id="vg"></div><p class="sub" style="margin:14px 0 0">Newest uploads from Leeds channels on YouTube. Videos open on YouTube.</p></div>
 <div id="pn">
  <div class="nl" id="nw"></div>
 </div>
@@ -319,7 +321,7 @@ addEventListener('hashchange',()=>{route();scrollTo({top:0})});
 let showRes=false;
 const seg=(a,b,fn)=>{a.addEventListener('click',()=>fn(false));b.addEventListener('click',()=>fn(true))};
 seg($('bf'),$('br'),v=>{showRes=v;$('bf').setAttribute('aria-pressed',!v);$('br').setAttribute('aria-pressed',v);matches()});
-seg($('bn'),$('bt'),v=>{$('bn').setAttribute('aria-pressed',!v);$('bt').setAttribute('aria-pressed',v);$('pn').hidden=v;$('pt').hidden=!v});
+{const bs=[['bn','pn'],['bt','pt'],['bv','pv']];const sh=k=>bs.forEach(([b,p],i)=>{$(b).setAttribute('aria-pressed',i===k);$(p).hidden=i!==k});bs.forEach(([b],i)=>$(b).addEventListener('click',()=>sh(i)))}
 let showU=false;seg($('bw'),$('bu'),v=>{showU=v;$('bw').setAttribute('aria-pressed',!v);$('bu').setAttribute('aria-pressed',v);academy()});
 const plink=n=>`<a class="plink" href="#p-${slug(n)}"><b>${esc(n)}</b></a>`;
 function player(s){const p=D.squad.find(x=>slug(x[1])===s);if(!p)return false;
@@ -418,6 +420,7 @@ function render(){
  const hw=lg.filter(r=>r.ha==='H'),aw=lg.filter(r=>r.ha==='A');const pts=a=>a.reduce((s,r)=>s+(res(r)==='W'?3:res(r)==='D'?1:0),0);
  $('rec').innerHTML=[['Won, drawn, lost',`${w} · ${d} · ${lo}`],['Goals for, against',`${gf} · ${ga}`],['Clean sheets',cs],['Home points',`${pts(hw)} from ${hw.length}`],['Away points',`${pts(aw)} from ${aw.length}`],['Goalkeeping',D.keeper]].map(([a,b])=>`<div class="li" style="grid-template-columns:minmax(0,1fr) auto;padding:9px 0"><span class="sub" style="font-size:14px">${a}</span><b>${esc(b)}</b></div>`).join('');
 
+ $('vg').innerHTML=(D.videos||[]).map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)} · ${esc(short(v.date))}</span></a>`).join('')||'<p class="sub">No videos yet. They appear after the next refresh.</p>';
  $('nw').innerHTML=D.news.map(x=>`<article class="n"><h3>${esc(x.t)}</h3>${x.s?`<p>${esc(x.s)}</p>`:''}<div class="src">${esc(short(x.date))} · <a href="${url(x.url)}">${esc(x.src)}</a></div></article>`).join('');
  matchCentre();academy();
  const O=otdList();$('otdd').textContent=O.today.length?'Today':'Closest anniversaries';

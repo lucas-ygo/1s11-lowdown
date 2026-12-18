@@ -143,11 +143,35 @@ async function news(d) {
   return 'news kept';
 }
 
+// Latest YouTube videos from the channels listed in youtube-channels.json (keyless channel RSS feeds)
+async function videos(d) {
+  const chans = JSON.parse(await readFile(new URL('../youtube-channels.json', import.meta.url), 'utf8'));
+  const all = [];
+  for (const c of chans) {
+    try {
+      const r = await fetch('https://www.youtube.com/feeds/videos.xml?channel_id=' + c.id, { headers: { 'User-Agent': 'LS11-Lowdown/1.0' } });
+      if (!r.ok) throw new Error(c.name + ' ' + r.status);
+      const xml = await r.text();
+      for (const m of xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)) {
+        const g = tag => (m[1].match(new RegExp(`<${tag}>([^<]*)</${tag}>`)) || [])[1] || '';
+        const t = strip(g('title')), id = g('yt:videoId'), pub = g('published');
+        if (!t || !id || /#shorts?\b/i.test(t)) continue;
+        all.push({ id, t, ch: c.name, ts: +new Date(pub), date: pub.slice(0, 10) });
+      }
+    } catch (e) { console.warn('youtube failed', e.message); }
+  }
+  const seen = new Set(), per = {};
+  const items = all.sort((a, b) => b.ts - a.ts).filter(v => !seen.has(v.id) && seen.add(v.id) && (per[v.ch] = (per[v.ch] || 0) + 1) <= 5).slice(0, 18);
+  if (items.length >= 3) { d.videos = items.map(({ id, t, ch, date }) => ({ id, t, ch, date })); return 'videos ' + items.length; }
+  return 'videos kept';
+}
+
 const d = JSON.parse(await readFile(FILE, 'utf8'));
 const log = [];
 if (KEY) { try { log.push(...await football(d)); } catch (e) { console.error('football-data failed:', e.message); process.exitCode = 0; } }
 else console.warn('No FOOTBALL_DATA_KEY set: skipping fixtures, results and table.');
 log.push(await news(d));
+log.push(await videos(d));
 const out = JSON.stringify(d, null, 1);
 await writeFile(FILE, out);
 console.log('refreshed:', log.join(', '));
