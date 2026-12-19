@@ -4,12 +4,6 @@
  "manager": "Daniel Farke",
  "fixtures": [
   {
-   "d": "2026-12-19 15:00",
-   "opp": "Fulham",
-   "ha": "H",
-   "comp": "Premier League"
-  },
-  {
    "d": "2026-12-26 12:30",
    "opp": "Aston Villa",
    "ha": "A",
@@ -625,13 +619,13 @@
   ],
   [
    "Manchester City",
-   15,
-   8,
+   16,
+   9,
    4,
    3,
-   30,
+   31,
    20,
-   28
+   31
   ],
   [
    "Brighton",
@@ -655,32 +649,52 @@
   ],
   [
    "Brentford",
-   15,
+   16,
    6,
    7,
-   2,
-   28,
-   13,
+   3,
+   29,
+   17,
+   25
+  ],
+  [
+   "Leeds United",
+   16,
+   6,
+   7,
+   3,
+   19,
+   12,
+   25
+  ],
+  [
+   "Newcastle United",
+   16,
+   7,
+   4,
+   5,
+   25,
+   21,
+   25
+  ],
+  [
+   "Bournemouth",
+   16,
+   7,
+   4,
+   5,
+   22,
+   21,
    25
   ],
   [
    "Hull City",
-   15,
+   16,
    6,
    6,
-   3,
+   4,
    21,
-   14,
-   24
-  ],
-  [
-   "Leeds United",
    15,
-   6,
-   6,
-   3,
-   19,
-   12,
    24
   ],
   [
@@ -701,26 +715,6 @@
    3,
    27,
    23,
-   22
-  ],
-  [
-   "Newcastle United",
-   15,
-   6,
-   4,
-   5,
-   21,
-   20,
-   22
-  ],
-  [
-   "Bournemouth",
-   15,
-   6,
-   4,
-   5,
-   21,
-   21,
    22
   ],
   [
@@ -755,23 +749,23 @@
   ],
   [
    "Coventry City",
-   15,
+   16,
    5,
    0,
-   10,
+   11,
    16,
-   33,
+   34,
    15
   ],
   [
    "Fulham",
-   15,
+   16,
    2,
-   7,
+   8,
    6,
    15,
    20,
-   13
+   14
   ],
   [
    "Sunderland",
@@ -1033,24 +1027,6 @@
    "issue": "Knee injury",
    "ret": "Unknown return date",
    "s": "out"
-  },
-  {
-   "name": "Gabriel Gudmundsson",
-   "issue": "Knock",
-   "ret": "75% chance of playing",
-   "s": "doubt"
-  },
-  {
-   "name": "James Justin",
-   "issue": "Knock",
-   "ret": "75% chance of playing",
-   "s": "doubt"
-  },
-  {
-   "name": "Dominic Calvert-Lewin",
-   "issue": "Knock",
-   "ret": "75% chance of playing",
-   "s": "doubt"
   }
  ],
  "injurySrc": [
@@ -1179,27 +1155,65 @@
  ],
  "news": [
   {
-   "t": "Leeds United vs Fulham live: Early team news, predicted line-up, coverage details",
-   "s": "Early team news as Leeds United face Fulham in their final home game of the year.",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-noah-okafor-brenden-aaronson-dominic-calvert-lewin-gabi-gudmundsson-james-justin-9515379",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/18/15/2026_12_18_15_41_38_513_ASH_0F980A1375334CDD84C26CA8BF32A08A.JPG?width=1200&auto=webp&crop=3%3A2"
-  },
-  {
-   "t": "Leeds United vs Fulham: Early team news, predicted line-up, coverage details",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZFJHVW5rQnE5VDdiN3FyMFZzVG5JOU02Q18tYlk2NHp1ekExWHc0S3AtdlAta2lkMV85MnZtYm5BUEkweFMzNURBSWpobUxoMVQwaDFfQ1BJU3owMF91b1Q3ZjFwWVVTTWVaUFhyUjhFU3lYN1hDODRxZV9lSWQzRmd5Zk9scjlieDJhRl80SGFBR0tOZmNhc3hjV2s2OHRCZ0xnSjJ4SWM1VFlHblJnQmY0bzVJNU4wVUpTM2pnNExtOTRXSGFLNTJzTGZib1VSTV8yZC16d2JtNWJPeFBydjVSY0pYczBJQ3NDN1Q5ZDdHSXphWDRkS19vSlZ1a25QT0tSNWN3?oc=5"
-  },
-  {
-   "t": "Leeds United chasing history! The OPTA stats behind Leeds United vs Fulham",
+   "t": "Harry Wilson on 'difficult' reunion and another chance to show Elland Road confidence",
    "s": "",
    "date": "2026-12-19",
    "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/leeds-united-chasing-history-the-opta-stats-behind-leeds-united-vs-fulham",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/7FdNPlN2S974gjsURby4JA/7d799de31da27da0f889d4a1a5866049/Ethan_Ampadu_Chelsea_Nov_26_Celebrating_goal.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.leedsunited.com/en/news/harry-wilson-on-difficult-reunion-and-another-chance-to-show-elland-road-confidence",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/6S57xNhDAoKynEIOpN5xYf/a1194f79950eeab74c5a210e427f82fc/MB_Leeds_United_Fulham_20261219_133216_1254.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Daniel Farke names starting XI for final home clash of 2026",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/mPEHaGizzJvFwhPesXvJu/fbcc01eac06b21373b3935e3f2d6d050/BR_Leeds_Utd_Ipswich_051226-29.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Leeds United team news vs Fulham confirmed with decision taken on three injury doubts",
+   "s": "Daniel Farke has confirmed his starting-XI for Saturday’s Premier League meeting with Fulham at Elland Road",
+   "date": "2026-12-19",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-fulham-9516925",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/15/8/40/01M93JGNFF5EAWRYWY8SB1E5TH.jpeg?width=1200&auto=webp&trim=0%2C4%2C142%2C0"
+  },
+  {
+   "t": "Skiing champion, a lucky pig and more! Five things we learnt about Jaka",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/skiing-champion-a-lucky-pig-and-more-five-things-we-learnt-about-jaka",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/2WKnsbgPS8fgRtb16zoZnd/48d9396bbf49e7c950324d89387fb566/Jaka_Bijol_RB_Leipzig_Aug_26_Clapping_fans_captain_armband.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Can I watch Leeds United vs Fulham on TV? Live stream anywhere",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "FourFourTwo",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3R3M2t4clktaU00YUhQRF90bkRxcHhPeU5FS3lVZWQtYkJXbi1xNnhfdngzSmpBX2pqR1h2SmdpNjNkMlZ0blU4bnhYaXRIS2QyNGVPcjVhUWl0VHV0cG9XSm5LNmlnZ1NxOWJBSFJqTEV3SXFvOFN0UG9fcDJSaS1qVmVzRElwVFpwdFgzRlZPOWZKNXc?oc=5"
+  },
+  {
+   "t": "Leeds United vs Fulham live: Updates from Elland Road, coverage details",
+   "s": "Live updates as Leeds United face Fulham in their final home game of the year.",
+   "date": "2026-12-19",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-noah-okafor-brenden-aaronson-dominic-calvert-lewin-gabi-gudmundsson-james-justin-9515379",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/14/46/GettyImages-2310684865-(1).jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "Leeds United vs Fulham predictions: Premier League bet builder, tips and odds",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "The Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWJGbzM0SDFuSTBGSFc3OThMZ2RHdEhpWnNvTC1SaUg3dkhqRmtBTlc2b2dlMjVqelVJQWROZWFkdEdUdW9ITDB0cEM2cDEzOEFaRVQwUjIyX2FUS0x3bmNSSzhEcERIZHBDLVhzVFN6S193eDNibElrRWpDT250TVBxYzdZYzF2MUE?oc=5"
+  },
+  {
+   "t": "Leeds United chasing history! The OPTA stats behind #LEEFUL",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds United",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUwxakIxeDJOVWtlUXlIZi12dGx4X2tDZFhZbFp6SmRpY3ZkOUVzQlRPNUhTX0N0YUNMb0lsRGdCaGFTV1pTXy1zV1U1Z0RoRG80d0JYXzA4Q2RwSnZOZjg0TVUwUmxnbVNoOGpJcXc5Ymd3bFhIcFdlVERCZ1VKZ1ROUVBDQ01KQjg3MmpiNkFuMjdDNXhjTUhqS0lobm1yN3hkYlY5c3p1bzJ3eUE?oc=5"
   },
   {
    "t": "Is Leeds United vs Fulham on TV? Coverage details and kick-off time at Elland Road",
@@ -1259,123 +1273,129 @@
    "date": "2026-12-18",
    "src": "Goal.com",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnN2UTRzQ1BLUjJpdWZReXpSZDZoX3pLZXFLRlN1NTRJeDlHb3Q2QzJIYjdMd0Y1U2pDNlQ2OGJnMVVicEpDZS1FU1RrMkJrYS0xc1paaWtSV2hfNkFPampfLTRSVW82ZXhDWW1WLXhlanNQY0llVnhBS3Z1b0xZSDljdXc4aXc0b3NsTjEyZkR0d2FUZE81SG5EQ0tVekUxcHFFVHB5ZDc0bUV2bkZR?oc=5"
-  },
-  {
-   "t": "U21s Team News: Lienou returns to side to face West Ham",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/u21s-team-news-lienou-returns-to-side-to-face-west-ham",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/6gZ7c5ACjYibXVBTL0uuN/f79691b603d923264dd39dfa9f3ea2b3/Lienou_arrival.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Abbie Graham emphasises maintaining standards ahead of Blackburn clash",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/abbie-graham-emphasises-maintaining-standards-ahead-of-blackburn-clash",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/2xJpMOu966S3tVlUBj38Ou/c378244143a20f742f25c6456dbb00a3/MB_Liverpool_Feds_Leeds_United_W_20261129_135853_7646.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Women close out 2026 with trip to Blackburn Rovers",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/women-close-out-2026-with-trip-to-blackburn-rovers",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/42wZ7fDLL6J2mxMoDq9caM/63cfe5caa37e3ecc5dc2a033ca681fb6/MBP08864.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Leeds handed transfer update as club hit with point deduction after breaking agreement",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Daily Express",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTk1LMWYyeUZpMlB1Qkd6RG5iWnBWRXJnSEt2VDAxR1RUanA3Wk1rT3NuLThmQzk1TU1xaEx2d1Q4RHZteE9DbExleW9jdXR3MnhUY1JBLUh6MzlxUGVndWdPMW1nWlBuTVRUd3VjQmhFS09zYjFIU3p0ektyamFLRFVfN1NDYTd1OFVBTWcxS01NZGRKLU9ZeGdVQVRyZ9IBowFBVV95cUxOaEFwMEpDZ0kzcDJ3Vnd5SU94TzQxYkxVb0tmcHQ2RE9jRS1kSHFUWDQtRVhkZ0l1WWJvY0pkdmlScDQ1LS14U29OSVZFZFkxMUhJYWp1d2Z1aWxOeXNwM3RMVGcyb1dRMy0xZXBOcEs0OVMwc0JEVnV3bHJMNVpNMS02RFVkY2hGWTJSYkJuMjdKQ3NFZTUydjRVSjNzdnZNa1Zv?oc=5"
-  },
-  {
-   "t": "Matchday programmes on sale for Fulham clash",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/matchday-programmes-on-sale-for-fulham-clash",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/7unpj3z3cJ0nyuYOECkZLZ/f843d7213df9cbd793846ebcf214e599/WILSON_COVER_1.jpg?w=1200&h=630&fit=crop&f=face"
   }
  ],
  "match": {
-  "opp": "Fulham",
-  "oppMgr": "Alvaro Arbeloa",
-  "oppPos": "16th with 13 points from 15 games",
+  "opp": "Aston Villa",
+  "oppPos": "11th with 22 points from 15 games",
   "oppForm": [
    [
-    "Brentford",
+    "Coventry City",
+    "A",
+    "6-0",
+    "W"
+   ],
+   [
+    "Crystal Palace",
     "H",
-    "0-2",
-    "L"
+    "3-3",
+    "D"
    ],
    [
     "Everton",
+    "H",
+    "2-1",
+    "W"
+   ],
+   [
+    "Ipswich Town",
     "A",
     "2-2",
     "D"
    ],
    [
-    "Tottenham Hotspur",
-    "A",
-    "1-1",
-    "D"
-   ],
-   [
-    "Bournemouth",
+    "Sunderland",
     "H",
-    "1-2",
-    "L"
-   ],
-   [
-    "Manchester City",
-    "A",
-    "1-1",
+    "0-0",
     "D"
    ]
   ],
-  "h2h": [
-   "Recent Premier League meetings: Leeds 1-0 Fulham (Jan 2026, Leeds won); Fulham 1-0 Leeds (Sept 2025, Fulham won)."
-  ],
+  "oppKey": "Nicolas Jackson is their top scorer with 9 league goals and 1 assist.",
   "oppOut": [
    [
-    "Benjamin Lecomte",
-    "Achilles injury, unknown return date",
+    "Victor Lindelöf",
+    "Hamstring injury, expected back 2 Jan",
     "out"
    ],
    [
-    "Smith Rowe",
-    "Hip injury, 75% chance of playing",
-    "doubt"
-   ],
-   [
-    "Oscar Bobb",
-    "Groin injury, expected back 16 Jan",
+    "Amadou Onana",
+    "Knee injury, unknown return date",
     "out"
    ],
    [
-    "Josh King",
-    "Ankle injury, expected back 16 Jan",
+    "Leon Goretzka",
+    "Unspecified injury, expected back 16 Jan",
     "out"
-   ],
-   [
-    "Ryan Sessegnon",
-    "Thigh injury, unknown return date",
-    "out"
-   ],
-   [
-    "Hugo Larsson",
-    "Muscular injury, 75% chance of playing",
-    "doubt"
    ]
   ],
-  "oppXI": "Leno; Tete, Affengruber, Bassey, Robinson; Berge, Charles; Iwobi, Palacios, Kevin; Muniz",
-  "oppKey": "Rodrigo Muniz is their top scorer with 4 league goals and 1 assist.",
-  "ref": "To be confirmed",
-  "tv": "Not live on UK TV. Saturday 15:00 kick-offs are blacked out in the UK. Highlights on Match of the Day.",
-  "prediction": "Sports Mole predicts Leeds 2-0 Fulham",
+  "h2hList": [
+   {
+    "d": "2026-02-21",
+    "ha": "A",
+    "f": 1,
+    "a": 1
+   },
+   {
+    "d": "2025-11-23",
+    "ha": "H",
+    "f": 1,
+    "a": 2
+   },
+   {
+    "d": "2023-01-13",
+    "ha": "A",
+    "f": 1,
+    "a": 2
+   },
+   {
+    "d": "2022-10-02",
+    "ha": "H",
+    "f": 0,
+    "a": 0
+   },
+   {
+    "d": "2022-03-10",
+    "ha": "H",
+    "f": 0,
+    "a": 3
+   },
+   {
+    "d": "2022-02-09",
+    "ha": "A",
+    "f": 3,
+    "a": 3
+   },
+   {
+    "d": "2021-02-27",
+    "ha": "H",
+    "f": 0,
+    "a": 1
+   },
+   {
+    "d": "2020-10-23",
+    "ha": "A",
+    "f": 3,
+    "a": 0
+   },
+   {
+    "d": "2004-02-07",
+    "ha": "A",
+    "f": 0,
+    "a": 2
+   },
+   {
+    "d": "2003-12-26",
+    "ha": "H",
+    "f": 0,
+    "a": 0
+   }
+  ],
+  "h2hTally": {
+   "w": 3,
+   "d": 6,
+   "l": 5,
+   "n": 14
+  },
   "src": [
    [
     "Premier League, football-data.org and ESPN",
@@ -1383,74 +1403,7 @@
    ]
   ],
   "auto": true,
-  "h2hList": [
-   {
-    "d": "2026-01-17",
-    "ha": "H",
-    "f": 1,
-    "a": 0
-   },
-   {
-    "d": "2025-09-13",
-    "ha": "A",
-    "f": 0,
-    "a": 1
-   },
-   {
-    "d": "2023-04-22",
-    "ha": "A",
-    "f": 1,
-    "a": 2
-   },
-   {
-    "d": "2022-10-23",
-    "ha": "H",
-    "f": 2,
-    "a": 3
-   },
-   {
-    "d": "2021-03-19",
-    "ha": "A",
-    "f": 2,
-    "a": 1
-   },
-   {
-    "d": "2020-09-19",
-    "ha": "H",
-    "f": 4,
-    "a": 3
-   },
-   {
-    "d": "2004-03-13",
-    "ha": "A",
-    "f": 0,
-    "a": 2
-   },
-   {
-    "d": "2003-12-14",
-    "ha": "H",
-    "f": 3,
-    "a": 2
-   },
-   {
-    "d": "2003-04-22",
-    "ha": "H",
-    "f": 2,
-    "a": 0
-   },
-   {
-    "d": "2002-12-07",
-    "ha": "A",
-    "f": 0,
-    "a": 1
-   }
-  ],
-  "h2hTally": {
-   "w": 5,
-   "d": 1,
-   "l": 6,
-   "n": 12
-  }
+  "h2h": []
  },
  "matchday": {
   "venue": "Elland Road",
@@ -1510,14 +1463,14 @@
   "Jayden Bogle": {
    "nat": "England",
    "apps": 14,
-   "mins": 1171,
    "g": 2,
    "y": 5,
    "a": 0,
    "starts": 14,
    "r": 0,
    "saves": 0,
-   "cs": 0
+   "cs": 0,
+   "mins": 1171
   },
   "Gabriel Gudmundsson": {
    "nat": "Sweden",
@@ -1570,14 +1523,14 @@
   "James Justin": {
    "nat": "England",
    "apps": 15,
-   "mins": 1274,
    "g": 1,
    "y": 2,
    "a": 0,
    "starts": 15,
    "r": 0,
    "saves": 0,
-   "cs": 0
+   "cs": 0,
+   "mins": 1274
   },
   "Nico Elvedi": {
    "nat": "Switzerland",
@@ -1666,14 +1619,14 @@
   "Dominic Calvert-Lewin": {
    "nat": "England",
    "apps": 15,
-   "mins": 1303,
    "g": 7,
    "a": 2,
    "y": 3,
    "starts": 15,
    "r": 0,
    "saves": 0,
-   "cs": 0
+   "cs": 0,
+   "mins": 1303
   },
   "Harry Wilson": {
    "nat": "Wales",
@@ -2164,20 +2117,20 @@
     5,
     0,
     2,
-    22,
-    13,
+    23,
+    14,
     15
    ],
    [
     "Liverpool U21",
     8,
-    8,
+    7,
     4,
-    3,
-    1,
+    2,
+    2,
     14,
-    6,
-    15
+    7,
+    14
    ],
    [
     "Brighton & Hove Albion U21",
@@ -2268,6 +2221,28 @@
     11
    ],
    [
+    "Brentford U21",
+    10,
+    -2,
+    3,
+    2,
+    5,
+    20,
+    22,
+    11
+   ],
+   [
+    "Aston Villa U21",
+    9,
+    -9,
+    3,
+    2,
+    4,
+    11,
+    20,
+    11
+   ],
+   [
     "Everton U21",
     7,
     2,
@@ -2279,14 +2254,14 @@
     10
    ],
    [
-    "Brentford U21",
+    "Crystal Palace U21",
     9,
-    -2,
+    -3,
+    2,
+    4,
     3,
-    1,
-    5,
-    18,
-    20,
+    14,
+    17,
     10
    ],
    [
@@ -2301,17 +2276,6 @@
     10
    ],
    [
-    "Crystal Palace U21",
-    8,
-    -3,
-    2,
-    3,
-    3,
-    12,
-    15,
-    9
-   ],
-   [
     "Wolverhampton Wanderers U21",
     7,
     -8,
@@ -2320,17 +2284,6 @@
     4,
     7,
     15,
-    9
-   ],
-   [
-    "Aston Villa U21",
-    9,
-    -10,
-    2,
-    3,
-    4,
-    10,
-    20,
     9
    ],
    [
@@ -2351,8 +2304,8 @@
     1,
     4,
     4,
-    13,
-    19,
+    14,
+    20,
     7
    ],
    [
@@ -3228,6 +3181,30 @@
  ],
  "videos": [
   {
+   "id": "iE6SQjTPhOw",
+   "t": "Matchday Live | Leeds United v Fulham",
+   "ch": "Leeds United Official",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "EcFzqZLIHTA",
+   "t": "🚨LIVE: Leeds United vs Fulham | Match Reaction",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "f33Cwocq3kw",
+   "t": "LEEDS UNITED VS FULHAM 🚨 | INSTANT MATCH REACTION! | PREMIER LEAGUE 26/27",
+   "ch": "One Leeds",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "TALs7pxu7gY",
+   "t": "Match Reaction: Leeds United Vs Fulham",
+   "ch": "Leeds Bros",
+   "date": "2026-12-19"
+  },
+  {
    "id": "-KhyqFi-ljU",
    "t": "Leeds United V Fulham | Instant Match Reaction",
    "ch": "JUSTJOE Football Show",
@@ -3283,7 +3260,7 @@
   },
   {
    "id": "j14NtYe0XLg",
-   "t": "LEEDS UNITED VS FULHAM LIVE WATCHALONG! 🟡 | Premier League Live Commentary & Reaction",
+   "t": "LEEDS UNITED 0-0 FULHAM LIVE WATCHALONG! 🟡 | Premier League Live Commentary & Reaction",
    "ch": "One Leeds",
    "date": "2026-12-18"
   },
@@ -3303,12 +3280,6 @@
    "id": "ZsmzxVTogqM",
    "t": "HAYDEN EVANS: EXPECTING A WIN! | The West Stand",
    "ch": "The Square Ball",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "tfjGS0KkqWw",
-   "t": "Muharemovic Wants Barca! | MAJOR Fulham Injury News! | Leeds Target Inter Target | Leeds United News",
-   "ch": "The Leeds Lens",
    "date": "2026-12-18"
   },
   {
@@ -3372,12 +3343,6 @@
    "date": "2026-12-17"
   },
   {
-   "id": "IU-UgMsmeSE",
-   "t": "Farke's January Already SHUT?, NEW Injuries, Fulham's Team News & Muharemovic & McBurnie Updates! 🚨",
-   "ch": "One Leeds",
-   "date": "2026-12-17"
-  },
-  {
    "id": "tLGGKw6UFkc",
    "t": "Leeds United Need Goals And Assists From Harry Wilson To Maintain Push For Europe",
    "ch": "Kagey 1v1",
@@ -3430,18 +3395,6 @@
    "t": "NO ONE’S LAUGHING NOW! | FAN REACTION! | Propaganda",
    "ch": "The Square Ball",
    "date": "2026-12-16"
-  },
-  {
-   "id": "wxanPEx-exw",
-   "t": "“It’s something so special here” | Jaka Bijol | The Official Leeds United Podcast",
-   "ch": "Leeds United Official",
-   "date": "2026-12-16"
-  },
-  {
-   "id": "HhArga0YSQ0",
-   "t": "Big point at Anfield! | Uncut exclusive footage | Liverpool 0-0 Leeds United",
-   "ch": "Leeds United Official",
-   "date": "2026-12-15"
   }
  ],
  "historySrc": [
@@ -3453,13 +3406,13 @@
   "Manchester City": "DDWDD",
   "Brighton": "WDDLL",
   "Liverpool": "DLWDW",
-  "Brentford": "WDDWW",
-  "Hull City": "WWDWW",
+  "Brentford": "LWDDW",
   "Leeds United": "DWLWW",
+  "Newcastle United": "WWLWW",
+  "Bournemouth": "LLDWW",
+  "Hull City": "WWDWW",
   "Chelsea": "DWWLL",
   "Aston Villa": "WDWDD",
-  "Newcastle United": "WLWWD",
-  "Bournemouth": "LLDWW",
   "Tottenham Hotspur": "LDDWW",
   "Everton": "LDLDL",
   "Nottingham Forest": "DDDWL",
@@ -3504,7 +3457,6 @@
   "D8cU-c4AbEk": 0,
   "6U_hOu01fFM": 0,
   "WvOsEq9y-gk": 1,
-  "tLBvlo8d2GI": 0,
   "V1PM63tE260": 0,
   "uoq0r1-shlQ": 0,
   "iiKKBhgwt6E": 0,
@@ -3567,7 +3519,11 @@
   "VyIbVaB_1T8": 1,
   "XRZAjdkvYr0": 0,
   "z1Zf2pC-vUc": 0,
-  "eBi_2PErnkw": 0
+  "eBi_2PErnkw": 0,
+  "iE6SQjTPhOw": 0,
+  "EcFzqZLIHTA": 0,
+  "f33Cwocq3kw": 0,
+  "TALs7pxu7gY": 0
  },
  "plHistory": {
   "seasons": {
