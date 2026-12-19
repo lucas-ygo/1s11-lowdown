@@ -144,6 +144,43 @@
  ],
  "results": [
   {
+   "d": "2026-12-19",
+   "opp": "Fulham",
+   "ha": "H",
+   "comp": "Premier League",
+   "ev": [
+    [
+     "O",
+     "red",
+     "Antonee Robinson",
+     "45+3"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "78"
+    ],
+    [
+     "L",
+     "g",
+     "Daniel James",
+     "86"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "90+2"
+    ]
+   ],
+   "id": 560692,
+   "f": 3,
+   "a": 0,
+   "att": 36151,
+   "venue": "Elland Road"
+  },
+  {
    "d": "2026-12-12",
    "opp": "Liverpool",
    "ha": "A",
@@ -623,8 +660,8 @@
    9,
    4,
    3,
-   31,
-   20,
+   32,
+   21,
    31
   ],
   [
@@ -638,14 +675,24 @@
    27
   ],
   [
-   "Liverpool",
-   15,
+   "Leeds United",
+   16,
    7,
-   5,
+   6,
    3,
-   21,
-   15,
-   26
+   22,
+   12,
+   27
+  ],
+  [
+   "Liverpool",
+   16,
+   7,
+   6,
+   3,
+   22,
+   16,
+   27
   ],
   [
    "Brentford",
@@ -655,16 +702,6 @@
    3,
    29,
    17,
-   25
-  ],
-  [
-   "Leeds United",
-   16,
-   6,
-   7,
-   3,
-   19,
-   12,
    25
   ],
   [
@@ -678,23 +715,13 @@
    25
   ],
   [
-   "Bournemouth",
-   16,
-   7,
-   4,
-   5,
-   22,
-   21,
-   25
-  ],
-  [
    "Hull City",
    16,
    6,
    6,
    4,
-   21,
-   15,
+   22,
+   16,
    24
   ],
   [
@@ -705,6 +732,16 @@
    6,
    30,
    27,
+   23
+  ],
+  [
+   "Bournemouth",
+   16,
+   6,
+   5,
+   5,
+   22,
+   22,
    23
   ],
   [
@@ -719,13 +756,13 @@
   ],
   [
    "Tottenham Hotspur",
-   15,
-   5,
-   5,
-   5,
    16,
-   15,
-   20
+   5,
+   6,
+   5,
+   17,
+   16,
+   21
   ],
   [
    "Everton",
@@ -738,6 +775,16 @@
    18
   ],
   [
+   "Coventry City",
+   16,
+   5,
+   1,
+   10,
+   17,
+   34,
+   16
+  ],
+  [
    "Nottingham Forest",
    15,
    3,
@@ -748,24 +795,14 @@
    15
   ],
   [
-   "Coventry City",
-   16,
-   5,
-   0,
-   11,
-   16,
-   34,
-   15
-  ],
-  [
    "Fulham",
    16,
    2,
-   8,
-   6,
+   7,
+   7,
    15,
-   20,
-   14
+   23,
+   13
   ],
   [
    "Sunderland",
@@ -811,7 +848,7 @@
  "scorers": [
   [
    "Dominic Calvert-Lewin",
-   7
+   9
   ],
   [
    "Noah Okafor",
@@ -824,6 +861,10 @@
   [
    "Jayden Bogle",
    2
+  ],
+  [
+   "Daniel James",
+   1
   ],
   [
    "Brenden Aaronson",
@@ -848,6 +889,10 @@
    2
   ],
   [
+   "Harry Wilson",
+   2
+  ],
+  [
    "Lukas Nmecha",
    2
   ],
@@ -860,11 +905,11 @@
    1
   ],
   [
-   "Ethan Ampadu",
+   "Daniel James",
    1
   ],
   [
-   "Harry Wilson",
+   "Ethan Ampadu",
    1
   ],
   [
@@ -1023,6 +1068,12 @@
    "s": "out"
   },
   {
+   "name": "Ethan Ampadu",
+   "issue": "Suspended until 29 Dec",
+   "ret": "Return date unknown",
+   "s": "out"
+  },
+  {
    "name": "Mateo Joseph",
    "issue": "Knee injury",
    "ret": "Unknown return date",
@@ -1155,6 +1206,105 @@
  ],
  "news": [
   {
+   "t": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Sky Sports",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MQ3Bwel9HbHF5UDYtOXBuTlRTd01ueUJMSXR3ZDMtT1VtbEJWZGRkQk1jUFBrZWIzSURHV2xfdWtOZm5DVEdaekUzM3Y3WDFtQmNWb091aDFWUFF0WlBfNnF5dzJqVkN5RlhOY3JBejgtQQ?oc=5"
+  },
+  {
+   "t": "“It’s not” - Daniel Farke’s Leeds United fear in victory vs Fulham, injuries and big decision assessment",
+   "s": "Daniel Farke on Leeds United’s victory against Fulham.",
+   "date": "2026-12-19",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-fulham-9517292",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/18/35/01MA7MND2M43M33XAJA9N12HP6.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
+   "t": "Daniel Farke's 'fear' during Leeds win over Fulham and Nico Elvedi decision",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/daniel-farkes-fear-during-leeds-win-over-fulham-and-nico-elvedi-decision",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/42XJiJ8PlGP9CFSTwsJC4U/54f3af5c8c13961d08de661f839353b3/BR_Leeds_Utd_Fulham_191226-276.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "‘Something we talked about’ - Calvert-Lewin on training ground routines paying off",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/something-we-talked-about-calvert-lewin-on-training-ground-routines-paying-off",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/3rcyiUwaPbOqM29Q2DLpTx/7316e385521db8addc98a5326631b350/MB_Leeds_United_Fulham_20261219_162108_0525.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Farke post-match interview - Leeds v Fulham",
+   "s": "Leeds manager Daniel Farke reflects on his side's 3-0 win over Fulham at Elland Road.",
+   "date": "2026-12-19",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d799/live/3e19c1f0-fbd4-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "t": "Arbeloa post-match interview - Leeds v Fulham",
+   "s": "Fulham head coach Alvaro Arbeloa says his side need to \"keep fighting\" as their winless run extended to eight games.",
+   "date": "2026-12-19",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmge3e04xle3o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/095a/live/fc494440-fbd2-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "t": "Leeds 3-0 Fulham | Premier League highlights",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Sky Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2hqNTcweWR4bTVZa2hwSlNiOEtGNVBTNUJNQjdEeXhuTTlrN2JyS0VFMDV5MU1ncnM3WV9DSWEwYnZBdnVTb2dLMzllZUFDNkhLdUUtRWFsaHdwdTdteWt2bm9aWmZtQ3puZVlfYVNROVZFaF9mbnRyR21qNGVLMzRUempvcWJXeldEYndwWTVLZWhaUnZv?oc=5"
+  },
+  {
+   "t": "Leeds vs Fulham LIVE! Premier League match updates, news and score",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Sky Sports",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjB4UjBLV3JDSnpOOTRRQ2tfSnRpQVVtNlRGZEZxc2ROQUlSbjY4NUJhOXRNcEhGUkNpTVhTbTVJU1B2Tk0teGtRM2hjNG10bVFZQ2UtMUlTbkpGV3pYdFQ0T243MVA5b0IxZkV3bko0ajVKelNKY28xam0yb1RzV3B2TmpfVFptX1pVQ2pHdVBsRDY3anFka3VfZkQ5X2t1cnJJeTh0VFY3SWtGNWhVY2N2LXdMVEdVQWc?oc=5"
+  },
+  {
+   "t": "Leeds United player ratings vs Fulham as Calvert-Lewin an 8 but he's not alone",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds Live",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX05jcThiQTlIdDhCMVd4eHR3V3JYTDJrRm81dmNwV0VoZnlPeFUydUowVXZxdGlwU3d3RkhHYlRZNEhiZVZwa0tSZEd4aDc2VFYydzBEQ1FQR1NIbW1uek1Md2NWb1d4bENwNTlTTjlMTm5GRGlRd0NKM0VkS2s2UlRWa0N2Wk93T0hHaV9JMnrSAZYBQVVfeXFMTVQ4ekR3cXRrYzlYLXRFXzl3WjNLWk9PaURUZFhvY3BuVXVockNCNl9lYkwzQ2E5NVIzbUpYR3JoS1hhb2lfSXhBNEk3TU00RUtXN1RTYzhwRHY1dm9wajFpRTdCQVlwT0kyNWREYkFvYUFrWmFEa3JNV1g1Nk5VMW9JTk9scUl5bGRmN19FdlRnbTlXSjJR?oc=5"
+  },
+  {
+   "t": "Full-time report as Leeds United ease clear of 10-man Fulham in Elland Road rout",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-ease-clear-of-10-man-fulham-in-elland-road-rout",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/60ZxMMJBmIMMSC5yYVK53W/f0626765e2490d0b0a9262cd0a6b313d/BR_Leeds_Utd_Fulham_191226-250.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Premier League: Leeds penalty shout leaves Paul Merson and Mike Dean STUNNED at VAR call",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Sky Sports",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVUJPRWM2RmNlNFczVHplLXRoaVBVcXlNOXhHSkpkQnZLTDV1VGlPMXk3MnBWaWRfQlhSOUQzbldhajA3aVdLOEtrMW5CUFZpSjlSN3hYenc2SkdmRXZoeVNZc0JaSl92MEFxR2ROTUNWZGtKRmk2dW9UekJ1UFNBbkliNS1jaDV4eWViSHltQ01vUmt5aXpMMDJlQmF0Ni14Mm5sUEk1UDk2NWdCWE5aQjBVQ3FoTl9ybE9BdjhveWpXNEpmSUFwYjd6RG5aSEdlaTNV?oc=5"
+  },
+  {
+   "t": "Lee Sobot’s Leeds United player ratings vs Fulham as absolute natural and bench ace feature among 8/10s",
+   "s": "Leeds United player ratings vs Fulham.",
+   "date": "2026-12-19",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-lee-sobot-fulham-9515427",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/15/14/GettyImages-2310693386-(1).jpg?width=1200&auto=webp&trim=0%2C92%2C0%2C0"
+  },
+  {
+   "t": "Leeds United 3 Fulham 0: Dominic Calvert-Lewin brace hands Whites fourth straight home win against 10 men",
+   "s": "Leeds United made it four home wins in a row in the Premier League to enter Christmas on a high",
+   "date": "2026-12-19",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-score-report-highlights-9516982",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/43/GettyImages-2310704457.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
    "t": "Harry Wilson on 'difficult' reunion and another chance to show Elland Road confidence",
    "s": "",
    "date": "2026-12-19",
@@ -1177,102 +1327,6 @@
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-fulham-9516925",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/15/8/40/01M93JGNFF5EAWRYWY8SB1E5TH.jpeg?width=1200&auto=webp&trim=0%2C4%2C142%2C0"
-  },
-  {
-   "t": "Skiing champion, a lucky pig and more! Five things we learnt about Jaka",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/skiing-champion-a-lucky-pig-and-more-five-things-we-learnt-about-jaka",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/2WKnsbgPS8fgRtb16zoZnd/48d9396bbf49e7c950324d89387fb566/Jaka_Bijol_RB_Leipzig_Aug_26_Clapping_fans_captain_armband.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Can I watch Leeds United vs Fulham on TV? Live stream anywhere",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "FourFourTwo",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3R3M2t4clktaU00YUhQRF90bkRxcHhPeU5FS3lVZWQtYkJXbi1xNnhfdngzSmpBX2pqR1h2SmdpNjNkMlZ0blU4bnhYaXRIS2QyNGVPcjVhUWl0VHV0cG9XSm5LNmlnZ1NxOWJBSFJqTEV3SXFvOFN0UG9fcDJSaS1qVmVzRElwVFpwdFgzRlZPOWZKNXc?oc=5"
-  },
-  {
-   "t": "Leeds United vs Fulham live: Updates from Elland Road, coverage details",
-   "s": "Live updates as Leeds United face Fulham in their final home game of the year.",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-noah-okafor-brenden-aaronson-dominic-calvert-lewin-gabi-gudmundsson-james-justin-9515379",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/14/46/GettyImages-2310684865-(1).jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "Leeds United vs Fulham predictions: Premier League bet builder, tips and odds",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "The Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWJGbzM0SDFuSTBGSFc3OThMZ2RHdEhpWnNvTC1SaUg3dkhqRmtBTlc2b2dlMjVqelVJQWROZWFkdEdUdW9ITDB0cEM2cDEzOEFaRVQwUjIyX2FUS0x3bmNSSzhEcERIZHBDLVhzVFN6S193eDNibElrRWpDT250TVBxYzdZYzF2MUE?oc=5"
-  },
-  {
-   "t": "Leeds United chasing history! The OPTA stats behind #LEEFUL",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Leeds United",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUwxakIxeDJOVWtlUXlIZi12dGx4X2tDZFhZbFp6SmRpY3ZkOUVzQlRPNUhTX0N0YUNMb0lsRGdCaGFTV1pTXy1zV1U1Z0RoRG80d0JYXzA4Q2RwSnZOZjg0TVUwUmxnbVNoOGpJcXc5Ymd3bFhIcFdlVERCZ1VKZ1ROUVBDQ01KQjg3MmpiNkFuMjdDNXhjTUhqS0lobm1yN3hkYlY5c3p1bzJ3eUE?oc=5"
-  },
-  {
-   "t": "Is Leeds United vs Fulham on TV? Coverage details and kick-off time at Elland Road",
-   "s": "Coverage details as Leeds United take on Fulham at Elland Road.",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-elland-road-9515331",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/18/15/47/GettyImages-2304034641.jpg?width=1200&auto=webp&trim=0%2C8%2C5%2C0"
-  },
-  {
-   "t": "Is Leeds vs Fulham on TV? Coverage details and kick-off time at Elland Road",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTBFS0dyS2o5TjYzc2YtTUpfRDRnNU42TXZmRzlNSDBmX0JBSm5QQ190NzhDNVY1UkdfUTdXUDVQTHQxMG9MT0R5clBJenhHUHlwRjJvTjhuNjMzNUNIWGRRRXhNT3hjRm1yT3pvdDNwWGphdFdCVlpxQldQSjlVNjBPUVNVaFJ1dVhJVXVKeU5TOXdnSHdfanN2ZmVBUWNOdUtyTmNWY2JTQQ?oc=5"
-  },
-  {
-   "t": "Leeds United vs Fulham: Prediction, Tips and Odds | Premier League",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZmhTSlNHTmU4UDg0a3pTeE93SnJYV0ZlMEJFX3p0QWVrUTFzZnlaZmdzblYyeGxVYVVsR01QZHRGbDd1aXNUTGZCOHprV3F6ckpjTWhRS3N1SEwweFhtTmdnbGdTbXNIWE9KZHJWaUpHTVRYV19FVlFuWFBGWXZuNlhXRnNJUmUtRTJoSmJHUUFaRU80U1RMZGpMTFFHN1QweUZ2X09vcmRsU3luRktER2FRUQ?oc=5"
-  },
-  {
-   "t": "‘The way we play is very consistent’ - Scott Gardner on U21s as 2026 draws to a close",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/the-way-we-play-is-very-consistent-scott-gardner-on-u21s-as-2026-draws-to-a-close",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/7JEBpwuu3nVOOkBLjgYTOq/59e2422f13e0bc99ad69cfcb5ba2710c/scott.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "U21s fall to narrow defeat at West Ham",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/u21s-fall-to-narrow-defeat-at-west-ham",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/6EDt28oY5bDPeuBjzjMmLW/177a4226ae8503a6cba9cbee50e3cdcc/howard.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Leeds United vs Fulham: Key stats and talking points",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFaVpyQmhuM3dqSmdGZzd5YmF4MDlsdVNKSTB4V2NNV3Z4RFo0X3JQamVQSUVmMmxNQmV6eE1ZZjV6Tl9BaUZrSFlkaWxqazRnaE1qdzZ0Z0dsWnNOT3dEc1J4d01VeGlE?oc=5"
-  },
-  {
-   "t": "Leeds United agree Inter Milan deal in intriguing £20m January transfer window prediction",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "3 Added Minutes",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV01oblBpRzVBRU5Kc2tuWXU0MVFNMzFYVFU2MEFYVGRBbDhfczY4RzRGZG5yXzE5V2RTREhQMThqdjZUWjd0d3RsMmVOT3llRFdEWEJpamk4NzFNeDVQNGFJX0NaZ3NUUlQ0ek5pS1JaVnlXV0NMazgwNGtYWm4xaG5EUktqdkQwNm9FWU5DR2FPLTNiX1RSeHplY2J2YXhUNjlhMnhIRnJxZw?oc=5"
-  },
-  {
-   "t": "Watch Leeds United vs Fulham live today: Who is broadcasting the match on TV and via live stream?",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Goal.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnN2UTRzQ1BLUjJpdWZReXpSZDZoX3pLZXFLRlN1NTRJeDlHb3Q2QzJIYjdMd0Y1U2pDNlQ2OGJnMVVicEpDZS1FU1RrMkJrYS0xc1paaWtSV2hfNkFPampfLTRSVW82ZXhDWW1WLXhlanNQY0llVnhBS3Z1b0xZSDljdXc4aXc0b3NsTjEyZkR0d2FUZE81SG5EQ0tVekUxcHFFVHB5ZDc0bUV2bkZR?oc=5"
   }
  ],
  "match": {
@@ -1440,11 +1494,11 @@
  "players": {
   "James Trafford": {
    "nat": "England",
-   "apps": 15,
-   "mins": 1350,
-   "saves": 49,
-   "cs": 6,
-   "starts": 15,
+   "apps": 16,
+   "mins": 1440,
+   "saves": 51,
+   "cs": 7,
+   "starts": 16,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1462,23 +1516,23 @@
   },
   "Jayden Bogle": {
    "nat": "England",
-   "apps": 14,
+   "apps": 15,
    "g": 2,
    "y": 5,
    "a": 0,
-   "starts": 14,
+   "starts": 15,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1171
+   "mins": 1261
   },
   "Gabriel Gudmundsson": {
    "nat": "Sweden",
-   "apps": 12,
-   "mins": 985,
+   "apps": 13,
+   "mins": 1047,
    "a": 2,
    "y": 2,
-   "starts": 12,
+   "starts": 13,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1486,11 +1540,11 @@
   },
   "Tarik Muharemović": {
    "nat": "Bosnia and Herzegovina",
-   "apps": 15,
-   "mins": 1350,
+   "apps": 16,
+   "mins": 1440,
    "a": 2,
    "y": 1,
-   "starts": 15,
+   "starts": 16,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1522,23 +1576,23 @@
   },
   "James Justin": {
    "nat": "England",
-   "apps": 15,
+   "apps": 16,
    "g": 1,
    "y": 2,
    "a": 0,
-   "starts": 15,
+   "starts": 16,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1274
+   "mins": 1336
   },
   "Nico Elvedi": {
    "nat": "Switzerland",
-   "apps": 13,
-   "mins": 1120,
+   "apps": 14,
+   "mins": 1210,
    "a": 1,
-   "y": 1,
-   "starts": 12,
+   "y": 2,
+   "starts": 13,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1546,11 +1600,11 @@
   },
   "Ethan Ampadu": {
    "nat": "Wales",
-   "apps": 15,
-   "mins": 1350,
+   "apps": 16,
+   "mins": 1440,
    "a": 1,
-   "y": 4,
-   "starts": 15,
+   "y": 5,
+   "starts": 16,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1558,27 +1612,27 @@
   },
   "Daniel James": {
    "nat": "Wales",
-   "apps": 5,
+   "apps": 6,
    "starts": 1,
-   "mins": 162,
-   "g": 0,
-   "a": 0,
+   "g": 1,
+   "a": 1,
    "y": 0,
    "r": 0,
    "saves": 0,
-   "cs": 0
+   "cs": 0,
+   "mins": 190
   },
   "Sean Longstaff": {
    "nat": "England",
-   "apps": 11,
+   "apps": 12,
    "g": 2,
    "a": 1,
-   "y": 3,
-   "starts": 6,
+   "y": 4,
+   "starts": 7,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 494
+   "mins": 584
   },
   "Brenden Aaronson": {
    "nat": "United States",
@@ -1594,7 +1648,7 @@
   },
   "Anton Stach": {
    "nat": "Germany",
-   "apps": 13,
+   "apps": 14,
    "g": 1,
    "a": 0,
    "starts": 7,
@@ -1602,7 +1656,7 @@
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 772
+   "mins": 800
   },
   "Ilia Gruev": {
    "nat": "Bulgaria",
@@ -1618,23 +1672,23 @@
   },
   "Dominic Calvert-Lewin": {
    "nat": "England",
-   "apps": 15,
-   "g": 7,
+   "apps": 16,
+   "g": 9,
    "a": 2,
    "y": 3,
-   "starts": 15,
+   "starts": 16,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1303
+   "mins": 1393
   },
   "Harry Wilson": {
    "nat": "Wales",
-   "apps": 13,
-   "mins": 485,
-   "a": 1,
+   "apps": 14,
+   "mins": 573,
+   "a": 2,
    "y": 2,
-   "starts": 4,
+   "starts": 5,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1642,8 +1696,8 @@
   },
   "Lukas Nmecha": {
    "nat": "Germany",
-   "apps": 13,
-   "mins": 257,
+   "apps": 14,
+   "mins": 259,
    "a": 2,
    "starts": 1,
    "g": 0,
@@ -1676,9 +1730,9 @@
   },
   "Melvin Bard": {
    "nat": "France",
-   "apps": 5,
+   "apps": 6,
    "starts": 1,
-   "mins": 160,
+   "mins": 188,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1708,7 +1762,7 @@
   },
   "Jean-Mattéo Bahoya": {
    "nat": "France",
-   "apps": 3,
+   "apps": 4,
    "starts": 0,
    "mins": 10,
    "g": 0,
@@ -1729,9 +1783,9 @@
   },
   "Ao Tanaka": {
    "nat": "Japan",
-   "apps": 14,
-   "starts": 13,
-   "mins": 997,
+   "apps": 15,
+   "starts": 14,
+   "mins": 1059,
    "g": 0,
    "a": 1,
    "y": 2,
@@ -3181,39 +3235,81 @@
  ],
  "videos": [
   {
-   "id": "iE6SQjTPhOw",
-   "t": "Matchday Live | Leeds United v Fulham",
-   "ch": "Leeds United Official",
-   "date": "2026-12-19"
-  },
-  {
    "id": "EcFzqZLIHTA",
-   "t": "🚨LIVE: Leeds United vs Fulham | Match Reaction",
+   "t": "\"Champions League For Christmas\" Leeds United 3-0 Fulham | Match Reaction",
    "ch": "The Leeds Lens",
    "date": "2026-12-19"
   },
   {
+   "id": "-KhyqFi-ljU",
+   "t": "FOUR IN A ROW! DCL at the Double | Leeds United 3–0 Fulham | Instant Match Reaction",
+   "ch": "JUSTJOE Football Show",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "pC19JpkotUc",
+   "t": "“A hard fought win” | Daniel Farke reaction | Leeds United 3-0 Fulham",
+   "ch": "Leeds United Official",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "lWMgbmGErg4",
+   "t": "Leeds 3–0 Fulham, Player Ratings: Calvert-Lewin & James Run Riot",
+   "ch": "All Leeds TV",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "4fx41mHVhHA",
+   "t": "Matchday Live: The Verdict | Leeds United v Fulham",
+   "ch": "Leeds United Official",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "eJBgieQc3-k",
+   "t": "LEEDS UNITED 3-0 FULHAM | DCL BRACE, ANOTHER CLEAN SHEET, TOP 4 IN THE PREMIER LEAGUE! - Reaction!",
+   "ch": "Ollie Ward",
+   "date": "2026-12-19"
+  },
+  {
    "id": "f33Cwocq3kw",
-   "t": "LEEDS UNITED VS FULHAM 🚨 | INSTANT MATCH REACTION! | PREMIER LEAGUE 26/27",
+   "t": "LEEDS UNITED 3-0 FULHAM 🚨 | TOP FOUR AT CHRISTMAS! | MATCH REACTION",
    "ch": "One Leeds",
    "date": "2026-12-19"
   },
   {
-   "id": "TALs7pxu7gY",
-   "t": "Match Reaction: Leeds United Vs Fulham",
-   "ch": "Leeds Bros",
+   "id": "zNzzQphLYms",
+   "t": "Leeds United 3-0 Fulham Premier League Match Reaction | DCL DOUBLE GUARANTEES A TOP 5 CHRISTMAS! 🎄",
+   "ch": "Kagey 1v1",
    "date": "2026-12-19"
   },
   {
-   "id": "-KhyqFi-ljU",
-   "t": "Leeds United V Fulham | Instant Match Reaction",
-   "ch": "JUSTJOE Football Show",
+   "id": "j14NtYe0XLg",
+   "t": "LEEDS UNITED 3-0 FULHAM LIVE WATCHALONG! 🟡 | Premier League Live Commentary & Reaction",
+   "ch": "One Leeds",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "qnKuQVNAFXs",
+   "t": "CALVERT-LEWINS PENALTY MISS & GOAL VS FULHAM",
+   "ch": "Leeds Bros",
    "date": "2026-12-19"
   },
   {
    "id": "SKE8DOJOpUo",
    "t": "Leeds United v Fulham LIVE Watchalong | Four in a Row at Elland Road?",
    "ch": "JUSTJOE Football Show",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "iE6SQjTPhOw",
+   "t": "Matchday Live | Leeds United v Fulham",
+   "ch": "Leeds United Official",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "TALs7pxu7gY",
+   "t": "Match Reaction: Leeds United 3-0 Fulham",
+   "ch": "Leeds Bros",
    "date": "2026-12-19"
   },
   {
@@ -3255,12 +3351,6 @@
   {
    "id": "HgdCLVa999U",
    "t": "THIS IS STUPID IF TRUE! 😵‍💫",
-   "ch": "One Leeds",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "j14NtYe0XLg",
-   "t": "LEEDS UNITED 0-0 FULHAM LIVE WATCHALONG! 🟡 | Premier League Live Commentary & Reaction",
    "ch": "One Leeds",
    "date": "2026-12-18"
   },
@@ -3349,27 +3439,9 @@
    "date": "2026-12-17"
   },
   {
-   "id": "zNzzQphLYms",
-   "t": "Leeds United vs Fulham Live Premier League Match Reaction",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "k3X7HRXa2kY",
-   "t": "Daniel Farke pre-match press conference | Leeds United v Fulham | Premier League",
-   "ch": "Leeds United Official",
-   "date": "2026-12-17"
-  },
-  {
    "id": "PdeSOsYhZyo",
    "t": "Gnonto Under Fire in Italy, McCormack Opens Up & Gray Has More to Do | Leeds United News",
    "ch": "The Leeds View",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "l7_3FfbRL64",
-   "t": "WHY LEEDS UNITED ARE FLYING INTO CHRISTMAS! | The Brocast",
-   "ch": "Leeds Bros",
    "date": "2026-12-17"
   },
   {
@@ -3377,24 +3449,6 @@
    "t": "Leeds Fans Should Give Harry Wilson A Chance",
    "ch": "Football Stories with Jack Sterling",
    "date": "2026-12-17"
-  },
-  {
-   "id": "8By5S5lrfvg",
-   "t": "SOLVING BAHOYA PROBLEM! Leeds Need To Find a Solution in January",
-   "ch": "Joe Blackburn",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "Sg5nF0LGtvw",
-   "t": "The SECRET INGREDIENT in Leeds United’s transfer strategy",
-   "ch": "LeedsAllOver",
-   "date": "2026-12-16"
-  },
-  {
-   "id": "fh7ibrtc4bk",
-   "t": "NO ONE’S LAUGHING NOW! | FAN REACTION! | Propaganda",
-   "ch": "The Square Ball",
-   "date": "2026-12-16"
   }
  ],
  "historySrc": [
@@ -3403,21 +3457,21 @@
  ],
  "forms": {
   "Arsenal": "WDDDD",
-  "Manchester City": "DDWDD",
+  "Manchester City": "WDDWD",
   "Brighton": "WDDLL",
+  "Leeds United": "WDWLW",
   "Liverpool": "DLWDW",
   "Brentford": "LWDDW",
-  "Leeds United": "DWLWW",
   "Newcastle United": "WWLWW",
-  "Bournemouth": "LLDWW",
-  "Hull City": "WWDWW",
+  "Hull City": "LWWDW",
   "Chelsea": "DWWLL",
+  "Bournemouth": "DLLDW",
   "Aston Villa": "WDWDD",
   "Tottenham Hotspur": "LDDWW",
   "Everton": "LDLDL",
+  "Coventry City": "DLLWL",
   "Nottingham Forest": "DDDWL",
-  "Coventry City": "LLWLW",
-  "Fulham": "LDDLD",
+  "Fulham": "LLDDL",
   "Sunderland": "DWLLD",
   "Ipswich Town": "LLLDL",
   "Manchester United": "LWLLL",
@@ -3453,10 +3507,8 @@
   "vdToYXDIx8g": 0,
   "E_LrsMxtZy4": 0,
   "tjYYOREQO8c": 0,
-  "JBb1Q4Y_jyw": 0,
   "D8cU-c4AbEk": 0,
   "6U_hOu01fFM": 0,
-  "WvOsEq9y-gk": 1,
   "V1PM63tE260": 0,
   "uoq0r1-shlQ": 0,
   "iiKKBhgwt6E": 0,
@@ -3523,7 +3575,12 @@
   "iE6SQjTPhOw": 0,
   "EcFzqZLIHTA": 0,
   "f33Cwocq3kw": 0,
-  "TALs7pxu7gY": 0
+  "TALs7pxu7gY": 0,
+  "pC19JpkotUc": 0,
+  "lWMgbmGErg4": 0,
+  "4fx41mHVhHA": 0,
+  "eJBgieQc3-k": 0,
+  "qnKuQVNAFXs": 0
  },
  "plHistory": {
   "seasons": {
@@ -5405,6 +5462,13 @@
    ],
    "2026": [
     {
+     "d": "2026-12-19",
+     "opp": "Fulham",
+     "ha": "H",
+     "f": 3,
+     "a": 0
+    },
+    {
      "d": "2026-12-12",
      "opp": "Liverpool",
      "ha": "A",
@@ -5511,5 +5575,6 @@
     }
    ]
   }
- }
+ },
+ "updatedAt": "2026-12-19T18:57:17.283Z"
 }
