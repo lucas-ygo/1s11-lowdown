@@ -253,6 +253,7 @@ async function feed(url, defSrc) {
     return { img: /^https:\/\//.test(unesc(im)) ? unesc(im) : '', t, s: s.slice(0, 220), date: isNaN(date) ? today() : date.toISOString().slice(0, 10), ts: +date || 0, src, url: strip(g('link')) };
   }).filter(i => i.t && /^https:\/\//.test(i.url));
 }
+let ALLNEWS = [];
 async function news(d) {
   const feeds = [
     ['https://news.google.com/rss/search?q=%22Leeds+United%22+when:7d&hl=en-GB&gl=GB&ceid=GB:en', 'News'],
@@ -274,7 +275,9 @@ async function news(d) {
     const k = fold(i.t).slice(0, 50), o = keep.get(k);
     if (!o) keep.set(k, i); else if (!o.img && i.img) keep.set(k, { ...i, ts: o.ts });
   }
-  items = [...keep.values()].sort((a, b) => b.ts - a.ts).slice(0, 16);
+  items = [...keep.values()].sort((a, b) => b.ts - a.ts);
+  ALLNEWS = items.filter(i => !/news\.google\./.test(i.url));   // every direct-link story, for the match report
+  items = items.slice(0, 16);
   // other publishers' stories without an image: read og:image from the article page (direct links only, capped)
   let tried = 0;
   for (const i of items.filter(i => !i.img && i.src !== 'Leeds United' && !/news\.google\./.test(i.url))) {
@@ -308,13 +311,18 @@ async function report(d) {
   const hit = t => fold(t).toLowerCase().includes(key);
   let pool = [];
   try { pool = await feed(`https://news.google.com/rss/search?q=%22Leeds+United%22+${encodeURIComponent(r.opp)}+when:7d&hl=en-GB&gl=GB&ceid=GB:en`, 'News'); } catch (e) { /* optional */ }
-  const arts = [...pool, ...(d.news || []).map(n => ({ ...n, ts: new Date(n.date + 'T12:00:00Z').getTime() }))];
-  const seen = new Set(), news = [];
-  for (const i of arts.sort((a, b) => b.ts - a.ts)) {
+  const arts = [...pool, ...ALLNEWS, ...(d.news || []).map(n => ({ ...n, ts: new Date(n.date + 'T12:00:00Z').getTime() }))];
+  const best = new Map();
+  for (const i of arts) {
     if (i.ts < t0 || i.ts > t1 || !hit(i.t)) continue;
-    const k = fold(i.t).slice(0, 40); if (seen.has(k)) continue; seen.add(k);
-    news.push({ t: i.t, date: i.date, src: i.src, url: i.url, ...(i.img ? { img: i.img } : {}) });
-    if (news.length >= 8) break;
+    const k = fold(i.t).replace(/ - [^-]+$/, '').slice(0, 40), o = best.get(k);
+    const score = x => (x.img ? 2 : 0) + (/news\.google\./.test(x.url) ? 0 : 1);
+    if (!o || score(i) > score(o)) best.set(k, { ...i, img: i.img || o?.img });
+  }
+  const news = [...best.values()].sort((a, b) => (b.img ? 1 : 0) - (a.img ? 1 : 0) || b.ts - a.ts).slice(0, 8)
+    .map(i => ({ t: i.t, date: i.date, src: i.src, url: i.url, ...(i.img ? { img: i.img } : {}) }));
+  for (const i of news.filter(i => !i.img && !/news\.google\./.test(i.url)).slice(0, 6)) {
+    try { const h = await page(i.url); const m = h.match(/property="og:image"\s+content="([^"]+)"/) || h.match(/content="([^"]+)"\s+property="og:image"/); if (m && /^https:/.test(unesc(m[1]))) i.img = unesc(m[1]); } catch (e) { /* none */ }
   }
   const vids = (d.videos || []).filter(v => hit(v.t) && v.date >= r.d && new Date(v.date + 'T00:00:00Z').getTime() <= t1).slice(0, 8);
   d.report = { d: r.d, opp: r.opp, ha: r.ha, f: r.f, a: r.a, news, videos: vids };
