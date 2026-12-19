@@ -665,6 +665,16 @@
    31
   ],
   [
+   "Liverpool",
+   16,
+   8,
+   5,
+   3,
+   23,
+   16,
+   29
+  ],
+  [
    "Brighton",
    15,
    8,
@@ -682,16 +692,6 @@
    3,
    22,
    12,
-   27
-  ],
-  [
-   "Liverpool",
-   16,
-   7,
-   6,
-   3,
-   22,
-   16,
    27
   ],
   [
@@ -758,11 +758,11 @@
    "Tottenham Hotspur",
    16,
    5,
-   6,
    5,
+   6,
    17,
-   16,
-   21
+   17,
+   20
   ],
   [
    "Everton",
@@ -1206,6 +1206,14 @@
  ],
  "news": [
   {
+   "t": "“Pay for them” - Alvaro Arbeloa’s defeat at Leeds United claim and declaration about Whites in Fulham verdict",
+   "s": "Fulham boss Alvaro Arbeloa on the 3-0 defeat to Leeds United at Elland Road.",
+   "date": "2026-12-19",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-alvaro-arbeloa-fulham-9517385",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/19/35/GettyImages-2310691020.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
    "t": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League",
    "s": "",
    "date": "2026-12-19",
@@ -1258,13 +1266,6 @@
    "date": "2026-12-19",
    "src": "Sky Sports",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2hqNTcweWR4bTVZa2hwSlNiOEtGNVBTNUJNQjdEeXhuTTlrN2JyS0VFMDV5MU1ncnM3WV9DSWEwYnZBdnVTb2dLMzllZUFDNkhLdUUtRWFsaHdwdTdteWt2bm9aWmZtQ3puZVlfYVNROVZFaF9mbnRyR21qNGVLMzRUempvcWJXeldEYndwWTVLZWhaUnZv?oc=5"
-  },
-  {
-   "t": "Leeds vs Fulham LIVE! Premier League match updates, news and score",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjB4UjBLV3JDSnpOOTRRQ2tfSnRpQVVtNlRGZEZxc2ROQUlSbjY4NUJhOXRNcEhGUkNpTVhTbTVJU1B2Tk0teGtRM2hjNG10bVFZQ2UtMUlTbkpGV3pYdFQ0T243MVA5b0IxZkV3bko0ajVKelNKY28xam0yb1RzV3B2TmpfVFptX1pVQ2pHdVBsRDY3anFka3VfZkQ5X2t1cnJJeTh0VFY3SWtGNWhVY2N2LXdMVEdVQWc?oc=5"
   },
   {
    "t": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
@@ -3234,6 +3235,18 @@
  ],
  "videos": [
   {
+   "id": "LvOyJYVMytg",
+   "t": "5TH AT CHRISTMAS! | Leeds are Flying! | Farke's Post Match Thoughts! | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "MPpEY9gnXhY",
+   "t": "Leeds 3-0 Fulham | Post match review",
+   "ch": "All Leeds TV",
+   "date": "2026-12-19"
+  },
+  {
    "id": "EcFzqZLIHTA",
    "t": "\"Champions League For Christmas\" Leeds United 3-0 Fulham | Match Reaction",
    "ch": "The Leeds Lens",
@@ -3327,12 +3340,6 @@
    "id": "AVXZ0DuCzXs",
    "t": "ELITE! Leeds United in Battle for £30m Star Striker",
    "ch": "Joe Blackburn",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "3tq11jSlRsk",
-   "t": "BIGGEST GAME OF THE SEASON! (SO FAR) | Leeds vs Fulham Build Up! | Leeds United News",
-   "ch": "The Leeds Lens",
    "date": "2026-12-19"
   },
   {
@@ -3442,12 +3449,6 @@
    "t": "Gnonto Under Fire in Italy, McCormack Opens Up & Gray Has More to Do | Leeds United News",
    "ch": "The Leeds View",
    "date": "2026-12-17"
-  },
-  {
-   "id": "md55kwCA27o",
-   "t": "Leeds Fans Should Give Harry Wilson A Chance",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-17"
   }
  ],
  "historySrc": [
@@ -3456,21 +3457,21 @@
  ],
  "forms": {
   "Arsenal": "WDDDD",
-  "Manchester City": "WDDWD",
-  "Brighton": "WDDLL",
-  "Leeds United": "WDWLW",
+  "Manchester City": "DDWDD",
   "Liverpool": "DLWDW",
-  "Brentford": "LWDDW",
-  "Newcastle United": "WWLWW",
-  "Hull City": "LWWDW",
+  "Brighton": "WDDLL",
+  "Leeds United": "DWLWW",
+  "Brentford": "WDDWW",
+  "Newcastle United": "WLWWD",
+  "Hull City": "WWDWW",
   "Chelsea": "DWWLL",
-  "Bournemouth": "DLLDW",
+  "Bournemouth": "LLDWW",
   "Aston Villa": "WDWDD",
   "Tottenham Hotspur": "LDDWW",
   "Everton": "LDLDL",
-  "Coventry City": "DLLWL",
+  "Coventry City": "LLWLW",
   "Nottingham Forest": "DDDWL",
-  "Fulham": "LLDDL",
+  "Fulham": "LDDLD",
   "Sunderland": "DWLLD",
   "Ipswich Town": "LLLDL",
   "Manchester United": "LWLLL",
@@ -3579,7 +3580,9 @@
   "lWMgbmGErg4": 0,
   "4fx41mHVhHA": 0,
   "eJBgieQc3-k": 0,
-  "qnKuQVNAFXs": 0
+  "qnKuQVNAFXs": 0,
+  "LvOyJYVMytg": 0,
+  "MPpEY9gnXhY": 0
  },
  "plHistory": {
   "seasons": {
@@ -5575,7 +5578,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-19T19:07:08.293Z",
+ "updatedAt": "2026-12-19T19:50:09.045Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5626,13 +5629,19 @@
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tX1pIelN1by1SdHhLaWlzUE4yempZZTZjQ1ZXSXJoX3ZaZGw5bHFLbDNqcnI2c3RzMTZKeDFSU0RzNVR3Tk9YQVVyelloYUVHMFhIcFlFRTZnOEhwVk9oYVl3Vk9QUFBj?oc=5"
    },
    {
-    "t": "Leeds United player ratings: Plenty of sixes as Whites made to slog against Fulham",
+    "t": "Leeds United 3 - 0 Fulham: Calvert-Lewin inspires emphatic victory",
     "date": "2026-12-19",
-    "src": "Yorkshire Post",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOTFFcXQ0aVkxbHg4X2xCWGhuWURWV2I0ZWZIVFQ5TVVLTWFrRkJ3UTY2eEZQd2RUeV9ZeXg4ZWdheFNWNnVudUZPWjByZjhyeFdRSHJNR1VFLVhYYllJdEc3bGtlSGkwenRrMjBSeTNtbHF1TEhlbUkzTXg3ZjNDT0RRa21IN2J2d1JQcUlGYjUway1WQTNFYVlHUGtNU1c2ZFk0MXFPODVBYU15Y2RodmN2di0tN0EwZDFoSVJHa2hZUGE3VVJkWGw1NjRRdzkySF9BLWo0d2JrSFRBVF82VFdmZw?oc=5"
+    "src": "BeSoccer Livescore",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSW55ZkhBZ1RpdnE3amd2MjR2SHROOGJFX0dzY0haVGE1blU0V2J3ekl2eTdnUXZZNmFPT0xIUmRIcFNoenRLRnN5MTNNNXAyRjBBOVVFcXhSaHBjblpXeFdESDV3U09HLXd6Z1ZQOGFCOXZrR1BiMlJUSVJLOFphVkNEN1cwcVhQRUFiVVM4WTZBby1NNWpRajB5YnNGbU1kbWc?oc=5"
    }
   ],
   "videos": [
+   {
+    "id": "MPpEY9gnXhY",
+    "t": "Leeds 3-0 Fulham | Post match review",
+    "ch": "All Leeds TV",
+    "date": "2026-12-19"
+   },
    {
     "id": "EcFzqZLIHTA",
     "t": "\"Champions League For Christmas\" Leeds United 3-0 Fulham | Match Reaction",
@@ -5673,12 +5682,6 @@
     "id": "f33Cwocq3kw",
     "t": "LEEDS UNITED 3-0 FULHAM 🚨 | TOP FOUR AT CHRISTMAS! | MATCH REACTION",
     "ch": "One Leeds",
-    "date": "2026-12-19"
-   },
-   {
-    "id": "zNzzQphLYms",
-    "t": "Leeds United 3-0 Fulham Premier League Match Reaction | DCL DOUBLE GUARANTEES A TOP 5 CHRISTMAS! 🎄",
-    "ch": "Kagey 1v1",
     "date": "2026-12-19"
    }
   ]
