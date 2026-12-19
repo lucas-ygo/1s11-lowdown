@@ -54,6 +54,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset
 @keyframes lp{50%{opacity:.25}}
 .lvm ul{list-style:none;max-width:380px;margin:12px auto 0;padding:0;font-size:13.5px;color:#dbe4f7;text-align:left;display:grid;gap:4px}
 .lvm li{display:grid;grid-template-columns:48px 1fr;gap:6px}.lvm li b{color:var(--yel);text-align:right}
+.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -4px;-webkit-overflow-scrolling:touch}
+.car>*{flex:0 0 min(250px,72%);scroll-snap-align:start}
+.cn{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;padding:0 4px}
+.cn .nth{display:block;aspect-ratio:16/9;width:100%}.cn .nth img{width:100%;height:100%;object-fit:cover;border-radius:10px}.cn .nph{width:100%;height:100%;display:grid;place-items:center;background:var(--navy);border-radius:10px}.cn b{font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#mini{margin-top:6px}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--yel)}
 .mc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:18px auto 10px;max-width:640px;text-align:center}
 .mc .tm{display:grid;justify-items:center;gap:10px}
@@ -206,18 +211,18 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 <main class="wrap">
 <section id="s-home">
 <div class="grid">
- <div class="card s4"><div class="ch"><h3>Last result</h3><a href="#matches">All results</a></div><div id="last"></div></div>
+ <div class="card s4"><div class="ch"><h3>Last result</h3><span><a href="#report">Match report</a> · <a href="#matches">All</a></span></div><div id="last"></div></div>
  <div class="card s4"><div class="ch"><h3>League position</h3><a href="#table">Full table</a></div><div style="display:flex;align-items:baseline;gap:10px"><span class="kpi" id="pos"></span><span class="sub" id="posx"></span></div><div id="mini" style="margin-top:8px"></div></div>
  <div class="card s4"><div class="ch"><h3>Form</h3><span class="sub">Last 5 league games</span></div><div id="form"></div></div>
- <div class="card s12" id="rep" hidden></div>
- <div class="card s7"><div class="ch"><h3>Latest news</h3><a href="#news">More news</a></div><div id="hnews"></div></div>
- <div class="card s5"><div class="ch"><h3>Team news</h3><a href="#match">Match centre</a></div><div id="hinj"></div></div>
+ <div class="card s12"><div class="ch"><h3>Latest news</h3><a href="#news">More news</a></div><div id="hnews"></div></div>
+ <div class="card s12"><div class="ch"><h3>Team news</h3><a href="#match">Match centre</a></div><div id="hinj"></div></div>
  <div class="card s12"><div class="ch"><h3>Squad and player stats</h3><a href="#team">Open squad</a></div><p class="sub" style="margin:0">Tap any player for appearances, starts, minutes, goals, assists and cards. Updated after every game.</p></div>
  <div class="card s12"><div class="ch"><h3 id="hotdt">On this day</h3><span class="sub" id="hotdd"></span><a href="#fans">Fan zone</a></div><div id="hotd"></div></div>
  <div class="card s12 inst"><div class="ch"><h3>Put LS11 Lowdown on your home screen</h3></div><p class="sub" style="margin:0">In Chrome, tap the ⋮ menu, then <b>Add to Home screen</b>. It then opens from its own icon like any other app.</p></div>
 </div>
 </section>
 
+<section id="s-report"><div class="ph"><h2>Match report</h2></div><div class="card" id="rep"></div></section>
 <section id="s-match">
 <div class="ph"><div><h2>Match centre</h2><p id="mcsub"></p></div></div>
 <div class="grid">
@@ -308,9 +313,9 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=u=>/^https:\/\//.test(u||'')?esc(u):'#';
-const tabs=[['home','Home'],['match','Match centre'],['matches','Fixtures'],['table','Table'],['news','News'],['team','Team'],['academy','Women & U21s'],['fans','Fan zone']];
+const tabs=[['home','Home'],['match','Match centre'],['matches','Fixtures'],['report','Report'],['table','Table'],['news','News'],['team','Team'],['academy','Women & U21s'],['fans','Fan zone']];
 const btabs=[['home','Home'],['match','Match'],['matches','Fixtures'],['news','News'],['more','More']];
-const more=[['table','Premier League table'],['team','Team, injuries and stats'],['academy','Women and U21s'],['fans','Fan zone: history, podcasts, social']];
+const more=[['report','Match report'],['table','Premier League table'],['team','Team, injuries and stats'],['academy','Women and U21s'],['fans','Fan zone: history, podcasts, social']];
 let D=null;
 
 const C={'Arsenal':['ARS','#DB0007'],'Aston Villa':['AVL','#670E36'],'AFC Bournemouth':['BOU','#B50E12'],'Bournemouth':['BOU','#B50E12'],'Brentford':['BRE','#E30613'],'Brighton & Hove Albion':['BHA','#0057B8'],'Brighton':['BHA','#0057B8'],'Chelsea':['CHE','#034694'],'Coventry City':['COV','#3E8FC8'],'Crystal Palace':['CRY','#1B458F'],'Everton':['EVE','#003399'],'Fulham':['FUL','#1A1A1A'],'Hull City':['HUL','#E07A00'],'Ipswich Town':['IPS','#0044A9'],'Liverpool':['LIV','#C8102E'],'Manchester City':['MCI','#4A90C8'],'Manchester United':['MUN','#DA291C'],'Newcastle United':['NEW','#241F20'],'Nottingham Forest':['NFO','#DD0000'],'Sunderland':['SUN','#EB172B'],'Tottenham Hotspur':['TOT','#132257']};
@@ -474,11 +479,11 @@ function handOver(ev,sm,c){
 setInterval(async()=>{if(document.hidden)return;try{const n=await (await fetch('data.json?'+Date.now())).json();if(n.updatedAt&&n.updatedAt!==D.updatedAt){const lv=D.results.filter(r=>r.live&&!n.results.some(x=>x.d===r.d&&x.opp===r.opp));D=n;if(lv.length){D.results.unshift(...lv);D.fixtures=D.fixtures.filter(f=>!lv.some(r=>f.d.slice(0,10)===r.d&&f.opp===r.opp))}render();route()}else render()}catch(e){}},10*60e3);
 function repRender(){const R=D.report,box=$('rep');if(!box)return;
  const l=[...D.results].sort((a,b)=>b.d.localeCompare(a.d))[0];
- if(!R||!l||R.d!==l.d||R.opp!==l.opp||(!R.news.length&&!R.videos.length)){box.hidden=true;return}
+ if(!R||!l||R.d!==l.d||R.opp!==l.opp||(!R.news.length&&!R.videos.length)){box.innerHTML='<p class="sub" style="margin:0">No match report yet. Articles and videos about the latest result appear here after the next data refresh.</p>';return}
  const H=l.ha==='H'?LEEDS:l.opp,A=l.ha==='H'?l.opp:LEEDS;
- box.innerHTML=`<div class="ch"><h3>Match report · ${esc(H)} ${esc(l.f)}-${esc(l.a)} ${esc(A)}</h3><span class="sub">${esc(short(l.d))}</span></div><div class="grid" style="gap:16px">`
-  +`<div class="s7">${R.news.length?R.news.map(x=>`<div class="li hn" style="grid-template-columns:84px minmax(0,1fr)">${nimg(x)}<div><a href="${url(x.url)}" style="text-decoration:none"><b>${esc(x.t)}</b></a><span class="sub">${esc(short(x.date))} · ${esc(x.src)}</span></div></div>`).join(''):'<p class="sub">No articles yet.</p>'}</div>`
-  +`<div class="s5"><div class="vg" style="grid-template-columns:repeat(2,minmax(0,1fr))">${R.videos.length?R.videos.map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)}</span></a>`).join(''):'<p class="sub">No videos yet.</p>'}</div></div></div>`;
+ box.innerHTML=`<div class="ch"><h3>Match report · ${esc(H)} ${esc(l.f)}-${esc(l.a)} ${esc(A)}</h3><span class="sub">${esc(short(l.d))}</span></div><div style="display:grid;gap:18px">`
+  +`<div>${R.news.length?R.news.map(x=>`<div class="li hn" style="grid-template-columns:84px minmax(0,1fr)">${nimg(x)}<div><a href="${url(x.url)}" style="text-decoration:none"><b>${esc(x.t)}</b></a><span class="sub">${esc(short(x.date))} · ${esc(x.src)}</span></div></div>`).join(''):'<p class="sub">No articles yet.</p>'}</div>`
+  +`<div><h3 style="margin:0 0 10px;font-size:16px">Videos</h3><div class="car">${R.videos.length?R.videos.map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)}</span></a>`).join(''):'<p class="sub">No videos yet.</p>'}</div></div></div>`;
  box.hidden=false}
 function liveLoop(){clearInterval(lvT);liveCheck();lvT=setInterval(()=>{if(!document.hidden)liveCheck()},45e3)}
 
@@ -495,11 +500,11 @@ function render(){
  const R=[...D.results].sort((a,b)=>b.d.localeCompare(a.d));const lg=R.filter(r=>r.comp==='Premier League');
  const l=R[0];if(l){const H=l.ha==='H'?LEEDS:l.opp,A=l.ha==='H'?l.opp:LEEDS;
   $('last').innerHTML=`<div style="display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;text-align:center"><div style="display:grid;justify-items:center;gap:6px">${badge(H)}<span class="sub">${esc(H)}</span></div><span class="kpi" style="font-size:40px">${esc(score(l).replace(/ /g,''))}</span><div style="display:grid;justify-items:center;gap:6px">${badge(A)}<span class="sub">${esc(A)}</span></div></div>${l.ev&&l.ev.length?`<div style="margin-top:12px">${evs(l)}</div>`:`<p class="sub" style="text-align:center;margin:12px 0 0">${(l.f===0&&l.a===0)?'No goals, no cards.':'Scorers not yet available.'}</p>`}<p class="sub" style="text-align:center;margin:12px 0 0">${esc(short(l.d))} · ${esc(l.comp)}<br>${esc(l.venue||(l.ha==='H'?'Elland Road':(GROUND[l.opp]||'')))}${l.att?' · '+esc(Number(l.att).toLocaleString('en-GB'))+' attended':''}</p>`}
- $('form').innerHTML=lg.slice(0,5).map(r=>`<div class="li" style="padding:8px 0"><span class="pill ${res(r)}">${res(r)}</span><span>${r.ha==='H'?'v':'at'} ${esc(r.opp)}</span><b class="c" style="font-size:18px">${r.f}-${r.a}</b></div>`).join('');
+ $('form').innerHTML='<div style="display:flex;justify-content:space-between;gap:6px">'+lg.slice(0,5).map(r=>`<div style="display:grid;justify-items:center;gap:6px" title="${r.ha==='H'?'v':'at'} ${esc(r.opp)} ${r.f}-${r.a}"><span class="pill ${res(r)}">${res(r)}</span>${badge(r.opp,'sm')}<b class="c" style="font-size:14px">${r.f}-${r.a}</b></div>`).join('')+'</div>';
  const pi=D.table.findIndex(t=>t[0]===LEEDS),lt=D.table[pi];
  if(lt){$('pos').textContent=['1st','2nd','3rd'][pi]||(pi+1)+'th';$('posx').textContent=`${lt[7]} pts · ${D.table[0][7]-lt[7]} off the top`;
-  const s=Math.max(0,Math.min(pi-2,D.table.length-5));$('mini').innerHTML=D.table.slice(s,s+5).map((t,i)=>`<div class="li" style="grid-template-columns:20px auto minmax(0,1fr) auto;padding:6px 0;${t[0]===LEEDS?'font-weight:700':''}"><span class="sub">${s+i+1}</span>${badge(t[0],'sm')}<span>${esc(t[0])}</span><b>${t[7]}</b></div>`).join('')}
- $('hnews').innerHTML=D.news.slice(0,4).map(n=>`<div class="li hn" style="grid-template-columns:84px minmax(0,1fr)">${nimg(n)}<div><a href="${url(n.url)}" style="text-decoration:none"><b>${esc(n.t)}</b></a><span class="sub">${esc(short(n.date))} · ${esc(n.src)}</span></div></div>`).join('');
+  const s=Math.max(0,Math.min(pi-1,D.table.length-3));$('mini').innerHTML=D.table.slice(s,s+3).map((t,i)=>`<div class="li" style="grid-template-columns:20px auto minmax(0,1fr) auto;padding:6px 0;${t[0]===LEEDS?'font-weight:700':''}"><span class="sub">${s+i+1}</span>${badge(t[0],'sm')}<span>${esc(t[0])}</span><b>${t[7]}</b></div>`).join('')}
+ $('hnews').innerHTML='<div class="car">'+D.news.slice(0,6).map(n=>`<div class="cn">${nimg(n)}<a href="${url(n.url)}" style="text-decoration:none;color:inherit"><b>${esc(n.t)}</b></a><span class="sub">${esc(short(n.date))} · ${esc(n.src)}</span></div>`).join('')+'</div>';
  const inj=x=>`<div class="li"><span class="dot ${esc(x.s)}"></span><div><b>${esc(x.name)}</b><span class="sub">${esc(x.issue)}. ${esc(x.ret)}.</span></div><span class="st ${esc(x.s)}">${{out:'Out',doubt:'Doubt',back:'Returning'}[x.s]||''}</span></div>`;
  $('hinj').innerHTML=D.injuries.filter(x=>x.s!=='back').slice(0,5).map(inj).join('');
  $('ij').innerHTML=D.injuries.map(inj).join('');
