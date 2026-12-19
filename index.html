@@ -59,6 +59,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset
 .cn{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;padding:0 4px}
 .cn .nth{display:block;aspect-ratio:16/9;width:100%}.cn .nth img{width:100%;height:100%;object-fit:cover;border-radius:10px}.cn .nph{width:100%;height:100%;display:grid;place-items:center;background:var(--navy);border-radius:10px}.cn b{font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 #mini{margin-top:6px}
+.strip{margin-bottom:16px;display:grid;gap:12px}
+.strip .r1{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.strip .lr{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;min-width:0}
+.strip .lr b{font:800 26px "Barlow Condensed"}
+.strip .ps{text-align:right}.strip .ps b{font:800 28px "Barlow Condensed";color:var(--blue)}
+.strip .fm{display:flex;gap:6px;align-items:center}.strip .fm .sub{margin-right:4px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{display:grid;justify-items:center;align-content:center;gap:6px;min-height:96px;padding:12px 6px;border-radius:14px;background:var(--card,#fff);border:1px solid var(--line);text-decoration:none;color:inherit;font:700 14px Inter;text-align:center;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.tile span{font-size:28px;line-height:1}.tile.hot{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media(min-width:761px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{min-height:110px}}
+.upd-banner{position:fixed;left:12px;right:12px;bottom:78px;z-index:50;background:var(--yel);color:#0F2557;border:0;border-radius:12px;padding:12px;font:700 14px Inter;box-shadow:0 4px 16px rgba(0,0,0,.3)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--yel)}
 .mc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:18px auto 10px;max-width:640px;text-align:center}
 .mc .tm{display:grid;justify-items:center;gap:10px}
@@ -210,6 +221,9 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
 
 <main class="wrap">
 <section id="s-home">
+<div class="card strip" id="strip"></div>
+<div class="tiles" id="tiles"></div>
+<div hidden>
 <div class="grid">
  <div class="card s4"><div class="ch"><h3>Last result</h3><span><a href="#report">Match report</a> · <a href="#matches">All</a></span></div><div id="last"></div></div>
  <div class="card s4"><div class="ch"><h3>League position</h3><a href="#table">Full table</a></div><div style="display:flex;align-items:baseline;gap:10px"><span class="kpi" id="pos"></span><span class="sub" id="posx"></span></div><div id="mini" style="margin-top:8px"></div></div>
@@ -219,6 +233,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
  <div class="card s12"><div class="ch"><h3>Squad and player stats</h3><a href="#team">Open squad</a></div><p class="sub" style="margin:0">Tap any player for appearances, starts, minutes, goals, assists and cards. Updated after every game.</p></div>
  <div class="card s12"><div class="ch"><h3 id="hotdt">On this day</h3><span class="sub" id="hotdd"></span><a href="#fans">Fan zone</a></div><div id="hotd"></div></div>
  <div class="card s12 inst"><div class="ch"><h3>Put LS11 Lowdown on your home screen</h3></div><p class="sub" style="margin:0">In Chrome, tap the ⋮ menu, then <b>Add to Home screen</b>. It then opens from its own icon like any other app.</p></div>
+</div>
 </div>
 </section>
 
@@ -485,11 +500,19 @@ function repRender(){const R=D.report,box=$('rep');if(!box)return;
   +`<div>${R.news.length?R.news.map(x=>`<div class="li hn" style="grid-template-columns:84px minmax(0,1fr)">${nimg(x)}<div><a href="${url(x.url)}" style="text-decoration:none"><b>${esc(x.t)}</b></a><span class="sub">${esc(short(x.date))} · ${esc(x.src)}</span></div></div>`).join(''):'<p class="sub">No articles yet.</p>'}</div>`
   +`<div><h3 style="margin:0 0 10px;font-size:16px">Videos</h3><div class="car">${R.videos.length?R.videos.map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)}</span></a>`).join(''):'<p class="sub">No videos yet.</p>'}</div></div></div>`;
  box.hidden=false}
+const TILES=[['report','📰','Match report',1],['matches','📅','Fixtures & results'],['table','🏆','Table'],['news','🗞️','News'],['match','🔎','Match centre'],['team','🩹','Team & injuries'],['team','👕','Squad & stats'],['fans','🎙️','Fan zone'],['academy','👩‍🦰','Women & U21s']];
+function homeStrip(){const el=$('strip');if(!el||!D)return;
+ const R=[...D.results].sort((a,b)=>b.d.localeCompare(a.d)),l=R[0];if(!l)return;
+ const lg=R.filter(r=>r.comp==='Premier League').slice(0,5),pi=D.table.findIndex(t=>t[0]===LEEDS),lt=D.table[pi];
+ const H=l.ha==='H'?LEEDS:l.opp,A=l.ha==='H'?l.opp:LEEDS,rs=r=>r.f===r.a?'D':((r.ha==='H')===(r.f>r.a)?'W':'L');
+ const ord=n=>n+(['th','st','nd','rd'][(n%100>10&&n%100<14)?0:Math.min(n%10,4)%4]||'th');
+ el.innerHTML=`<div class="r1"><a class="lr" href="#report">${badge(H,'sm')}<b>${l.ha==='H'?l.f+'-'+l.a:l.a+'-'+l.f}</b>${badge(A,'sm')}<span class="sub">${esc(short(l.d))}</span></a>${lt?`<a class="ps" href="#table" style="text-decoration:none"><b>${ord(pi+1)}</b><span class="sub" style="display:block">${lt[7]} pts</span></a>`:''}</div><div class="fm"><span class="sub">Form</span>${lg.map(r=>`<span class="pill ${rs(r)}">${rs(r)}</span>`).join('')}</div>`;
+ $('tiles').innerHTML=TILES.map(([k,i,t,h])=>`<a class="tile${h?' hot':''}" href="#${k}"><span>${i}</span>${t}</a>`).join('')}
 function liveLoop(){clearInterval(lvT);liveCheck();lvT=setInterval(()=>{if(!document.hidden)liveCheck()},45e3)}
 
 let vF='all',nF='all';
 function render(){
- setTimeout(repRender,0);
+ setTimeout(()=>{repRender();homeStrip()},0);
  {const u=D.updatedAt?new Date(D.updatedAt):uk(D.updated+' 12:00'),ag=Math.max(0,Math.round((Date.now()-u)/6e4));$('upd').textContent='Updated '+(D.updatedAt?(ag<2?'just now':ag<60?ag+' min ago':ag<1440?Math.round(ag/60)+' h ago':fmt(u,{day:'numeric',month:'short'})):fmt(u,{day:'numeric',month:'short'}))}
  const now=Date.now();const nx=D.fixtures.find(f=>uk(f.d).getTime()+2*3600e3>now);
  if(nx){const H=nx.ha==='H'?LEEDS:nx.opp,A=nx.ha==='H'?nx.opp:LEEDS;
@@ -550,7 +573,7 @@ async function load(){try{const r=await fetch('data.json?'+Date.now());if(!r.ok)
  if(!D){document.querySelector('main').innerHTML='<p class="sub">Could not load data. Check your connection.</p>';return}
  render();route();liveLoop()}
 load();
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').then(()=>{const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||document.getElementById('updb'))return;const b=document.createElement('button');b.id='updb';b.className='upd-banner';b.textContent='New version available. Tap to reload.';b.onclick=()=>location.reload();document.body.appendChild(b)})}).catch(()=>{}));
 }
 </script>
 </body>
