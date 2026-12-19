@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -611,7 +611,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "18 Dec 2026",
+ "tableDate": "19 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -1209,6 +1209,14 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV01oblBpRzVBRU5Kc2tuWXU0MVFNMzFYVFU2MEFYVGRBbDhfczY4RzRGZG5yXzE5V2RTREhQMThqdjZUWjd0d3RsMmVOT3llRFdEWEJpamk4NzFNeDVQNGFJX0NaZ3NUUlQ0ek5pS1JaVnlXV0NMazgwNGtYWm4xaG5EUktqdkQwNm9FWU5DR2FPLTNiX1RSeHplY2J2YXhUNjlhMnhIRnJxZw?oc=5"
   },
   {
+   "t": "U21s Team News: Lienou returns to side to face West Ham",
+   "s": "",
+   "date": "2026-12-18",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/u21s-team-news-lienou-returns-to-side-to-face-west-ham",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/6gZ7c5ACjYibXVBTL0uuN/f79691b603d923264dd39dfa9f3ea2b3/Lienou_arrival.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
    "t": "Abbie Graham emphasises maintaining standards ahead of Blackburn clash",
    "s": "",
    "date": "2026-12-18",
@@ -1223,14 +1231,6 @@
    "src": "Leeds United",
    "url": "https://www.leedsunited.com/en/news/women-close-out-2026-with-trip-to-blackburn-rovers",
    "img": "https://images.ctfassets.net/phva2knh4vy5/42wZ7fDLL6J2mxMoDq9caM/63cfe5caa37e3ecc5dc2a033ca681fb6/MBP08864.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "U21s Team News: Lienou returns to side to face West Ham",
-   "s": "",
-   "date": "2026-12-18",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/u21s-team-news-lienou-returns-to-side-to-face-west-ham",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/6gZ7c5ACjYibXVBTL0uuN/f79691b603d923264dd39dfa9f3ea2b3/Lienou_arrival.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
    "t": "West Ham United U21 vs Leeds United U21: Premier League 2 stats & head-to-head",
@@ -1918,7 +1918,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 18 Dec 2026"
+  "tableDate": "Updated 19 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2425,7 +2425,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 18 Dec 2026"
+  "tableDate": "Updated 19 Dec 2026"
  },
  "history": [
   [
@@ -3231,57 +3231,9 @@
  ],
  "videos": [
   {
-   "id": "g_yGQHmBdtQ",
-   "t": "LEEDS TO MAKE HISTORY AGAINST FULHAM?! 🔥 Four In A Row At Elland Road?",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "ENdxCdOat5Y",
-   "t": "🚨 FULHAM AWAIT… A CHRISTMAS TO REMEMBER FOR LEEDS UNITED? | LATE NIGHT LEEDS🔥",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "qZCCj6rZivg",
-   "t": "Farke’s January Transfer Message! | No Exits?| Leeds' MAJOR Opportunity! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "HgdCLVa999U",
-   "t": "THIS IS STUPID IF TRUE! 😵‍💫",
-   "ch": "One Leeds",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "j14NtYe0XLg",
-   "t": "LEEDS UNITED VS FULHAM LIVE WATCHALONG! 🟡 | Premier League Live Commentary & Reaction",
-   "ch": "One Leeds",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "Xwa4vL-z-5k",
-   "t": "The Match Preview: Leeds United V Fulham. Members Only Video",
-   "ch": "The Leeds View",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "1afUNsN_2zQ",
-   "t": "Leeds Linked to Kaio Jorge, Farke Expects No January Exits, DCL £15m Clause, Leeds United News",
-   "ch": "The Leeds View",
-   "date": "2026-12-18"
-  },
-  {
    "id": "ZsmzxVTogqM",
    "t": "HAYDEN EVANS: EXPECTING A WIN! | The West Stand",
    "ch": "The Square Ball",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "tfjGS0KkqWw",
-   "t": "Muharemovic Wants Barca! | MAJOR Fulham Injury News! | Leeds Target Inter Target | Leeds United News",
-   "ch": "The Leeds Lens",
    "date": "2026-12-18"
   },
   {
@@ -3291,87 +3243,9 @@
    "date": "2026-12-18"
   },
   {
-   "id": "-M2YGGLgoSk",
-   "t": "TARIK UPDATE AND GRAY RETURN? Leeds United January Transfer Update Heats Up",
-   "ch": "Joe Blackburn",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "sms7is7Z7Os",
-   "t": "A HARRY WILSON CHRISTMAS? Leeds United v Fulham PREVIEW - Everything you need to know!",
-   "ch": "LeedsAllOver",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "9q_2hIQWbtM",
-   "t": "WTF! | DCL Had a SECRET 15M Release Clause! | Latest Injury News! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "GX3vzJ-yE0U",
-   "t": "🚨 MUHAREMOVIC JUST SAID WHAT ALL LEEDS FANS FEARED! 👀",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "zeKW2B5l0ic",
-   "t": "Leeds United vs Fulham | Big Match Preview & Predictions!",
-   "ch": "All Leeds TV",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "iifjmqW-Tu0",
-   "t": "Can Leeds be beaten at home? | Leeds United vs Fulham Tactical Analysis",
-   "ch": "All Stats Aren't We",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "JmvooFIU5GE",
-   "t": "Leeds United vs Fulham Match Preview & Predicted XI!",
-   "ch": "Leeds Bros",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "66pbA9cf9yU",
-   "t": "Did Leeds deserve more than a point? | Leeds 0-0 Liverpool Analysis",
-   "ch": "All Stats Aren't We",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "ziE0pkucEFU",
-   "t": "All I Want for Christmas Is Man United Bottom 🎄😂",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "cO902e5cAy0",
-   "t": "🚨 I Didn't Think I Could LOVE DCL Any More… Then I Heard THIS About His CONTRACT!🔥",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-17"
-  },
-  {
    "id": "H2Ch5eAPaXU",
    "t": "CHRISTMAS FEAST | The Square Ball",
    "ch": "The Square Ball",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "IU-UgMsmeSE",
-   "t": "Farke's January Already SHUT?, NEW Injuries, Fulham's Team News & Muharemovic & McBurnie Updates! 🚨",
-   "ch": "One Leeds",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "tLGGKw6UFkc",
-   "t": "Leeds United Need Goals And Assists From Harry Wilson To Maintain Push For Europe",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "zNzzQphLYms",
-   "t": "Leeds United vs Fulham Live Premier League Match Reaction",
-   "ch": "Kagey 1v1",
    "date": "2026-12-17"
   },
   {
@@ -3381,40 +3255,10 @@
    "date": "2026-12-17"
   },
   {
-   "id": "PdeSOsYhZyo",
-   "t": "Gnonto Under Fire in Italy, McCormack Opens Up & Gray Has More to Do | Leeds United News",
-   "ch": "The Leeds View",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "l7_3FfbRL64",
-   "t": "WHY LEEDS UNITED ARE FLYING INTO CHRISTMAS! | The Brocast",
-   "ch": "Leeds Bros",
-   "date": "2026-12-17"
-  },
-  {
    "id": "md55kwCA27o",
    "t": "Leeds Fans Should Give Harry Wilson A Chance",
    "ch": "Football Stories with Jack Sterling",
    "date": "2026-12-17"
-  },
-  {
-   "id": "8By5S5lrfvg",
-   "t": "SOLVING BAHOYA PROBLEM! Leeds Need To Find a Solution in January",
-   "ch": "Joe Blackburn",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "iCCvJffm6SI",
-   "t": "Can Leeds United Make Europe? Villa & Hull Will Tell Us Plenty",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-16"
-  },
-  {
-   "id": "Sg5nF0LGtvw",
-   "t": "The SECRET INGREDIENT in Leeds United’s transfer strategy",
-   "ch": "LeedsAllOver",
-   "date": "2026-12-16"
   },
   {
    "id": "fh7ibrtc4bk",
@@ -3432,12 +3276,6 @@
    "id": "gccsLxRc2do",
    "t": "Leeds United Don't Need Another Raphinha (Hear me Out)",
    "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-16"
-  },
-  {
-   "id": "fBfy3_kUmoM",
-   "t": "TARIK AT RISK! Huge January Interest in Leeds Defender",
-   "ch": "Joe Blackburn",
    "date": "2026-12-16"
   },
   {
@@ -3474,82 +3312,49 @@
   "Crystal Palace": "WDLLL"
  },
  "shortsCheck": {
-  "Xwa4vL-z-5k": 0,
   "xY45J70GsRU": 1,
-  "1afUNsN_2zQ": 0,
   "ZsmzxVTogqM": 0,
-  "tfjGS0KkqWw": 0,
   "Qnm29ctAYTc": 0,
-  "-M2YGGLgoSk": 0,
-  "sms7is7Z7Os": 0,
-  "9q_2hIQWbtM": 0,
-  "GX3vzJ-yE0U": 0,
-  "zeKW2B5l0ic": 0,
-  "iifjmqW-Tu0": 0,
-  "JmvooFIU5GE": 0,
-  "66pbA9cf9yU": 0,
-  "ziE0pkucEFU": 0,
-  "cO902e5cAy0": 0,
   "H2Ch5eAPaXU": 0,
-  "IU-UgMsmeSE": 0,
-  "tLGGKw6UFkc": 0,
   "PtggYA1mf5w": 1,
-  "zNzzQphLYms": 0,
   "k3X7HRXa2kY": 0,
-  "PdeSOsYhZyo": 0,
-  "z9PuDzD5aho": 0,
-  "l7_3FfbRL64": 0,
   "md55kwCA27o": 0,
-  "8By5S5lrfvg": 0,
-  "0_XObOLGyYU": 0,
-  "eEH0gbHxjKk": 1,
-  "0aWpNpM6KiM": 0,
-  "iCCvJffm6SI": 0,
-  "Sg5nF0LGtvw": 0,
-  "Zn10b-CC2Sk": 0,
   "fh7ibrtc4bk": 0,
-  "IqL2-UHHGyc": 0,
   "wxanPEx-exw": 0,
-  "YUfQSGueV-Q": 0,
   "gccsLxRc2do": 0,
-  "fBfy3_kUmoM": 0,
-  "gkite2cKA48": 0,
-  "FxMy8cdvbkY": 0,
-  "3WYHw_dKwtY": 0,
   "HhArga0YSQ0": 0,
-  "XQzhtZvSeRA": 1,
   "Ff_u4mEfpmM": 0,
-  "wZabWju1HMM": 0,
-  "y0fZPo1MRCI": 0,
-  "qGF_CfxWcVs": 0,
-  "BAqsB0no7nI": 0,
   "VnSDv8Fv7B4": 0,
-  "YM1zDFzssV4": 0,
-  "4-PEw8CHrvo": 0,
-  "VyIbVaB_1T8": 1,
   "uqgeJAgBrT8": 0,
-  "XRZAjdkvYr0": 0,
-  "z1Zf2pC-vUc": 0,
   "fGE4wO8-DEY": 0,
-  "eBi_2PErnkw": 0,
-  "C07VBG120N0": 0,
   "MWiZoe6F6Uc": 0,
-  "q1uzDZmA7_M": 0,
-  "Wa7_pqnuGQc": 0,
-  "_Yaxgv_5xTs": 0,
-  "Z3VP-vcc1jo": 1,
-  "JQ0iZsims3Q": 0,
-  "m5hRPzAbmak": 0,
-  "dgfGhpKdDZU": 0,
-  "qUfMOJm3Xhc": 0,
   "1cYpzMzQ5G0": 0,
-  "eZACwkvaQ_A": 0,
-  "g_yGQHmBdtQ": 0,
-  "GxNClKNw8jw": 1,
-  "ENdxCdOat5Y": 0,
-  "qZCCj6rZivg": 0,
-  "HgdCLVa999U": 0,
-  "j14NtYe0XLg": 0
+  "FJVe4dCQ4CI": 0,
+  "oitp70hNr-Y": 0,
+  "3QzpIVixuk4": 1,
+  "W3sw7OQTQAY": 0,
+  "JjU6Jb0v26o": 0,
+  "KkMEhzbxXVY": 0,
+  "JlvoLq1yoQw": 0,
+  "O-Yly0ZIP64": 0,
+  "OpFsbfD8KsU": 0,
+  "vdToYXDIx8g": 0,
+  "E_LrsMxtZy4": 0,
+  "tjYYOREQO8c": 0,
+  "JBb1Q4Y_jyw": 0,
+  "D8cU-c4AbEk": 0,
+  "6U_hOu01fFM": 0,
+  "WvOsEq9y-gk": 1,
+  "tLBvlo8d2GI": 0,
+  "V1PM63tE260": 0,
+  "GdiOj4QulSA": 0,
+  "uoq0r1-shlQ": 0,
+  "iiKKBhgwt6E": 0,
+  "5xMfQjY4tgk": 0,
+  "Vrxl9q4kj_4": 0,
+  "8boWcvjYD0M": 0,
+  "_NVwvHELF8Q": 0,
+  "u4oDCc3kEGs": 0
  },
  "plHistory": {
   "seasons": {
