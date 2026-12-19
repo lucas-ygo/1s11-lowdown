@@ -262,14 +262,15 @@ async function news(d) {
     ['https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/rss', 'Yorkshire Evening Post'],
     ['https://www.leeds-live.co.uk/sport/football/football-news/?service=rss', 'Leeds Live'],
     ['https://the72.co.uk/feed', 'The72'],
-    ['https://www.footballleagueworld.co.uk/feed/', 'Football League World']
+    ['https://www.footballleagueworld.co.uk/feed/', 'Football League World'],
+    ['https://www.skysports.com/rss/12040', 'Sky Sports']   // general football feed with thumbnails; Leeds stories only (filtered below)
   ];
   let items = [];
   for (const [u, s] of feeds) { try { items.push(...await feed(u, s)); } catch (e) { console.warn('feed failed', e.message); } }
   const seen = new Set();
   const keep = new Map();
   for (const i of items.sort((a, b) => b.ts - a.ts)) {
-    if (/football-league-world|footballleagueworld|the72/i.test(i.url) && !/leeds/i.test(i.t + ' ' + i.s)) continue;   // general feeds: Leeds stories only
+    if (/football-league-world|footballleagueworld|the72|skysports\.com/i.test(i.url) && !/leeds/i.test(i.t + ' ' + i.s)) continue;   // general feeds: Leeds stories only
     const k = fold(i.t).slice(0, 50), o = keep.get(k);
     if (!o) keep.set(k, i); else if (!o.img && i.img) keep.set(k, { ...i, ts: o.ts });
   }
