@@ -209,6 +209,7 @@ footer{color:var(--mute);font-size:12.5px;padding:8px 0 30px;text-align:center}
  <div class="card s4"><div class="ch"><h3>Last result</h3><a href="#matches">All results</a></div><div id="last"></div></div>
  <div class="card s4"><div class="ch"><h3>League position</h3><a href="#table">Full table</a></div><div style="display:flex;align-items:baseline;gap:10px"><span class="kpi" id="pos"></span><span class="sub" id="posx"></span></div><div id="mini" style="margin-top:8px"></div></div>
  <div class="card s4"><div class="ch"><h3>Form</h3><span class="sub">Last 5 league games</span></div><div id="form"></div></div>
+ <div class="card s12" id="rep" hidden></div>
  <div class="card s7"><div class="ch"><h3>Latest news</h3><a href="#news">More news</a></div><div id="hnews"></div></div>
  <div class="card s5"><div class="ch"><h3>Team news</h3><a href="#match">Match centre</a></div><div id="hinj"></div></div>
  <div class="card s12"><div class="ch"><h3>Squad and player stats</h3><a href="#team">Open squad</a></div><p class="sub" style="margin:0">Tap any player for appearances, starts, minutes, goals, assists and cards. Updated after every game.</p></div>
@@ -471,10 +472,19 @@ function handOver(ev,sm,c){
  $('live').hidden=true;$('cd').hidden=false;render();route();return true;
 }
 setInterval(async()=>{if(document.hidden)return;try{const n=await (await fetch('data.json?'+Date.now())).json();if(n.updatedAt&&n.updatedAt!==D.updatedAt){const lv=D.results.filter(r=>r.live&&!n.results.some(x=>x.d===r.d&&x.opp===r.opp));D=n;if(lv.length){D.results.unshift(...lv);D.fixtures=D.fixtures.filter(f=>!lv.some(r=>f.d.slice(0,10)===r.d&&f.opp===r.opp))}render();route()}else render()}catch(e){}},10*60e3);
+function repRender(){const R=D.report,box=$('rep');if(!box)return;
+ const l=[...D.results].sort((a,b)=>b.d.localeCompare(a.d))[0];
+ if(!R||!l||R.d!==l.d||R.opp!==l.opp||(!R.news.length&&!R.videos.length)){box.hidden=true;return}
+ const H=l.ha==='H'?LEEDS:l.opp,A=l.ha==='H'?l.opp:LEEDS;
+ box.innerHTML=`<div class="ch"><h3>Match report · ${esc(H)} ${esc(l.f)}-${esc(l.a)} ${esc(A)}</h3><span class="sub">${esc(short(l.d))}</span></div><div class="grid" style="gap:16px">`
+  +`<div class="s7">${R.news.length?R.news.map(x=>`<div class="li hn" style="grid-template-columns:84px minmax(0,1fr)">${nimg(x)}<div><a href="${url(x.url)}" style="text-decoration:none"><b>${esc(x.t)}</b></a><span class="sub">${esc(short(x.date))} · ${esc(x.src)}</span></div></div>`).join(''):'<p class="sub">No articles yet.</p>'}</div>`
+  +`<div class="s5"><div class="vg" style="grid-template-columns:repeat(2,minmax(0,1fr))">${R.videos.length?R.videos.map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)}</span></a>`).join(''):'<p class="sub">No videos yet.</p>'}</div></div></div>`;
+ box.hidden=false}
 function liveLoop(){clearInterval(lvT);liveCheck();lvT=setInterval(()=>{if(!document.hidden)liveCheck()},45e3)}
 
 let vF='all',nF='all';
 function render(){
+ setTimeout(repRender,0);
  {const u=D.updatedAt?new Date(D.updatedAt):uk(D.updated+' 12:00'),ag=Math.max(0,Math.round((Date.now()-u)/6e4));$('upd').textContent='Updated '+(D.updatedAt?(ag<2?'just now':ag<60?ag+' min ago':ag<1440?Math.round(ag/60)+' h ago':fmt(u,{day:'numeric',month:'short'})):fmt(u,{day:'numeric',month:'short'}))}
  const now=Date.now();const nx=D.fixtures.find(f=>uk(f.d).getTime()+2*3600e3>now);
  if(nx){const H=nx.ha==='H'?LEEDS:nx.opp,A=nx.ha==='H'?nx.opp:LEEDS;

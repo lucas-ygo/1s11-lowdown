@@ -297,6 +297,29 @@ async function news(d) {
   return 'news kept';
 }
 
+// Match report: news and videos about the latest result (opponent name + dates after the match)
+async function report(d) {
+  const r = [...(d.results || [])].sort((a, b) => b.d.localeCompare(a.d))[0]; if (!r) return 'report none';
+  const full = fold(r.opp).toLowerCase();
+  const multi = /^(manchester|west|aston|crystal|nottingham|brighton|newcastle|sheffield|wolverhampton|tottenham|leicester|norwich|stoke|hull|ipswich|coventry|derby|cardiff|swansea|queens|preston|west bromwich)/.test(full);
+  const key = multi ? full : full.split(' ')[0];
+  const t0 = new Date(r.d + 'T00:00:00Z').getTime(), t1 = t0 + 5 * 864e5;
+  const hit = t => fold(t).toLowerCase().includes(key);
+  let pool = [];
+  try { pool = await feed(`https://news.google.com/rss/search?q=%22Leeds+United%22+${encodeURIComponent(r.opp)}+when:7d&hl=en-GB&gl=GB&ceid=GB:en`, 'News'); } catch (e) { /* optional */ }
+  const arts = [...pool, ...(d.news || []).map(n => ({ ...n, ts: new Date(n.date + 'T12:00:00Z').getTime() }))];
+  const seen = new Set(), news = [];
+  for (const i of arts.sort((a, b) => b.ts - a.ts)) {
+    if (i.ts < t0 || i.ts > t1 || !hit(i.t)) continue;
+    const k = fold(i.t).slice(0, 40); if (seen.has(k)) continue; seen.add(k);
+    news.push({ t: i.t, date: i.date, src: i.src, url: i.url, ...(i.img ? { img: i.img } : {}) });
+    if (news.length >= 8) break;
+  }
+  const vids = (d.videos || []).filter(v => hit(v.t) && v.date >= r.d && new Date(v.date + 'T00:00:00Z').getTime() <= t1).slice(0, 8);
+  d.report = { d: r.d, opp: r.opp, ha: r.ha, f: r.f, a: r.a, news, videos: vids };
+  return `report ${news.length} articles ${vids.length} videos`;
+}
+
 // Latest YouTube videos from the channels listed in youtube-channels.json (keyless channel RSS feeds)
 async function videos(d) {
   const chans = JSON.parse(await readFile(new URL('../youtube-channels.json', import.meta.url), 'utf8'));
@@ -500,6 +523,7 @@ try { log.push(await buildSquad(d)); } catch (e) { console.warn('squad failed', 
 log.push(leedsInjuries(d));
 log.push(await news(d));
 log.push(await videos(d));
+try { log.push(await report(d)); } catch (e) { console.warn('report failed', e.message); }
 log.push(await academyTables(d));
 try { log.push(await womenMatches(d)); } catch (e) { console.warn('women matches failed', e.message); }
 try { log.push(await u21Matches(d)); } catch (e) { console.warn('u21 matches failed', e.message); }
