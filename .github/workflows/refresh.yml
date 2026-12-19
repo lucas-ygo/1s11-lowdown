@@ -1,7 +1,7 @@
 name: Refresh data and deploy
 on:
   schedule:
-    - cron: '17 */3 * * *'   # every 3 hours
+    - cron: '*/30 * * * *'   # every 30 minutes (GitHub may delay runs a little)
   workflow_dispatch:
   push:
     branches: [main]
@@ -28,7 +28,8 @@ jobs:
           git config user.name "ls11-bot"
           git config user.email "ls11-bot@users.noreply.github.com"
           git add data.json
-          git diff --cached --quiet || git commit -m "Refresh data" && git push || true
+          # commit only when something besides the timestamp changed (the deployed copy always has the fresh timestamp)
+          if git diff --cached -U0 data.json | grep '^[+-]' | grep -v '^[+-][+-]' | grep -qv updatedAt; then git commit -m "Refresh data" && git push || true; fi
       - uses: actions/configure-pages@v5
       - name: Collect site files
         run: |

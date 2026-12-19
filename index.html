@@ -446,17 +446,36 @@ async function liveCheck(){
    if(/Red/.test(t))ic='🟥';else if(/Yellow/.test(t))ic='🟨';else if(/Substitution/.test(t)){ic='🔁';tx=(p[0]||'')+' on'+(p[1]?' for '+p[1]:'')}
    else if(/Own/.test(t))tx+=' (og)';else if(/Penalty/.test(t))tx+=' (pen)';
    return `<li><b>${esc(m)}</b><span>${ic} ${esc(tx)} <small style="opacity:.7">${tn(k)==='L'?'Leeds':'Opp.'}</small></span></li>`}).reverse();
+  if(done&&handOver(ev,sm,c))return;
   const label=done?'Full time':(st.name==='STATUS_HALFTIME'?'Half time':esc(ev.status.displayClock));
   box.innerHTML=`<div class="lvm"><span class="st${done?' ft':''}">${done?'':'<i></i>'}${done?'FT':'LIVE'} · ${label}</span><div class="lsc">${esc(h.score)} – ${esc(a.score)}</div><ul>${rows.join('')||'<li><b></b><span>No events yet</span></li>'}</ul></div>`;
   box.hidden=false;$('cd').hidden=true;
   if(ev.status.type.state==='in')$('ncomp').textContent='Live now';
  }catch(e){console.log('LVERR',e.message)}
 }
+function handOver(ev,sm,c){
+ const h=c.competitors.find(x=>x.homeAway==='home'),a=c.competitors.find(x=>x.homeAway==='away');
+ const lh=h.team.id==='357',me=lh?h:a,op=lh?a:h;
+ const dd=new Date(ev.date),ds=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(dd);
+ const opp=(D.fixtures.find(f=>f.d.slice(0,10)===ds)||{}).opp;
+ if(D.results.some(r=>r.d===ds&&r.opp===(opp||r.opp)&&r.ha===(lh?'H':'A')))return $('live').hidden=true,$('cd').hidden=false,true;
+ if(!opp)return false;
+ const fx=D.fixtures.find(f=>f.d.slice(0,10)===ds&&f.opp===opp);
+ const evl=[];
+ for(const k of (sm.keyEvents||[])){const t=k.type.text;if(/Disallowed|Missed|Shootout/i.test(t))continue;
+  const side=k.team&&k.team.id==='357'?'L':'O',p=((k.participants||[])[0]||{athlete:{}}).athlete.displayName||'',m=String((k.clock||{}).displayValue||'').replace(/'/g,'').replace(/\+\s*/,'+');
+  if(/Red Card/.test(t))evl.push([side,'red',p,m]);else if(/Own Goal/i.test(t))evl.push([side,'og',p,m]);else if(/Penalty - Scored/i.test(t))evl.push([side,'pen',p,m]);else if(/Goal/i.test(t)&&k.scoringPlay)evl.push([side,'g',p,m])}
+ const r={d:ds,opp,ha:lh?'H':'A',f:+me.score,a:+op.score,comp:fx.comp,ev:evl,id:+ev.id,live:1};
+ const gi=sm.gameInfo||{};if(gi.attendance)r.att=gi.attendance;if(gi.venue&&gi.venue.fullName)r.venue=gi.venue.fullName;
+ D.results.unshift(r);D.fixtures=D.fixtures.filter(f=>f!==fx);
+ $('live').hidden=true;$('cd').hidden=false;render();route();return true;
+}
+setInterval(async()=>{if(document.hidden)return;try{const n=await (await fetch('data.json?'+Date.now())).json();if(n.updatedAt&&n.updatedAt!==D.updatedAt){const lv=D.results.filter(r=>r.live&&!n.results.some(x=>x.d===r.d&&x.opp===r.opp));D=n;if(lv.length){D.results.unshift(...lv);D.fixtures=D.fixtures.filter(f=>!lv.some(r=>f.d.slice(0,10)===r.d&&f.opp===r.opp))}render();route()}else render()}catch(e){}},10*60e3);
 function liveLoop(){clearInterval(lvT);liveCheck();lvT=setInterval(()=>{if(!document.hidden)liveCheck()},45e3)}
 
 let vF='all',nF='all';
 function render(){
- $('upd').textContent='Updated '+fmt(uk(D.updated+' 12:00'),{day:'numeric',month:'short'});
+ {const u=D.updatedAt?new Date(D.updatedAt):uk(D.updated+' 12:00'),ag=Math.max(0,Math.round((Date.now()-u)/6e4));$('upd').textContent='Updated '+(D.updatedAt?(ag<2?'just now':ag<60?ag+' min ago':ag<1440?Math.round(ag/60)+' h ago':fmt(u,{day:'numeric',month:'short'})):fmt(u,{day:'numeric',month:'short'}))}
  const now=Date.now();const nx=D.fixtures.find(f=>uk(f.d).getTime()+2*3600e3>now);
  if(nx){const H=nx.ha==='H'?LEEDS:nx.opp,A=nx.ha==='H'?nx.opp:LEEDS;
   $('ncomp').textContent='Next match · '+nx.comp;

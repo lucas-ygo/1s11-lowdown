@@ -504,6 +504,7 @@ log.push(await academyTables(d));
 try { log.push(await womenMatches(d)); } catch (e) { console.warn('women matches failed', e.message); }
 try { log.push(await u21Matches(d)); } catch (e) { console.warn('u21 matches failed', e.message); }
 try { log.push(await playerStats(d)); } catch (e) { console.warn('player stats failed', e.message); }
+d.updatedAt = new Date().toISOString();
 const out = JSON.stringify(d, null, 1);
 await writeFile(FILE, out);
 console.log('refreshed:', log.join(', '));
