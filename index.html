@@ -70,6 +70,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset
 .tile span{font-size:28px;line-height:1}.tile.hot{background:var(--blue);color:#fff;border-color:var(--blue)}
 @media(min-width:761px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{min-height:110px}}
 .upd-banner{position:fixed;left:12px;right:12px;bottom:78px;z-index:50;background:var(--yel);color:#0F2557;border:0;border-radius:12px;padding:12px;font:700 14px Inter;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+article.n,.hn{grid-template-columns:88px minmax(0,1fr)!important;gap:12px!important;align-items:center!important;padding:10px 0!important}
+article.n .nth,.hn .nth{width:88px;height:66px;aspect-ratio:auto!important;border-radius:8px}
+article.n h3,.hn b{font-size:15px!important;line-height:1.3!important;margin:0 0 4px!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+article.n p{display:none}article.n .src,.hn .sub{font-size:12px!important}
+@media(max-width:520px){article.n{grid-template-columns:88px minmax(0,1fr)!important}}
+.car>.vd{flex:0 0 190px}
+.cn .nth{height:auto!important;width:100%!important;aspect-ratio:16/9!important}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--yel)}
 .mc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:18px auto 10px;max-width:640px;text-align:center}
 .mc .tm{display:grid;justify-items:center;gap:10px}
@@ -497,7 +504,7 @@ function repRender(){const R=D.report,box=$('rep');if(!box)return;
  if(!R||!l||R.d!==l.d||R.opp!==l.opp||(!R.news.length&&!R.videos.length)){box.innerHTML='<p class="sub" style="margin:0">No match report yet. Articles and videos about the latest result appear here after the next data refresh.</p>';return}
  const H=l.ha==='H'?LEEDS:l.opp,A=l.ha==='H'?l.opp:LEEDS;
  box.innerHTML=`<div class="ch"><h3>Match report · ${esc(H)} ${esc(l.f)}-${esc(l.a)} ${esc(A)}</h3><span class="sub">${esc(short(l.d))}</span></div><div style="display:grid;gap:18px">`
-  +`<div>${R.news.length?R.news.map(x=>`<div class="li hn" style="grid-template-columns:84px minmax(0,1fr)">${nimg(x)}<div><a href="${url(x.url)}" style="text-decoration:none"><b>${esc(x.t)}</b></a><span class="sub">${esc(short(x.date))} · ${esc(x.src)}</span></div></div>`).join(''):'<p class="sub">No articles yet.</p>'}</div>`
+  +`<div>${R.news.length?R.news.map(x=>`<div class="li hn">${nimg(x)}<div><a href="${url(x.url)}" style="text-decoration:none"><b>${esc(x.t)}</b></a><span class="sub">${esc(short(x.date))} · ${esc(x.src)}</span></div></div>`).join(''):'<p class="sub">No articles yet.</p>'}</div>`
   +`<div><h3 style="margin:0 0 10px;font-size:16px">Videos</h3><div class="car">${R.videos.length?R.videos.map(v=>`<a class="vd" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt="" loading="lazy"><b>${esc(v.t)}</b><span class="sub">${esc(v.ch)}</span></a>`).join(''):'<p class="sub">No videos yet.</p>'}</div></div></div>`;
  box.hidden=false}
 const TILES=[['report','📰','Match report',1],['matches','📅','Fixtures & results'],['table','🏆','Table'],['news','🗞️','News'],['match','🔎','Match centre'],['team','🩹','Team & injuries'],['team','👕','Squad & stats'],['fans','🎙️','Fan zone'],['academy','👩‍🦰','Women & U21s']];
