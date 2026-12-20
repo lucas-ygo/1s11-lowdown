@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -642,7 +642,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "19 Dec 2026",
+ "tableDate": "20 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -1259,6 +1259,13 @@
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUlB5ck9MdGNZeWdtYUs3eHFqMWhWMXFQTk5nRk5fYjlEcDBJMWdOS2lmWFNxcVB1Skt1bVZyZUxpa1hqODBDYmdrYVMwWHU4dHpSWlpoWW5kcFJsTUoxWnFELTc2NUxPRlptOVcxN0VBRVBUSnpiUEhSdjlMVmxnNzRxX1hSSm5ZS1Q3dTdleVhnZTFZZ0c5LWZja1N6d3BSRmpsRFJGb0N0Uk1CVExwQkJMMUttS2s5SncwNktkU2w3cEZaSHF0VHIzbGoxUHZudDBNa0tNWFRjSklUdjFqRm5STnA0ZmRoMi0xZWxLeWpsSEU?oc=5"
   },
   {
+   "t": "Daniel Farke admits Leeds United lacked intensity in Fulham win",
+   "s": "",
+   "date": "2026-12-19",
+   "src": "Yorkshire Post",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3dzY0xxbE8yRlMyd0dKa3dHbFVLNktpM3ZqZGdiLTQtb2VrZXFSZ3lQMmM2NVNieGE3TkYwZkxNRjhaZGxaSFpuOUdVRG5ZNXIzWVFOWEZYWDBqUGdOQ09lZnZZWHlOM3pwbFVDZHVYTlNVbmlqdVhOSEpLcXVyamlyMWVXS2kwaFhabVBhVnhfd2VDekZTTXFpYkoyWVhGaWIyejRHRmhGdjFTclA0cTFaX0d3M253cVFlRUM3QlNYUTFVNnRBMW5RNA?oc=5"
+  },
+  {
    "t": "“It’s not” - Daniel Farke’s Leeds United fear in victory vs Fulham, injuries and big decision assessment",
    "s": "Daniel Farke on Leeds United’s victory against Fulham.",
    "date": "2026-12-19",
@@ -1318,13 +1325,6 @@
    "date": "2026-12-19",
    "src": "Sky Sports",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2hqNTcweWR4bTVZa2hwSlNiOEtGNVBTNUJNQjdEeXhuTTlrN2JyS0VFMDV5MU1ncnM3WV9DSWEwYnZBdnVTb2dLMzllZUFDNkhLdUUtRWFsaHdwdTdteWt2bm9aWmZtQ3puZVlfYVNROVZFaF9mbnRyR21qNGVLMzRUempvcWJXeldEYndwWTVLZWhaUnZv?oc=5"
-  },
-  {
-   "t": "Live Commentary - Leeds vs Fulham | 19.12.2026",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xU0p6UmdwclRiTWNIR2ViOXBzNmhzTlBLZDBMY0lCQ0lfUHE4Y0Z4UURad2ZseFhGejRSNS1CSHNtNm9fdzBjcFpBWGNyTnU4N2k2Q1hYaFUxTzRrc2I2NjdBTDJialpUdi1KSndNNlM3Tk9NWnNWMQ?oc=5"
   }
  ],
  "match": {
@@ -1920,7 +1920,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 19 Dec 2026"
+  "tableDate": "Updated 20 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2427,7 +2427,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 19 Dec 2026"
+  "tableDate": "Updated 20 Dec 2026"
  },
  "history": [
   [
@@ -3233,6 +3233,36 @@
  ],
  "videos": [
   {
+   "id": "3tq11jSlRsk",
+   "t": "BIGGEST GAME OF THE SEASON! (SO FAR) | Leeds vs Fulham Build Up! | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "JgkumjjGSto",
+   "t": "Leeds NEED To SORT THIS! | Farke's New Contract? | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "ud2OBzYUrCY",
+   "t": "Match Reaction: Leeds United 3-0 Fulham",
+   "ch": "The Square Ball",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "jNvRY4uc3QM",
+   "t": "“I adore playing for this team” | Daniel James | Leeds United 3-0 Fulham",
+   "ch": "Leeds United Official",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "11SEUgriauI",
+   "t": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
+   "ch": "Leeds United Official",
+   "date": "2026-12-19"
+  },
+  {
    "id": "Kctblv6l3gQ",
    "t": "🚨 DCL & HIS WIFE GAVE MY SON THE BEST DAY OF HIS LIFE! 🔥 | LEEDS 3-0 FULHAM VLOG!",
    "ch": "Imagine Not Being Leeds",
@@ -3251,12 +3281,6 @@
    "date": "2026-12-19"
   },
   {
-   "id": "EcFzqZLIHTA",
-   "t": "\"Champions League For Christmas\" Leeds United 3-0 Fulham | Match Reaction",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-19"
-  },
-  {
    "id": "-KhyqFi-ljU",
    "t": "FOUR IN A ROW! DCL at the Double | Leeds United 3–0 Fulham | Instant Match Reaction",
    "ch": "JUSTJOE Football Show",
@@ -3272,12 +3296,6 @@
    "id": "lWMgbmGErg4",
    "t": "Leeds 3–0 Fulham, Player Ratings: Calvert-Lewin & James Run Riot",
    "ch": "All Leeds TV",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "4fx41mHVhHA",
-   "t": "Matchday Live: The Verdict | Leeds United v Fulham",
-   "ch": "Leeds United Official",
    "date": "2026-12-19"
   },
   {
@@ -3317,21 +3335,9 @@
    "date": "2026-12-19"
   },
   {
-   "id": "iE6SQjTPhOw",
-   "t": "Matchday Live | Leeds United v Fulham",
-   "ch": "Leeds United Official",
-   "date": "2026-12-19"
-  },
-  {
    "id": "TALs7pxu7gY",
    "t": "Match Reaction: Leeds United 3-0 Fulham",
    "ch": "Leeds Bros",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "qZCCj6rZivg",
-   "t": "Farke’s January Transfer Message! | No Exits?| Leeds' MAJOR Opportunity! | Leeds United News",
-   "ch": "The Leeds Lens",
    "date": "2026-12-19"
   },
   {
@@ -3441,12 +3447,6 @@
    "t": "Leeds United Need Goals And Assists From Harry Wilson To Maintain Push For Europe",
    "ch": "Kagey 1v1",
    "date": "2026-12-17"
-  },
-  {
-   "id": "PdeSOsYhZyo",
-   "t": "Gnonto Under Fire in Italy, McCormack Opens Up & Gray Has More to Do | Leeds United News",
-   "ch": "The Leeds View",
-   "date": "2026-12-17"
   }
  ],
  "historySrc": [
@@ -3497,12 +3497,8 @@
   "oitp70hNr-Y": 0,
   "3QzpIVixuk4": 1,
   "W3sw7OQTQAY": 0,
-  "JjU6Jb0v26o": 0,
-  "KkMEhzbxXVY": 0,
-  "JlvoLq1yoQw": 0,
   "O-Yly0ZIP64": 0,
   "OpFsbfD8KsU": 0,
-  "vdToYXDIx8g": 0,
   "E_LrsMxtZy4": 0,
   "tjYYOREQO8c": 0,
   "D8cU-c4AbEk": 0,
@@ -3514,7 +3510,6 @@
   "Vrxl9q4kj_4": 0,
   "8boWcvjYD0M": 0,
   "_NVwvHELF8Q": 0,
-  "u4oDCc3kEGs": 0,
   "DL5wkLtmass": 1,
   "-KhyqFi-ljU": 0,
   "SKE8DOJOpUo": 0,
@@ -3581,7 +3576,13 @@
   "qnKuQVNAFXs": 0,
   "LvOyJYVMytg": 0,
   "MPpEY9gnXhY": 0,
-  "Kctblv6l3gQ": 0
+  "Kctblv6l3gQ": 0,
+  "zd6DDfOrm78": 1,
+  "JgkumjjGSto": 0,
+  "ud2OBzYUrCY": 0,
+  "9oUBWbMhKQY": 1,
+  "jNvRY4uc3QM": 0,
+  "11SEUgriauI": 0
  },
  "plHistory": {
   "seasons": {
@@ -5577,7 +5578,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-19T21:49:52.003Z",
+ "updatedAt": "2026-12-20T00:13:23.171Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5621,13 +5622,6 @@
     "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/095a/live/fc494440-fbd2-11f1-b462-6bbda1ac84cb.jpg"
    },
    {
-    "t": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
-    "date": "2026-12-19",
-    "src": "Sky Sports",
-    "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
-    "img": "https://e1.365dm.com/26/12/1920x1080/skysports-leeds-fulham_7437662.jpg?20261219173103"
-   },
-   {
     "t": "Lee Sobot’s Leeds United player ratings vs Fulham as absolute natural and bench ace feature among 8/10s",
     "date": "2026-12-19",
     "src": "Yorkshire Evening Post",
@@ -5640,9 +5634,40 @@
     "src": "Yorkshire Evening Post",
     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-score-report-highlights-9516982",
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/43/GettyImages-2310704457.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+   },
+   {
+    "t": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+    "date": "2026-12-19",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+    "img": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg?20261219164535"
    }
   ],
   "videos": [
+   {
+    "id": "3tq11jSlRsk",
+    "t": "BIGGEST GAME OF THE SEASON! (SO FAR) | Leeds vs Fulham Build Up! | Leeds United News",
+    "ch": "The Leeds Lens",
+    "date": "2026-12-19"
+   },
+   {
+    "id": "ud2OBzYUrCY",
+    "t": "Match Reaction: Leeds United 3-0 Fulham",
+    "ch": "The Square Ball",
+    "date": "2026-12-19"
+   },
+   {
+    "id": "jNvRY4uc3QM",
+    "t": "“I adore playing for this team” | Daniel James | Leeds United 3-0 Fulham",
+    "ch": "Leeds United Official",
+    "date": "2026-12-19"
+   },
+   {
+    "id": "11SEUgriauI",
+    "t": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
+    "ch": "Leeds United Official",
+    "date": "2026-12-19"
+   },
    {
     "id": "Kctblv6l3gQ",
     "t": "🚨 DCL & HIS WIFE GAVE MY SON THE BEST DAY OF HIS LIFE! 🔥 | LEEDS 3-0 FULHAM VLOG!",
@@ -5656,12 +5681,6 @@
     "date": "2026-12-19"
    },
    {
-    "id": "EcFzqZLIHTA",
-    "t": "\"Champions League For Christmas\" Leeds United 3-0 Fulham | Match Reaction",
-    "ch": "The Leeds Lens",
-    "date": "2026-12-19"
-   },
-   {
     "id": "-KhyqFi-ljU",
     "t": "FOUR IN A ROW! DCL at the Double | Leeds United 3–0 Fulham | Instant Match Reaction",
     "ch": "JUSTJOE Football Show",
@@ -5671,24 +5690,6 @@
     "id": "pC19JpkotUc",
     "t": "“A hard fought win” | Daniel Farke reaction | Leeds United 3-0 Fulham",
     "ch": "Leeds United Official",
-    "date": "2026-12-19"
-   },
-   {
-    "id": "lWMgbmGErg4",
-    "t": "Leeds 3–0 Fulham, Player Ratings: Calvert-Lewin & James Run Riot",
-    "ch": "All Leeds TV",
-    "date": "2026-12-19"
-   },
-   {
-    "id": "4fx41mHVhHA",
-    "t": "Matchday Live: The Verdict | Leeds United v Fulham",
-    "ch": "Leeds United Official",
-    "date": "2026-12-19"
-   },
-   {
-    "id": "eJBgieQc3-k",
-    "t": "LEEDS UNITED 3-0 FULHAM | DCL BRACE, ANOTHER CLEAN SHEET, TOP 4 IN THE PREMIER LEAGUE! - Reaction!",
-    "ch": "Ollie Ward",
     "date": "2026-12-19"
    }
   ]
