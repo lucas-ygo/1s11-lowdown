@@ -646,13 +646,13 @@
  "table": [
   [
    "Arsenal",
-   15,
-   10,
+   16,
+   11,
    4,
    1,
-   25,
-   12,
-   34
+   28,
+   14,
+   37
   ],
   [
    "Manchester City",
@@ -795,13 +795,13 @@
    16
   ],
   [
-   "Crystal Palace",
+   "Sunderland",
    16,
-   4,
-   2,
-   10,
-   22,
-   37,
+   3,
+   5,
+   8,
+   14,
+   25,
    14
   ],
   [
@@ -815,14 +815,14 @@
    13
   ],
   [
-   "Sunderland",
+   "Crystal Palace",
    16,
    3,
-   4,
-   9,
-   13,
-   25,
-   13
+   3,
+   10,
+   22,
+   38,
+   12
   ],
   [
    "Ipswich Town",
@@ -836,12 +836,12 @@
   ],
   [
    "Manchester United",
-   15,
+   16,
    2,
    5,
-   8,
-   19,
-   32,
+   9,
+   21,
+   35,
    11
   ]
  ],
@@ -1206,6 +1206,30 @@
  ],
  "news": [
   {
+   "t": "Simon Wood pleased with response as Women end the year on a high",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/simon-wood-pleased-with-response-as-women-end-the-year-on-a-high",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/21ReYBdGUmjoJDXz3jLNLP/c9b800aebf36bb79009d0e183a6c0d2f/MB_Blackburn_Rovers_W_Leeds_United_Women_20261220_151336_0304.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Drew Greene speaks after double sends Whites six points clear",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/drew-greene-speaks-after-double-sends-whites-six-points-clear",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/4j4FhyjaDckbvLY5O7cZde/ce93bd9921718db650086ecb08f06ba3/MB_Blackburn_Rovers_W_Leeds_United_Women_20261220_144322_7420.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Women enjoy routine win over Blackburn to close out 2026",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/women-enjoy-routine-win-over-blackburn-to-close-out-2026",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/KTTAz3U2QKQfcmDMDjh8k/0d772cd1fe5173b9c7127432e297d835/MB_Blackburn_Rovers_W_Leeds_United_Women_20261220_152402_0510.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
    "t": "Leeds United given strong fresh backing for Boxing Day test at Aston Villa with Whites advantage",
    "s": "Strong fresh Leeds United backing for Boxing Day’s clash at Aston Villa.",
    "date": "2026-12-20",
@@ -1306,29 +1330,6 @@
    "src": "Leeds United",
    "url": "https://www.leedsunited.com/en/news/mistakes-rows-and-an-unruly-house-guest-cant-spoil-whites-christmas-graham-smyths-fulham-verdict",
    "img": "https://images.ctfassets.net/phva2knh4vy5/2UcTsuV2lnDR1tdAZ4miET/14fddfa631d1a995fdf7a369bbdc61e5/BR_Leeds_Utd_Fulham_191226-283.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "‘Go to war’ - James Trafford’s emphatic Leeds United squad admission after ‘amazing’ Fulham win",
-   "s": "Leeds United battled hard and took late chances to beat a resurgent Fulham.",
-   "date": "2026-12-20",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-james-trafford-fulham-squad-admission-9517278",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/38/GettyImages-2310706912.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-  },
-  {
-   "t": "\"Something special is happening\" James reflects on Fulham win",
-   "s": "",
-   "date": "2026-12-20",
-   "src": "Leeds United",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSXJrZFZSTHpRaS1RUTlad0Vsa1kyb3FjcDR3ZHNfTmlTeFNYWE5OV3JHeU1tTlAzS2RHbVl2c1JmVmdpdl9HeGJhaVBKZ1lsV0NKSTJ4NXJ2REN6NjJ2RWJObGxXT2VKU1NEUm5JMW9CZkJiSE51WEZ6bEdjSlloSzJSeVpCSmdhcjFRMk83YXYzdUVJd1RDcWFKU0h0TnZtT1AyMWdzS3FpZVlUS0c0?oc=5"
-  },
-  {
-   "t": "Farke praises side after \"hard fought\" win over Fulham",
-   "s": "",
-   "date": "2026-12-20",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/farke-praises-side-after-hard-fought-win-over-fulham",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/47e3SW97rcA7C2xGJ039Wv/0757f7f46261a63c8ce50faaeef1b701/Daniel_Farke_Fulham_Dec_26_Applauding_fans.jpg?w=1200&h=630&fit=crop&f=face"
   }
  ],
  "match": {
@@ -2188,13 +2189,13 @@
    [
     "Liverpool U21",
     8,
-    8,
+    7,
     4,
-    3,
-    1,
+    2,
+    2,
     14,
-    6,
-    15
+    7,
+    14
    ],
    [
     "Brighton & Hove Albion U21",
@@ -2296,6 +2297,17 @@
     11
    ],
    [
+    "Aston Villa U21",
+    9,
+    -9,
+    3,
+    2,
+    4,
+    11,
+    20,
+    11
+   ],
+   [
     "Everton U21",
     7,
     2,
@@ -2340,17 +2352,6 @@
     9
    ],
    [
-    "Aston Villa U21",
-    9,
-    -10,
-    2,
-    3,
-    4,
-    10,
-    20,
-    9
-   ],
-   [
     "Derby County U21",
     8,
     -4,
@@ -2384,26 +2385,26 @@
     6
    ],
    [
-    "Burnley U21",
-    9,
-    -4,
+    "Middlesbrough U21",
+    10,
+    -8,
     1,
     3,
-    5,
-    12,
-    16,
+    6,
+    15,
+    23,
     6
    ],
    [
-    "Middlesbrough U21",
-    10,
-    -10,
-    0,
-    4,
+    "Burnley U21",
+    9,
+    -6,
+    1,
+    2,
     6,
-    11,
-    21,
-    4
+    14,
+    20,
+    5
    ],
    [
     "Stoke City U21",
@@ -3245,9 +3246,27 @@
  ],
  "videos": [
   {
+   "id": "VueeLgU5oxM",
+   "t": "MAN UNITED BOTTOM AT CHRISTMAS! 🎅 Santa’s Delivered! | Arsenal 3–2 Man United",
+   "ch": "JUSTJOE Football Show",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "sX6E_2u7l3E",
+   "t": "Leeds Going To Europe, Scum Are Going Down! | O'Neil Sacked? | Weekend Wrap Up! | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-20"
+  },
+  {
    "id": "eTAmmEPMxUY",
    "t": "Arsenal v Man United LIVE | Bottom at Christmas?",
    "ch": "JUSTJOE Football Show",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "rHJwiPXcpII",
+   "t": "Leeds United Are 5th At Christmas: Why Fear Europe?",
+   "ch": "Kagey 1v1",
    "date": "2026-12-20"
   },
   {
@@ -3297,12 +3316,6 @@
    "t": "SCENES AS LEEDS BEAT FULHAM 3-0 | FAN CAM",
    "ch": "All Leeds TV",
    "date": "2026-12-20"
-  },
-  {
-   "id": "3tq11jSlRsk",
-   "t": "BIGGEST GAME OF THE SEASON! (SO FAR) | Leeds vs Fulham Build Up! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-19"
   },
   {
    "id": "ud2OBzYUrCY",
@@ -3377,12 +3390,6 @@
    "date": "2026-12-19"
   },
   {
-   "id": "SKE8DOJOpUo",
-   "t": "Leeds United v Fulham LIVE Watchalong | Four in a Row at Elland Road?",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-19"
-  },
-  {
    "id": "02ygekpdfAA",
    "t": "Leeds Fans Are Right About Jayden Bogle",
    "ch": "Football Stories with Jack Sterling",
@@ -3453,12 +3460,6 @@
    "t": "Leeds United vs Fulham Match Preview & Predicted XI!",
    "ch": "Leeds Bros",
    "date": "2026-12-17"
-  },
-  {
-   "id": "66pbA9cf9yU",
-   "t": "Did Leeds deserve more than a point? | Leeds 0-0 Liverpool Analysis",
-   "ch": "All Stats Aren't We",
-   "date": "2026-12-17"
   }
  ],
  "historySrc": [
@@ -3466,9 +3467,9 @@
   "https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C."
  ],
  "forms": {
-  "Arsenal": "WDDDD",
+  "Arsenal": "WWDDD",
   "Manchester City": "WDDWD",
-  "Brighton": "WDDLL",
+  "Brighton": "WWDDL",
   "Liverpool": "WDLWD",
   "Leeds United": "WDWLW",
   "Brentford": "LWDDW",
@@ -3478,14 +3479,14 @@
   "Bournemouth": "DLLDW",
   "Aston Villa": "WDWDD",
   "Tottenham Hotspur": "LLDDW",
-  "Nottingham Forest": "DDDWL",
-  "Everton": "LDLDL",
+  "Nottingham Forest": "WDDDW",
+  "Everton": "LLDLD",
   "Coventry City": "DLLWL",
-  "Crystal Palace": "WDLLL",
+  "Sunderland": "DDWLL",
   "Fulham": "LLDDL",
-  "Sunderland": "DWLLD",
-  "Ipswich Town": "LLLDL",
-  "Manchester United": "LWLLL"
+  "Crystal Palace": "DWDLL",
+  "Ipswich Town": "LLLLD",
+  "Manchester United": "LLWLL"
  },
  "shortsCheck": {
   "xY45J70GsRU": 1,
@@ -3546,7 +3547,6 @@
   "dgfGhpKdDZU": 0,
   "eZACwkvaQ_A": 0,
   "ghhFLap-ViQ": 0,
-  "_TBd-HiCyxE": 0,
   "J2zYzG9FdOc": 0,
   "Aa34d0XU3uU": 0,
   "16RcB3sIdaA": 0,
@@ -3591,7 +3591,10 @@
   "IqL2-UHHGyc": 0,
   "xfKe5RiNWAI": 1,
   "eTAmmEPMxUY": 0,
-  "lOukHmnuxoQ": 0
+  "lOukHmnuxoQ": 0,
+  "VueeLgU5oxM": 0,
+  "sX6E_2u7l3E": 0,
+  "rHJwiPXcpII": 0
  },
  "plHistory": {
   "seasons": {
@@ -5587,7 +5590,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-20T15:56:12.416Z",
+ "updatedAt": "2026-12-20T19:41:58.110Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5624,13 +5627,6 @@
     "img": "https://images.ctfassets.net/phva2knh4vy5/3tlLH5osPHBWLPjTVDcOry/de25301a0481ec6ae17eb62c53cb8f3d/Ampadu_pre-game_with_award_winner.jpg?w=1200&h=630&fit=crop&f=face"
    },
    {
-    "t": "Farke praises side after \"hard fought\" win over Fulham",
-    "date": "2026-12-20",
-    "src": "Leeds United",
-    "url": "https://www.leedsunited.com/en/news/farke-praises-side-after-hard-fought-win-over-fulham",
-    "img": "https://images.ctfassets.net/phva2knh4vy5/47e3SW97rcA7C2xGJ039Wv/0757f7f46261a63c8ce50faaeef1b701/Daniel_Farke_Fulham_Dec_26_Applauding_fans.jpg?w=1200&h=630&fit=crop&f=face"
-   },
-   {
     "t": "Kyle Newbould: I watched Leeds United’s 3-0 win vs Fulham - their biggest strength was clear",
     "date": "2026-12-20",
     "src": "Yorkshire Evening Post",
@@ -5650,6 +5646,12 @@
     "src": "Yorkshire Evening Post",
     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-james-trafford-fulham-squad-admission-9517278",
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/38/GettyImages-2310706912.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+   },
+   {
+    "t": "Player Ratings: Leeds United 3-0 Fulham",
+    "date": "2026-12-20",
+    "src": "Fulhamish",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tT2NTUmpqdm14QkNNRzR5d1FzQXZQc0l0aHhfektmVU9JTmpxV0ZtSXpkRWVBQ0FnUEpPQVV1eElPNV9EbGpfUzhlY2k1X3FvRmZnWUYyUFl5cGthWGk0aF9SelZ1TmxwS0hCU1ZFUVR2bUlwSE9V?oc=5"
    }
   ],
   "videos": [
@@ -5678,12 +5680,6 @@
     "date": "2026-12-20"
    },
    {
-    "id": "3tq11jSlRsk",
-    "t": "BIGGEST GAME OF THE SEASON! (SO FAR) | Leeds vs Fulham Build Up! | Leeds United News",
-    "ch": "The Leeds Lens",
-    "date": "2026-12-19"
-   },
-   {
     "id": "ud2OBzYUrCY",
     "t": "Match Reaction: Leeds United 3-0 Fulham",
     "ch": "The Square Ball",
@@ -5699,6 +5695,12 @@
     "id": "11SEUgriauI",
     "t": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
     "ch": "Leeds United Official",
+    "date": "2026-12-19"
+   },
+   {
+    "id": "Kctblv6l3gQ",
+    "t": "🚨 DCL & HIS WIFE GAVE MY SON THE BEST DAY OF HIS LIFE! 🔥 | LEEDS 3-0 FULHAM VLOG!",
+    "ch": "Imagine Not Being Leeds",
     "date": "2026-12-19"
    }
   ]
