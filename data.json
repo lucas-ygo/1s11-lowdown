@@ -665,6 +665,16 @@
    31
   ],
   [
+   "Brighton",
+   16,
+   9,
+   3,
+   4,
+   32,
+   11,
+   30
+  ],
+  [
    "Liverpool",
    16,
    8,
@@ -673,16 +683,6 @@
    23,
    16,
    29
-  ],
-  [
-   "Brighton",
-   15,
-   8,
-   3,
-   4,
-   28,
-   11,
-   27
   ],
   [
    "Leeds United",
@@ -765,13 +765,23 @@
    20
   ],
   [
-   "Everton",
-   15,
+   "Nottingham Forest",
+   16,
    4,
    6,
-   5,
+   6,
    17,
    21,
+   18
+  ],
+  [
+   "Everton",
+   16,
+   4,
+   6,
+   6,
+   18,
+   23,
    18
   ],
   [
@@ -785,14 +795,14 @@
    16
   ],
   [
-   "Nottingham Forest",
-   15,
-   3,
-   6,
-   6,
-   15,
-   20,
-   15
+   "Crystal Palace",
+   16,
+   4,
+   2,
+   10,
+   22,
+   37,
+   14
   ],
   [
    "Fulham",
@@ -806,22 +816,22 @@
   ],
   [
    "Sunderland",
-   15,
+   16,
    3,
    4,
-   8,
-   12,
-   23,
+   9,
+   13,
+   25,
    13
   ],
   [
    "Ipswich Town",
-   15,
+   16,
    3,
    3,
-   9,
+   10,
    18,
-   31,
+   35,
    12
   ],
   [
@@ -832,16 +842,6 @@
    8,
    19,
    32,
-   11
-  ],
-  [
-   "Crystal Palace",
-   15,
-   3,
-   2,
-   10,
-   20,
-   36,
    11
   ]
  ],
@@ -1206,11 +1206,98 @@
  ],
  "news": [
   {
-   "t": "Winners and losers: Delight for four Leeds United stars, frustration for Gudmundsson and Bahoya",
+   "t": "Leeds United given strong fresh backing for Boxing Day test at Aston Villa with Whites advantage",
+   "s": "Strong fresh Leeds United backing for Boxing Day’s clash at Aston Villa.",
+   "date": "2026-12-20",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-dominic-calvert-lewin-nicolas-jackson-9517893",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/15/2026_12_20_15_33_27_829_ASH_23123D477FC041D38B8525CBE46DF8F5.JPG?width=1200&auto=webp&crop=3%3A2"
+  },
+  {
+   "t": "Player Ratings: Leeds United 3-0 Fulham",
    "s": "",
    "date": "2026-12-20",
-   "src": "www.leedsunited.news",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUG5XVDh2WkNScUFBZHplQUsxaldYRGlmdmdLeG5tT1BNcHpuVV9BdTdpNGpHemRkM2dOVGZEbUJ0UE9xdUNYcEgyRzQ1RmNiTnRzU25RWkpRekN1MW5ySnJiOHNYR25RYkNkUWtvNGlpcm9BbzI0NWYteG52eVhuVTMxczFyQ05ZM09zRnB1ZEZUeXBDMm5MOUxoLURGazFWTVIzSEprMW1KLXRhR0FwRXd2TVFlOEY0LTloM1U2UEZfeGphVDY1UmJzdw?oc=5"
+   "src": "Fulhamish",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tT2NTUmpqdm14QkNNRzR5d1FzQXZQc0l0aHhfektmVU9JTmpxV0ZtSXpkRWVBQ0FnUEpPQVV1eElPNV9EbGpfUzhlY2k1X3FvRmZnWUYyUFl5cGthWGk0aF9SelZ1TmxwS0hCU1ZFUVR2bUlwSE9V?oc=5"
+  },
+  {
+   "t": "Dan James outlines his Leeds United hope after Fulham win with personal declaration",
+   "s": "Dan James excelled off the bench to help Leeds United see off Fulham and send the Whites fifth.",
+   "date": "2026-12-20",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dan-james-fulham-harry-wilson-premier-league-9517803",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/14/26/GettyImages-2310705192.jpg?width=1200&auto=webp&trim=0%2C44%2C0%2C60"
+  },
+  {
+   "t": "Final Women's side of 2026 named for Blackburn clash",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/final-womens-side-of-2026-named-for-blackburn-clash",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/3fl1YvS947QId7b3tEDvW7/1e795f3ef972b75a23d1856814954601/MB_Blackburn_Rovers_W_Leeds_United_Women_20261220_122245_4500.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+   "s": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
+   "date": "2026-12-20",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "t": "Leeds United change v Chelsea, Villa, Spurs in bookies’ predicted final Premier League table after Fulham win",
+   "s": "Where the bookies think Leeds United will now finish after yet another climb up the Premier League table.",
+   "date": "2026-12-20",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-chelsea-aston-villa-tottenham-hotspur-liverpool-9517718",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/11/40/GettyImages-2299504429.jpg?width=1200&auto=webp&trim=0%2C92%2C11%2C0"
+  },
+  {
+   "t": "Ampadu meets award winner, Trafford's VAR decision, Bassey's James mission and off-camera Fulham moments",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/ampadu-meets-award-winner-traffords-var-decision-basseys-james-mission-and-off-camera-fulham-moments",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/3tlLH5osPHBWLPjTVDcOry/de25301a0481ec6ae17eb62c53cb8f3d/Ampadu_pre-game_with_award_winner.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Highlights | West Ham United U21s 2-1 Leeds United U21s",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "West Ham United",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzRzBzVTVKRkkzQTNfZE5UeUxpcm5jVC0yMUpiTS1nbjNkbmptdVpDbmZKek1uT3hQZEhkQXd2X0RKS0hOdnNkSGp0RURlMWNpbnZCbXVHR2NueVNJRnFOMXdPVXNYVVhFcTF4OW1CRTlyeXF3ZElN?oc=5"
+  },
+  {
+   "t": "Kyle Newbould: I watched Leeds United’s 3-0 win vs Fulham - their biggest strength was clear",
+   "s": "Lessons learned from Leeds United’s 3-0 win at home to Fulham on Saturday.",
+   "date": "2026-12-20",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-i-watched-fulham-win-biggest-strength-9517314",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/47/GettyImages-2310706901.jpeg?width=1200&auto=webp&trim=115%2C0%2C594%2C614"
+  },
+  {
+   "t": "U18s beaten on the road at Forest",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/u18s-beaten-on-the-road-at-forest",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/1vNBGl7baRAwArvx1ZaFP1/3d948b849b6f5d3d20f254517310c010/Joe_Bhaskaran.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "34 festive photos of Leeds United fans enjoying a Christmas treat in Fulham win",
+   "s": "Even Santa was spotted in the stands as Leeds United climbed to fifth in the table",
+   "date": "2026-12-20",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-festive-fan-photos-fulham-win-9517653",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/09/2026_12_20_09_31_50_711_ASH_2D3D99AEAF3B41BC8E5563454BFE6DAC.JPG?width=1200&auto=webp&crop=3%3A2"
+  },
+  {
+   "t": "Daniel Farke on Leeds United European dreams after Champions League flirt with 25-year aim and team vow",
+   "s": "Daniel Farke on any Leeds United European dreams after his Whites moved fifth.",
+   "date": "2026-12-20",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-fulham-champions-league-europa-league-aston-villa-9517616",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/10/2026_12_20_10_42_36_689_ASH_4C1B1F988CE74B1185B4F5A5F960B2CE.JPG?width=1200&auto=webp&crop=3%3A2"
   },
   {
    "t": "Mistakes, rows and an unruly house guest can't spoil Whites' Christmas - Graham Smyth's Fulham Verdict",
@@ -1242,91 +1329,6 @@
    "src": "Leeds United",
    "url": "https://www.leedsunited.com/en/news/farke-praises-side-after-hard-fought-win-over-fulham",
    "img": "https://images.ctfassets.net/phva2knh4vy5/47e3SW97rcA7C2xGJ039Wv/0757f7f46261a63c8ce50faaeef1b701/Daniel_Farke_Fulham_Dec_26_Applauding_fans.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Three points gift wrapped! Watch Leeds United's 3-0 win over Fulham",
-   "s": "",
-   "date": "2026-12-20",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/three-points-gift-wrapped-watch-leeds-uniteds-3-0-win-over-fulham",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/3NAOKN3iLbeSU7Bta6zHQg/c5f3036c00ad3fa71e80d5f4429ad862/Dominic_Calvert-Lewin_Fulham_Dec_26_Hugging_Daniel_James.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "'He is absolutely flying' - Dion on 'incredible' Calvert-Lewin",
-   "s": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
-   "date": "2026-12-20",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm4gngv3dw14o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f23/live/ae375390-fc0a-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "t": "Calvert-Lewin hitting his peak and getting better - Dublin",
-   "s": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
-   "date": "2026-12-20",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4365/live/ec3d0a70-fc07-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "t": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MQ3Bwel9HbHF5UDYtOXBuTlRTd01ueUJMSXR3ZDMtT1VtbEJWZGRkQk1jUFBrZWIzSURHV2xfdWtOZm5DVEdaekUzM3Y3WDFtQmNWb091aDFWUFF0WlBfNnF5dzJqVkN5RlhOY3JBejgtQQ?oc=5"
-  },
-  {
-   "t": "\"Special, special times at Leeds\" says fan",
-   "s": "Leeds fan Lewis Deighton speaks about the club's victory against Fulham, the players who starred and the Christmas treat of seeing Manchester United down at the other end of the table.",
-   "date": "2026-12-19",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmz7475p3gw9o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3cb/live/91908550-fbeb-11f1-857b-116d6e26972c.jpg"
-  },
-  {
-   "t": "‘Absolutely delighted’ - Daniel James on what goal against Fulham means to him",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/absolutely-delighted-daniel-james-on-what-goal-against-fulham-means-to-him",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/7tqwDozcpukHeWKihJDrrV/97abaa98efbd500869d06965a9c19a32/dj.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Premier League highlights: Leeds United 3-0 Fulham",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIb19jZ0JCR0dMaU13eW1yd095U3RmSDI4X25xdlZiU3diaDlpal9KWVNFaVc1Q3NuVlZ3V3ZnRVU0X2ZhckZmUlhDdmRBQklDT1dYekhGUlVWMlVnYVZXbzg2YjBidw?oc=5"
-  },
-  {
-   "t": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-   "s": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-   "date": "2026-12-19",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "t": "“Pay for them” - Alvaro Arbeloa’s defeat at Leeds United claim and declaration about Whites in Fulham verdict",
-   "s": "Fulham boss Alvaro Arbeloa on the 3-0 defeat to Leeds United at Elland Road.",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-alvaro-arbeloa-fulham-9517385",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/19/35/GettyImages-2310691020.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-  },
-  {
-   "t": "Daniel Farke admits Leeds United lacked intensity in Fulham win",
-   "s": "",
-   "date": "2026-12-19",
-   "src": "Yorkshire Post",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3dzY0xxbE8yRlMyd0dKa3dHbFVLNktpM3ZqZGdiLTQtb2VrZXFSZ3lQMmM2NVNieGE3TkYwZkxNRjhaZGxaSFpuOUdVRG5ZNXIzWVFOWEZYWDBqUGdOQ09lZnZZWHlOM3pwbFVDZHVYTlNVbmlqdVhOSEpLcXVyamlyMWVXS2kwaFhabVBhVnhfd2VDekZTTXFpYkoyWVhGaWIyejRHRmhGdjFTclA0cTFaX0d3M253cVFlRUM3QlNYUTFVNnRBMW5RNA?oc=5"
-  },
-  {
-   "t": "“It’s not” - Daniel Farke’s Leeds United fear in victory vs Fulham, injuries and big decision assessment",
-   "s": "Daniel Farke on Leeds United’s victory against Fulham.",
-   "date": "2026-12-19",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-fulham-9517292",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/18/35/01MA7MND2M43M33XAJA9N12HP6.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
   }
  ],
  "match": {
@@ -1802,10 +1804,18 @@
   "name": "Leeds United Women",
   "div": "FA Women's National League Division One North",
   "pos": "1st",
-  "pts": 31,
-  "pl": 11,
-  "form": "DWWWW",
+  "pts": 34,
+  "pl": 12,
+  "form": "WWWWW",
   "results": [
+   {
+    "d": "2026-12-20",
+    "opp": "Blackburn Rovers",
+    "ha": "A",
+    "f": 4,
+    "a": 0,
+    "comp": "Division One North"
+   },
    {
     "d": "2026-12-13",
     "opp": "Derby County",
@@ -1825,12 +1835,6 @@
   ],
   "fixtures": [
    {
-    "d": "2026-12-20 14:00",
-    "opp": "Blackburn Rovers",
-    "ha": "A",
-    "comp": "Division One North"
-   },
-   {
     "d": "2027-01-10 14:00",
     "opp": "Stockport County",
     "ha": "A",
@@ -1839,6 +1843,12 @@
    {
     "d": "2027-01-24 14:00",
     "opp": "Chorley",
+    "ha": "H",
+    "comp": "Division One North"
+   },
+   {
+    "d": "2027-02-07 14:00",
+    "opp": "AFC Fylde",
     "ha": "H",
     "comp": "Division One North"
    }
@@ -1851,9 +1861,9 @@
   "table": [
    [
     "Leeds United",
-    11,
-    30,
-    31
+    12,
+    34,
+    34
    ],
    [
     "Stockport County",
@@ -1899,8 +1909,8 @@
    ],
    [
     "Blackburn Rovers",
-    12,
-    -9,
+    13,
+    -13,
     11
    ],
    [
@@ -3235,6 +3245,24 @@
  ],
  "videos": [
   {
+   "id": "eTAmmEPMxUY",
+   "t": "Arsenal v Man United LIVE | Bottom at Christmas?",
+   "ch": "JUSTJOE Football Show",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "JgkumjjGSto",
+   "t": "Leeds NEED To SORT THIS! | Farke's New Contract? | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "lOukHmnuxoQ",
+   "t": "Leeds United's January Moves, DCL, European Charge! | 5 Things We Learned 🚨",
+   "ch": "One Leeds",
+   "date": "2026-12-20"
+  },
+  {
    "id": "LvOyJYVMytg",
    "t": "5TH AT CHRISTMAS! | Leeds are Flying! | Farke's Post Match Thoughts! | Leeds United News",
    "ch": "The Leeds Lens",
@@ -3273,12 +3301,6 @@
   {
    "id": "3tq11jSlRsk",
    "t": "BIGGEST GAME OF THE SEASON! (SO FAR) | Leeds vs Fulham Build Up! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "JgkumjjGSto",
-   "t": "Leeds NEED To SORT THIS! | Farke's New Contract? | Leeds United News",
    "ch": "The Leeds Lens",
    "date": "2026-12-19"
   },
@@ -3379,18 +3401,6 @@
    "date": "2026-12-18"
   },
   {
-   "id": "g_yGQHmBdtQ",
-   "t": "LEEDS TO MAKE HISTORY AGAINST FULHAM?! 🔥 Four In A Row At Elland Road?",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-18"
-  },
-  {
-   "id": "HgdCLVa999U",
-   "t": "THIS IS STUPID IF TRUE! 😵‍💫",
-   "ch": "One Leeds",
-   "date": "2026-12-18"
-  },
-  {
    "id": "Xwa4vL-z-5k",
    "t": "The Match Preview: Leeds United V Fulham. Members Only Video",
    "ch": "The Leeds View",
@@ -3458,8 +3468,8 @@
  "forms": {
   "Arsenal": "WDDDD",
   "Manchester City": "WDDWD",
-  "Liverpool": "WDLWD",
   "Brighton": "WDDLL",
+  "Liverpool": "WDLWD",
   "Leeds United": "WDWLW",
   "Brentford": "LWDDW",
   "Newcastle United": "WWLWW",
@@ -3468,14 +3478,14 @@
   "Bournemouth": "DLLDW",
   "Aston Villa": "WDWDD",
   "Tottenham Hotspur": "LLDDW",
+  "Nottingham Forest": "DDDWL",
   "Everton": "LDLDL",
   "Coventry City": "DLLWL",
-  "Nottingham Forest": "DDDWL",
+  "Crystal Palace": "WDLLL",
   "Fulham": "LLDDL",
   "Sunderland": "DWLLD",
   "Ipswich Town": "LLLDL",
-  "Manchester United": "LWLLL",
-  "Crystal Palace": "WDLLL"
+  "Manchester United": "LWLLL"
  },
  "shortsCheck": {
   "xY45J70GsRU": 1,
@@ -3578,7 +3588,10 @@
   "iCCvJffm6SI": 0,
   "Sg5nF0LGtvw": 0,
   "fh7ibrtc4bk": 0,
-  "IqL2-UHHGyc": 0
+  "IqL2-UHHGyc": 0,
+  "xfKe5RiNWAI": 1,
+  "eTAmmEPMxUY": 0,
+  "lOukHmnuxoQ": 0
  },
  "plHistory": {
   "seasons": {
@@ -5574,7 +5587,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-20T10:58:18.556Z",
+ "updatedAt": "2026-12-20T15:56:12.416Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5583,6 +5596,20 @@
   "a": 0,
   "news": [
    {
+    "t": "Dan James outlines his Leeds United hope after Fulham win with personal declaration",
+    "date": "2026-12-20",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dan-james-fulham-harry-wilson-premier-league-9517803",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/14/26/GettyImages-2310705192.jpg?width=1200&auto=webp&trim=0%2C44%2C0%2C60"
+   },
+   {
+    "t": "Leeds United change v Chelsea, Villa, Spurs in bookies’ predicted final Premier League table after Fulham win",
+    "date": "2026-12-20",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-chelsea-aston-villa-tottenham-hotspur-liverpool-9517718",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/11/40/GettyImages-2299504429.jpg?width=1200&auto=webp&trim=0%2C92%2C11%2C0"
+   },
+   {
     "t": "Mistakes, rows and an unruly house guest can't spoil Whites' Christmas - Graham Smyth's Fulham Verdict",
     "date": "2026-12-20",
     "src": "Leeds United",
@@ -5590,11 +5617,11 @@
     "img": "https://images.ctfassets.net/phva2knh4vy5/2UcTsuV2lnDR1tdAZ4miET/14fddfa631d1a995fdf7a369bbdc61e5/BR_Leeds_Utd_Fulham_191226-283.jpg?w=1200&h=630&fit=crop&f=face"
    },
    {
-    "t": "Three points gift wrapped! Watch Leeds United's 3-0 win over Fulham",
+    "t": "Ampadu meets award winner, Trafford's VAR decision, Bassey's James mission and off-camera Fulham moments",
     "date": "2026-12-20",
     "src": "Leeds United",
-    "url": "https://www.leedsunited.com/en/news/three-points-gift-wrapped-watch-leeds-uniteds-3-0-win-over-fulham",
-    "img": "https://images.ctfassets.net/phva2knh4vy5/3NAOKN3iLbeSU7Bta6zHQg/c5f3036c00ad3fa71e80d5f4429ad862/Dominic_Calvert-Lewin_Fulham_Dec_26_Hugging_Daniel_James.jpg?w=1200&h=630&fit=crop&f=face"
+    "url": "https://www.leedsunited.com/en/news/ampadu-meets-award-winner-traffords-var-decision-basseys-james-mission-and-off-camera-fulham-moments",
+    "img": "https://images.ctfassets.net/phva2knh4vy5/3tlLH5osPHBWLPjTVDcOry/de25301a0481ec6ae17eb62c53cb8f3d/Ampadu_pre-game_with_award_winner.jpg?w=1200&h=630&fit=crop&f=face"
    },
    {
     "t": "Farke praises side after \"hard fought\" win over Fulham",
@@ -5604,39 +5631,25 @@
     "img": "https://images.ctfassets.net/phva2knh4vy5/47e3SW97rcA7C2xGJ039Wv/0757f7f46261a63c8ce50faaeef1b701/Daniel_Farke_Fulham_Dec_26_Applauding_fans.jpg?w=1200&h=630&fit=crop&f=face"
    },
    {
+    "t": "Kyle Newbould: I watched Leeds United’s 3-0 win vs Fulham - their biggest strength was clear",
+    "date": "2026-12-20",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-i-watched-fulham-win-biggest-strength-9517314",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/47/GettyImages-2310706901.jpeg?width=1200&auto=webp&trim=115%2C0%2C594%2C614"
+   },
+   {
+    "t": "34 festive photos of Leeds United fans enjoying a Christmas treat in Fulham win",
+    "date": "2026-12-20",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-festive-fan-photos-fulham-win-9517653",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/09/2026_12_20_09_31_50_711_ASH_2D3D99AEAF3B41BC8E5563454BFE6DAC.JPG?width=1200&auto=webp&crop=3%3A2"
+   },
+   {
     "t": "‘Go to war’ - James Trafford’s emphatic Leeds United squad admission after ‘amazing’ Fulham win",
     "date": "2026-12-20",
     "src": "Yorkshire Evening Post",
     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-james-trafford-fulham-squad-admission-9517278",
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/17/38/GettyImages-2310706912.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-   },
-   {
-    "t": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-    "date": "2026-12-19",
-    "src": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "t": "“Pay for them” - Alvaro Arbeloa’s defeat at Leeds United claim and declaration about Whites in Fulham verdict",
-    "date": "2026-12-19",
-    "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-alvaro-arbeloa-fulham-9517385",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/19/35/GettyImages-2310691020.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-   },
-   {
-    "t": "“It’s not” - Daniel Farke’s Leeds United fear in victory vs Fulham, injuries and big decision assessment",
-    "date": "2026-12-19",
-    "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-fulham-9517292",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/19/18/35/01MA7MND2M43M33XAJA9N12HP6.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-   },
-   {
-    "t": "Farke post-match interview - Leeds v Fulham",
-    "date": "2026-12-19",
-    "src": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2g31p0y4o?at_medium=RSS&at_campaign=rss",
-    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d799/live/3e19c1f0-fbd4-11f1-857b-116d6e26972c.jpg"
    }
   ],
   "videos": [
