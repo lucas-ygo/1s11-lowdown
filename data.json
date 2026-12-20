@@ -1206,6 +1206,14 @@
  ],
  "news": [
   {
+   "t": "Calvert-Lewin claims Hisense Player of the Match with 49% of vote",
+   "s": "",
+   "date": "2026-12-20",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/calvert-lewin-claims-hisense-player-of-the-match-with-49-of-vote",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/5wEba377MTRrnGmTapuzWz/1fb61fc13ee406ded734a1d62129adac/Dominic_Calvert-Lewin_Fulham_Dec_26_Arms_in_air_post_match.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
    "t": "Simon Wood pleased with response as Women end the year on a high",
    "s": "",
    "date": "2026-12-20",
@@ -1322,14 +1330,6 @@
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-fulham-champions-league-europa-league-aston-villa-9517616",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/10/2026_12_20_10_42_36_689_ASH_4C1B1F988CE74B1185B4F5A5F960B2CE.JPG?width=1200&auto=webp&crop=3%3A2"
-  },
-  {
-   "t": "Mistakes, rows and an unruly house guest can't spoil Whites' Christmas - Graham Smyth's Fulham Verdict",
-   "s": "",
-   "date": "2026-12-20",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/mistakes-rows-and-an-unruly-house-guest-cant-spoil-whites-christmas-graham-smyths-fulham-verdict",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/2UcTsuV2lnDR1tdAZ4miET/14fddfa631d1a995fdf7a369bbdc61e5/BR_Leeds_Utd_Fulham_191226-283.jpg?w=1200&h=630&fit=crop&f=face"
   }
  ],
  "match": {
@@ -3246,6 +3246,18 @@
  ],
  "videos": [
   {
+   "id": "2b5_gpqNDYM",
+   "t": "Leeds Haven't Had A Keeper Like Trafford Since ...",
+   "ch": "Football Stories with Jack Sterling",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "x60Mfy2mnPU",
+   "t": "🚨 Leeds United WEREN'T Supposed To Be THIS GOOD!😱",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-20"
+  },
+  {
    "id": "VueeLgU5oxM",
    "t": "MAN UNITED BOTTOM AT CHRISTMAS! 🎅 Santa’s Delivered! | Arsenal 3–2 Man United",
    "ch": "JUSTJOE Football Show",
@@ -3426,12 +3438,6 @@
    "date": "2026-12-18"
   },
   {
-   "id": "Qnm29ctAYTc",
-   "t": "The Last Time Leeds Were This Good",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-18"
-  },
-  {
    "id": "-M2YGGLgoSk",
    "t": "TARIK UPDATE AND GRAY RETURN? Leeds United January Transfer Update Heats Up",
    "ch": "Joe Blackburn",
@@ -3442,12 +3448,6 @@
    "t": "A HARRY WILSON CHRISTMAS? Leeds United v Fulham PREVIEW - Everything you need to know!",
    "ch": "LeedsAllOver",
    "date": "2026-12-18"
-  },
-  {
-   "id": "GX3vzJ-yE0U",
-   "t": "🚨 MUHAREMOVIC JUST SAID WHAT ALL LEEDS FANS FEARED! 👀",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-17"
   },
   {
    "id": "iifjmqW-Tu0",
@@ -3467,26 +3467,26 @@
   "https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C."
  ],
  "forms": {
-  "Arsenal": "WWDDD",
-  "Manchester City": "WDDWD",
-  "Brighton": "WWDDL",
-  "Liverpool": "WDLWD",
-  "Leeds United": "WDWLW",
-  "Brentford": "LWDDW",
-  "Newcastle United": "WWLWW",
-  "Hull City": "LWWDW",
+  "Arsenal": "WDDDD",
+  "Manchester City": "DDWDD",
+  "Brighton": "WDDLL",
+  "Liverpool": "DLWDW",
+  "Leeds United": "DWLWW",
+  "Brentford": "WDDWW",
+  "Newcastle United": "WLWWD",
+  "Hull City": "WWDWW",
   "Chelsea": "DWWLL",
-  "Bournemouth": "DLLDW",
+  "Bournemouth": "LLDWW",
   "Aston Villa": "WDWDD",
-  "Tottenham Hotspur": "LLDDW",
-  "Nottingham Forest": "WDDDW",
-  "Everton": "LLDLD",
-  "Coventry City": "DLLWL",
-  "Sunderland": "DDWLL",
-  "Fulham": "LLDDL",
-  "Crystal Palace": "DWDLL",
-  "Ipswich Town": "LLLLD",
-  "Manchester United": "LLWLL"
+  "Tottenham Hotspur": "LDDWW",
+  "Nottingham Forest": "DDDWL",
+  "Everton": "LDLDL",
+  "Coventry City": "LLWLW",
+  "Sunderland": "DWLLD",
+  "Fulham": "LDDLD",
+  "Crystal Palace": "WDLLL",
+  "Ipswich Town": "LLLDL",
+  "Manchester United": "LWLLL"
  },
  "shortsCheck": {
   "xY45J70GsRU": 1,
@@ -3496,7 +3496,6 @@
   "HhArga0YSQ0": 0,
   "uqgeJAgBrT8": 0,
   "oitp70hNr-Y": 0,
-  "W3sw7OQTQAY": 0,
   "DL5wkLtmass": 1,
   "qZCCj6rZivg": 0,
   "AVXZ0DuCzXs": 0,
@@ -3594,7 +3593,10 @@
   "lOukHmnuxoQ": 0,
   "VueeLgU5oxM": 0,
   "sX6E_2u7l3E": 0,
-  "rHJwiPXcpII": 0
+  "rHJwiPXcpII": 0,
+  "nyccGI4BiC4": 1,
+  "2b5_gpqNDYM": 0,
+  "x60Mfy2mnPU": 0
  },
  "plHistory": {
   "seasons": {
@@ -5590,7 +5592,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-20T19:41:58.110Z",
+ "updatedAt": "2026-12-20T22:56:00.946Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5611,13 +5613,6 @@
     "src": "Yorkshire Evening Post",
     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fulham-chelsea-aston-villa-tottenham-hotspur-liverpool-9517718",
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/20/11/40/GettyImages-2299504429.jpg?width=1200&auto=webp&trim=0%2C92%2C11%2C0"
-   },
-   {
-    "t": "Mistakes, rows and an unruly house guest can't spoil Whites' Christmas - Graham Smyth's Fulham Verdict",
-    "date": "2026-12-20",
-    "src": "Leeds United",
-    "url": "https://www.leedsunited.com/en/news/mistakes-rows-and-an-unruly-house-guest-cant-spoil-whites-christmas-graham-smyths-fulham-verdict",
-    "img": "https://images.ctfassets.net/phva2knh4vy5/2UcTsuV2lnDR1tdAZ4miET/14fddfa631d1a995fdf7a369bbdc61e5/BR_Leeds_Utd_Fulham_191226-283.jpg?w=1200&h=630&fit=crop&f=face"
    },
    {
     "t": "Ampadu meets award winner, Trafford's VAR decision, Bassey's James mission and off-camera Fulham moments",
@@ -5652,6 +5647,12 @@
     "date": "2026-12-20",
     "src": "Fulhamish",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tT2NTUmpqdm14QkNNRzR5d1FzQXZQc0l0aHhfektmVU9JTmpxV0ZtSXpkRWVBQ0FnUEpPQVV1eElPNV9EbGpfUzhlY2k1X3FvRmZnWUYyUFl5cGthWGk0aF9SelZ1TmxwS0hCU1ZFUVR2bUlwSE9V?oc=5"
+   },
+   {
+    "t": "Newbould: I watched Leeds’ 3-0 win vs Fulham - their biggest strength was clear",
+    "date": "2026-12-20",
+    "src": "Yorkshire Evening Post",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkFidk10RkpqUzNvZFRMOFNfX0wyRHQ3Nnc2ckJWSlNGbzhodVduWHZ6RmJWd28tQnhyWTk3SnY4U1U0VHNLMTdMZ3kwejRKZy12cF9oV256TDcxY3lxQ3lRclZ6d2dZODNweDZMYXg3aXZWaWlPcHBrMllGUTE2eTktOWNIWWJxeGcyZWg2RU43YlBWa1lCTUdkRHZQaE43LXdXOWlRUkp5NXJKMGFPOGNhOTlUVi1UWjZtVjdLRTFMVUE?oc=5"
    }
   ],
   "videos": [
