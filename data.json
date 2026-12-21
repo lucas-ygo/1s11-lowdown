@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -642,7 +642,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "20 Dec 2026",
+ "tableDate": "21 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -1933,7 +1933,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 20 Dec 2026"
+  "tableDate": "Updated 21 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2440,7 +2440,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 20 Dec 2026"
+  "tableDate": "Updated 21 Dec 2026"
  },
  "history": [
   [
@@ -3246,6 +3246,12 @@
  ],
  "videos": [
   {
+   "id": "c-wgVwmhehU",
+   "t": "Leeds' MAJOR January Transfer BOOST! | El Khanoums Price Reveal! | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-20"
+  },
+  {
    "id": "2b5_gpqNDYM",
    "t": "Leeds Haven't Had A Keeper Like Trafford Since ...",
    "ch": "Football Stories with Jack Sterling",
@@ -3291,12 +3297,6 @@
    "id": "lOukHmnuxoQ",
    "t": "Leeds United's January Moves, DCL, European Charge! | 5 Things We Learned 🚨",
    "ch": "One Leeds",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "LvOyJYVMytg",
-   "t": "5TH AT CHRISTMAS! | Leeds are Flying! | Farke's Post Match Thoughts! | Leeds United News",
-   "ch": "The Leeds Lens",
    "date": "2026-12-20"
   },
   {
@@ -3467,26 +3467,26 @@
   "https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C."
  ],
  "forms": {
-  "Arsenal": "WDDDD",
-  "Manchester City": "DDWDD",
-  "Brighton": "WDDLL",
-  "Liverpool": "DLWDW",
-  "Leeds United": "DWLWW",
-  "Brentford": "WDDWW",
-  "Newcastle United": "WLWWD",
-  "Hull City": "WWDWW",
+  "Arsenal": "WWDDD",
+  "Manchester City": "WDDWD",
+  "Brighton": "WWDDL",
+  "Liverpool": "WDLWD",
+  "Leeds United": "WDWLW",
+  "Brentford": "LWDDW",
+  "Newcastle United": "WWLWW",
+  "Hull City": "LWWDW",
   "Chelsea": "DWWLL",
-  "Bournemouth": "LLDWW",
+  "Bournemouth": "DLLDW",
   "Aston Villa": "WDWDD",
-  "Tottenham Hotspur": "LDDWW",
-  "Nottingham Forest": "DDDWL",
-  "Everton": "LDLDL",
-  "Coventry City": "LLWLW",
-  "Sunderland": "DWLLD",
-  "Fulham": "LDDLD",
-  "Crystal Palace": "WDLLL",
-  "Ipswich Town": "LLLDL",
-  "Manchester United": "LWLLL"
+  "Tottenham Hotspur": "LLDDW",
+  "Nottingham Forest": "WDDDW",
+  "Everton": "LLDLD",
+  "Coventry City": "DLLWL",
+  "Sunderland": "DDWLL",
+  "Fulham": "LLDDL",
+  "Crystal Palace": "DWDLL",
+  "Ipswich Town": "LLLLD",
+  "Manchester United": "LLWLL"
  },
  "shortsCheck": {
   "xY45J70GsRU": 1,
@@ -3542,7 +3542,6 @@
   "q1uzDZmA7_M": 0,
   "Wa7_pqnuGQc": 0,
   "JQ0iZsims3Q": 0,
-  "m5hRPzAbmak": 0,
   "dgfGhpKdDZU": 0,
   "eZACwkvaQ_A": 0,
   "ghhFLap-ViQ": 0,
@@ -3596,7 +3595,8 @@
   "rHJwiPXcpII": 0,
   "nyccGI4BiC4": 1,
   "2b5_gpqNDYM": 0,
-  "x60Mfy2mnPU": 0
+  "x60Mfy2mnPU": 0,
+  "c-wgVwmhehU": 0
  },
  "plHistory": {
   "seasons": {
@@ -5592,7 +5592,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-20T22:56:00.946Z",
+ "updatedAt": "2026-12-21T01:39:46.240Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
