@@ -52,13 +52,13 @@
    "comp": "Premier League"
   },
   {
-   "d": "2027-02-06 15:00",
+   "d": "2027-02-05 20:00",
    "opp": "AFC Bournemouth",
    "ha": "H",
    "comp": "Premier League"
   },
   {
-   "d": "2027-02-10 20:00",
+   "d": "2027-02-10 19:30",
    "opp": "Everton",
    "ha": "A",
    "comp": "Premier League"
@@ -70,7 +70,7 @@
    "comp": "Premier League"
   },
   {
-   "d": "2027-02-27 15:00",
+   "d": "2027-02-26 20:00",
    "opp": "Fulham",
    "ha": "A",
    "comp": "Premier League"
@@ -1056,12 +1056,6 @@
  ],
  "injuries": [
   {
-   "name": "Noah Okafor",
-   "issue": "Thigh injury",
-   "ret": "Expected back 1 Jan",
-   "s": "out"
-  },
-  {
    "name": "Brenden Aaronson",
    "issue": "Foot injury",
    "ret": "Unknown return date",
@@ -1078,6 +1072,30 @@
    "issue": "Knee injury",
    "ret": "Unknown return date",
    "s": "out"
+  },
+  {
+   "name": "Gabriel Gudmundsson",
+   "issue": "Groin injury",
+   "ret": "50% chance of playing",
+   "s": "doubt"
+  },
+  {
+   "name": "Anton Stach",
+   "issue": "Knock",
+   "ret": "50% chance of playing",
+   "s": "doubt"
+  },
+  {
+   "name": "Noah Okafor",
+   "issue": "Thigh injury",
+   "ret": "50% chance of playing",
+   "s": "doubt"
+  },
+  {
+   "name": "Jean-Mattéo Bahoya",
+   "issue": "Groin injury",
+   "ret": "75% chance of playing",
+   "s": "doubt"
   }
  ],
  "injurySrc": [
@@ -1206,125 +1224,125 @@
  ],
  "news": [
   {
+   "t": "Jayden Bogle’s Aston Villa assessment and insight on team’s mentality",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/jayden-bogles-aston-villa-assessment-and-insight-on-teams-mentality",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/5hLW65ZzmW9rBOcsYqfXET/3952d73248264936499aa9fab8e20136/bogle_pre.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/inside-leeds-uniteds-festive-schedule-farke-lays-bare-christmas-reality-for-staff-and-players",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/6qlYi1uhKmg4Qp3Thq2PKP/54932c0efad70010a550d2a5c4c9595d/Anton_Stach_Sean_Longstaff_Christmas_Shoot_Nov_26_Arm_around_each_other.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Matchday Guide: Aston Villa v Leeds United",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWc0SmhWc3BlR2Z3RkJway1adjh2cnk4QzFqSWtNOVBsT2hkZ1ZsYUFWQ0xCdXFmRHNOSGdlUmM4YjNQVTZNeWhxMUk4aVctOWpsM18tNUxaSGZGTGx0b1FfS2RYRmEtUVZ5UTh0Uk4ySkFvb1RXS3ZEcG9tSDZUSUZWaktqRUl4Rldtay10WVozWml2Z1dPUEp3QW5VeDZqTU9qOXlR?oc=5"
+  },
+  {
+   "t": "Fresh Aston Villa & Leeds United injury news as double Whites blow leaves 7 out & 4 doubts",
+   "s": "The latest Aston Villa and Leeds United injury news following a mixed press conference update from Daniel Farke.",
+   "date": "2026-12-23",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-injury-team-news-gabriel-gudmundsson-anton-stach-9525065",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/23/14/49/GettyImages-2310701360.jpeg?width=1200&auto=webp&trim=0%2C12%2C9%2C0"
+  },
+  {
+   "t": "Leeds United FPL preview",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemQxQWVKeDFMVnBMSGt3SGNhLWxyZjRMbWZ3OWltQlhFVmk0a190TS1DMDF6alFLZDNWTVFjOS1jakFiLWFkdFhZdFA3YnVBLXVlTVdsV19WWEdRMXVMVGlLT3RrLVNKbm9ZbzlFX1h0cHpkcjBDbFhwaGpJWWt4M2tvaVpSQQ?oc=5"
+  },
+  {
+   "t": "FootballTalk - FootballTalk - Leeds' home fortress, Millers' big change and Terriers' lead role",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Yorkshire Post",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQOXNBckh6Yy1DNjI0QTJYSG9VTm40WTFiMVROOG5VQ1pkOGZNN1B2N2JYazBveGdPdlRpdjlOcm9aeUJKdEdUVTktZzduR1dlZm1CLThmYVVfNldrcXhlT3dxNkJKUTVLM0NHWURkRlZLVlhBWDJjYjdGWjJHLVZJLTBmT1Q2Rm1NNG9FV0VPWUlOQWN2eDRnbTJUYVpIMUpMWFB3dTNCVzlPN3FsSG5uMFI2WWRjaEs0bHJ5UHdZN2NzbGdEbmt5ZzBlS0cxaUJHazdpc2V6N3Q3akVZRWJkXzhyb2xkSllURnNxNXRRbldLclRXTV9aUTNSZXdYc1F4OHVPbmptem13N3Z0T0hrUmhic251VmhB?oc=5"
+  },
+  {
+   "t": "Farke confirms six Leeds players could miss Villa trip",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "www.leedsunited.news",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTEszSnZUUGdNRlJmYW5yOXhvOHpBLXk3ek9hZl9jcFl5Um83LVpEYXpZNEdseUFjQkxFZjJUQm4xSnVoMW0zMDZQR1FZa3Y2OHA2WkhRX2lseEJ6RHNGMGg0LW14UTEtLV9aSDNHaThhaGFFZEtWV1lLLVFpaVU4d3Bvdjg4YkJTSWJoQ2VNLU8xdWZ6bG9PSXc2dEJEMEdTd0gtN0h2RzlERVZZSUxaM3lRU3BJZ213bVdpSkp1QmVaek93?oc=5"
+  },
+  {
+   "t": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/1ba5hzHPXf1Be1rKHHrE93/cc2f31df71ab26d6b18aebb5576b6bdb/Anton_Stach_Chelsea_Sept_26_Challenging_for_ball.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "FPL: Defender repaying managers with consistent returns",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/fpl-defender-repaying-managers-with-consistent-returns",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/7HBPHLDlljr4HOXpQPe591/6ace19daeb0d2e930f4c88b59e8d49e1/BOGLE_GAME_BOURNEMOUTH.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "\"We're on a good path\" Daniel Farke previews Boxing day clash with Villa",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Leeds United",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONGNRb0ZSRWRjWlhsdFZZRFZ5cnNGNEMxSkNGYVlsN1BqeWdQVkt1X0paZ09VelczQnBzMTlON1RwSmh2dGpacjZ1SmNlVV9WMkFOV0piTUlVV3REdk5uM0tJenl2WHBjOFpRNGdUOTY0dndqSGtZbE1CX1BQSmJIS2dmLTQwRGxXSW5WeUNidGFYQ3prNXVR?oc=5"
+  },
+  {
+   "t": "Triple Leeds United blow as Daniel Farke provides team news v Aston Villa but star returns in big boost",
+   "s": "The Leeds United team news for Boxing Day’s trip to Aston Villa.",
+   "date": "2026-12-23",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-noah-okafor-ethan-ampadu-brenden-aaronson-gabi-gudmundsson-anton-stach-jean-matteo-bahoya-9519834",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/22/19/39/01MA7MJ15C30TNG6X9FYVK4HP4.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
+   "t": "Man City boss makes James Trafford Leeds United transfer admission amid Gianluigi Donnarumma mistakes",
+   "s": "James Trafford has been brilliant since joining Leeds United in the summer",
+   "date": "2026-12-23",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-man-city-james-trafford-enzo-maresca-9524257",
+   "img": "https://www.yorkshireeveningpost.co.uk/webimg/b25lY21zOmM3NjIzODE2LTZjN2UtNGNmNy04NjM0LTRiZmFiMWRiNTRmMjpiMDAzMWJjYi1kODc2LTQwZmItODIwZi01MGNjNjY4MzUzMjc=.jpg?width=1200&auto=webp&crop=3%3A2"
+  },
+  {
+   "t": "Manchester City boss Enzo Maresca responds to suggestions regarding Leeds United goalkeeper James Trafford",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Yorkshire Post",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1NQR1F1eloyeU1BYVBXV2JWTWRXUTl4dk5HQXdqbjVFaUw3cF9qbGozSkhhSnFsMGtBRlBQbC1qdmJIbWk5RGZuOE9vUGJSaTEzdk5QOXR4NGUzdzVpa3JBTmJ1aTZXZ29ZeFZGbjQ4VS1ValgxUlVVMUt4eldOR0tHZTlsR3FDR21GTG45Zm5UQ3NZY3RQTGs4WXc4ZG1QUDVxT0tWTk5xQmZac200SQ?oc=5"
+  },
+  {
+   "t": "New aerial photos show redevelopment work at Leeds United’s Elland Road home",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Yorkshire Post",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYUlIU3VvcnNFcHpvWXpOcGpFQXlySlNiSndiWlpieWJJUkdZYTlKTm92cGx3TElqdWhyVGpDUDZRRnppMk0yUkVnUFRCaHl6LXVYWlhuMGc0dk5YMUNpTjU3T1JwMTRxZjJTTlNWTkUxZnc0ODdUSFhJM3NXWGFyQ19uc0JzdXJoczZZX252VExxMXQxdXYwWHVoWUV5eTdjNkM0TWpwWHUxbkNMelNFZQ?oc=5"
+  },
+  {
+   "t": "Every word Farke said on Okafor boost, double Leeds United injury blow & Ampadu replacement vs Aston Villa",
+   "s": "Leeds United boss Daniel Farke is due to speak with the media this afternoon",
+   "date": "2026-12-23",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-injury-latest-noah-okafor-daniel-farke-press-conference-9523756",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/22/19/39/01MA7MJ15C30TNG6X9FYVK4HP4.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
    "t": "Information for supporters travelling to Villa Park",
    "s": "",
    "date": "2026-12-23",
    "src": "Leeds United",
    "url": "https://www.leedsunited.com/en/news/information-for-supporters-travelling-to-villa-park",
    "img": "https://images.ctfassets.net/phva2knh4vy5/60e46xgx4i68SVAmBTdIAV/27a3426f7bd18c8577f6ec176ca27f0b/PSI_MB_Aston_Villa_Leeds_United_09FEB2022_0004.JPG?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Leeds United handed retrospective Liverpool penalty verdict as Premier League publish official findings",
-   "s": "Leeds United escaped conceding a first-half penalty at Anfield earlier this month",
-   "date": "2026-12-23",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-liverpool-penalty-verdict-premier-league-9523788",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/14/15/25/GettyImages-2308941819.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-  },
-  {
-   "t": "Sheffield United should target these 3 Premier League wingers amid Leeds United&#8217;s Dan James exit stance",
-   "s": "With a move for reported target Dan James looking unlikely, Sheffield United should consider these alternative winger signings. The post Sheffield United should target these 3 Premier League wingers amid Leeds United&#82",
-   "date": "2026-12-23",
-   "src": "The72",
-   "url": "https://the72.co.uk/2026/12/23/sheffield-united-dan-james-alternatives-target-january/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sheffield-united-dan-james-alternatives-target-january",
-   "img": "https://cdn.the72.co.uk/wp-content/uploads/2026/12/Ben_Gannon-Doak_Scotland_v_Bolivia_6_June_2026-81-1013x675.jpg"
-  },
-  {
-   "t": "When Leeds United and a city mourned the passing of King Billy",
-   "s": "",
-   "date": "2026-12-23",
-   "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtqVnJ6cG5zVzdPeE9acXFpLXl3allVR0RpYnBqdGFWUDdURzFONUptZlRIejZfNjVvTkdVRjJlOUU0aTYxMlVHTks2MGY4Nmk1OVQzcTZjcDBzdjJHUFhoQU9vOXBiZHdiWkZqWWRra21FcWxpZDFFcEt3b2JVcEU3bEhEdFJ4WTQ3RURkdFFlbGxoZW4tekNELTlJNE1TaUVYX3NueWh0NWFmLWRJMGhLM05kUQ?oc=5"
-  },
-  {
-   "t": "Leeds United's Dan James on Sheffield United, Birmingham City, West Ham United & Swansea City radar",
-   "s": "Leeds United winger Dan James has interest from Sheffield United, Birmingham City, West Ham United, and Swansea City in the Championship.",
-   "date": "2026-12-23",
-   "src": "Football League World",
-   "url": "https://footballleagueworld.co.uk/dan-james-on-sheffield-united-birmingham-city-west-ham-united-swansea-city-radar/",
-   "img": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/copy-of-copy-of-copy-of-flw-fi-3000x1500-2026-12-22t163511-185.jpg"
-  },
-  {
-   "t": "Sheffield United and West Ham ‘would be interested’ in Leeds United fringe player",
-   "s": "",
-   "date": "2026-12-23",
-   "src": "Yorkshire Post",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGNhTHlwbGlPY1o5bzhoM1hwaDRwdnpzUUdhaVF2dXYzeUNseW9JSWItRF9mYnp1WXFETVVqSFhJUDdOQWFmb2Z3Yy00dUttaHdUZXRrOFhvSlFlYmdQMDduYlROZ0F6QWZwVnE1SlV5ZGxsWDh6MjhuSmNEWHBhY05SUUpYdEVPREl1MDdVQlRaUG5PQzVnQl8zeC10dldyTWxKMzZkNVMzRmJ5UVFlWk9tUW50RmJYZEJ5V0JJMA?oc=5"
-  },
-  {
-   "t": "The Leeds United strikers with the best goals-per-game records in the Premier League",
-   "s": "",
-   "date": "2026-12-23",
-   "src": "footballmuse.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2ROYWl2dXQzdHZacXRoV1NxMGh3c0ZGWTR6ZEw4N0pOT2o3Y0dXdVRHTGwtRENZQXJiclhJZEhKQm5MNG03czJrUFF0MC1XTGFZWm5PcnV2S1J0MDR4QVpzWW94SE9wc201dDRndFpDNl9tTGdSTjR5M3BLN3JIbjlkaXlmcmJtdHZpQ2s5eVlZX18zSk1SbmtqTzhERWh2NDJIRHJMVTduS3RLbkVvSGl5ZTFBZDV1UFZFTGNzSQ?oc=5"
-  },
-  {
-   "t": "‘I see how amazing Leeds United fans are every week - we have a chance to reward them with European football’",
-   "s": "Leeds United look set for a European push if they can maintain current Premier League form",
-   "date": "2026-12-23",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-nico-elvedi-premier-league-europe-9521599",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/21/15/25/01MA7M6166CPFBJZSN3WRNNCAS.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-  },
-  {
-   "t": "Leeds United midfielder permitted to speak to rival clubs next week amid January transfer window",
-   "s": "",
-   "date": "2026-12-23",
-   "src": "Leeds Live",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHdlLUg4bTEyU3VpVUxCQ2NVTV9CSkgxWlp3cnFBVFVlOFVpWGtNZWVSUWhSN2ZYRXVYMVhibWYyeWtHM25aUm45YlBqY0FWankwSE9iWW9TQ3ExaGdobXRsQmZmcnZfOU92ZF8ySm1ib013Wkx2WS1lOHJGMm5sNkhjMU1EWlBUakRJakR5RGdWWlFHblBQVkl0bW0?oc=5"
-  },
-  {
-   "t": "Leeds United position in 2026 Premier League table underlines 49ers' future plan",
-   "s": "",
-   "date": "2026-12-22",
-   "src": "Leeds Live",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzlaY05uUGpHMl93N1dtZ0hXNExFdnV2dnJRSDdHNjF2aEltS1JMUGYwSk85N0JqVTNJdVllbi1YNW9jS3Q3dC1UTE5CZG4wZVRNcGZvV3VpMGhyZ3drUlFVTlhDYU01cjI4UGp0dXpfVjdPOWVzanpVcXFGa1dhc2JVbUZHa01aVGFNQXBvOXo1aUU0?oc=5"
-  },
-  {
-   "t": "‘So difficult to call’ - Ally and Fletch preview ‘brilliant’ Aston Villa v Leeds United clash",
-   "s": "",
-   "date": "2026-12-22",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORExtQnA4NWlRVTNnc2EybUdZUHJHMFN6Ung4dXBBcGZzRmlLYl9vYS1fMW4yRjhLRmRMUW9VYUtYRllEUzVLdGFsU2J0Mm1VWU1QWFBjVkJVLTNGSzBkWUxDY1dRUXVJMjBnRHByOWJaUVE0dThyZFhnUEUxVG9OclZ3QUdiVVduanJoSEZCTHRIZHVtWXR5SWlZcWJsV2gtSXBBOUo2b0RmcENGb2FqS1QwdUI5OWV5NGkxUGdVeVdfVl9UcmVYX1hmQXJTczFtalVqckN3?oc=5"
-  },
-  {
-   "t": "How many Leeds need to secure European football",
-   "s": "",
-   "date": "2026-12-22",
-   "src": "www.leedsunited.news",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT29Ia0o5a3psY0dHT1FTM0lSb28tcmhpd2dvSkZqREN4Tnkxa2o5ek83ZDBaUmo1dlc5dGhBZEcwREFyZG5vVHNsSTl0MWxWYWxKRnR3N0JVQ1R6NmNZUGlnQldTNURmbjg1TW9icEVlaERTakVFTEwwaGJCdG02Mi12RTVvNkNQNUMzQV9MNnlYY1ltZEM0SWdBSWtOb0xGZjV5SzUyM3BzeENmOFBFX1FiNDRhdGZIdDRrNFVqRlFHTkZ2Wmc?oc=5"
-  },
-  {
-   "t": "Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other European rivals",
-   "s": "Leeds United have a busy but exciting festive fixture schedule ahead",
-   "date": "2026-12-22",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-fixtures-liverpool-newcastle-9521395",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/21/15/04/01MA7MJ9D4EDC3NXCN2ZMB5T21.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "Premier League confirm three Leeds United fixture changes with double late away-day",
-   "s": "Leeds United’s February Premier League schedule has been confirmed",
-   "date": "2026-12-22",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-fixture-changes-9523070",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/22/17/39/GettyImages-2311050633.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "Premier League broadcast selections mean Friday night lights in February",
-   "s": "",
-   "date": "2026-12-22",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/premier-league-broadcast-selections-mean-friday-night-lights-in-february",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/6mjrtTcIp3ahfWBcQCi47q/5f7fa4f918b54555ca222e5f600becc3/BROADCAST_CAMERA_ELLAND_ROAD.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Officials announced for Aston Villa trip",
-   "s": "",
-   "date": "2026-12-22",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/5PC3anHwHZKym2ZAdQ5UMS/46bcd2de469cee97ed4d75a4c91fa779/Generic_Referee.jpg?w=1200&h=630&fit=crop&f=face"
   }
  ],
  "match": {
@@ -2259,8 +2277,8 @@
     3,
     4,
     1,
-    12,
-    8,
+    13,
+    9,
     13
    ],
    [
@@ -2435,8 +2453,8 @@
     0,
     1,
     7,
-    16,
-    28,
+    17,
+    29,
     1
    ]
   ],
@@ -3246,6 +3264,48 @@
  ],
  "videos": [
   {
+   "id": "g7juLMG2URE",
+   "t": "Okafor RETURNS! | MAJOR Leeds BOOST! | Gudmundsson Injury! | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "NuHfmrz3tKY",
+   "t": "ABSOLUTE GUFF! - Farke Confirms TERRIBLE Squad News! 🤬",
+   "ch": "One Leeds",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "F7_scRdgWzQ",
+   "t": "Can Leeds United ‘Shock’ Unbeaten In 12 Aston Villa With Key Players Out?",
+   "ch": "Kagey 1v1",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "16wKawUoCkE",
+   "t": "Aston Villa vs Leeds United Live Premier League Match Reaction",
+   "ch": "Kagey 1v1",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "xpfTPs_QE5I",
+   "t": "🚨 Leeds United Facing MAJOR Injury Blow😱… But A Surprise Boost?!",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "3wt4F7ZiV9o",
+   "t": "Daniel Farke pre-match press conference | Aston Villa v Leeds United | Premier League",
+   "ch": "Leeds United Official",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "FP3OLQ9crTQ",
+   "t": "Dan James Interest, How Much Can Leeds Spend? & Baumgartner & El Khannous Links | Leeds United News",
+   "ch": "The Leeds View",
+   "date": "2026-12-23"
+  },
+  {
    "id": "6l5t9dW9nMI",
    "t": "🚨 EXCLUSIVE: Leeds United Target £35M Bundesliga Star!🔥",
    "ch": "Imagine Not Being Leeds",
@@ -3278,12 +3338,6 @@
   {
    "id": "1uefYkucsZk",
    "t": "\"European Bound\"! | Carra and Neville HUGE Leeds Verdict! | Trafford Speaks Out! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "CAKQ8cFMBKU",
-   "t": "German Bound? | German Club Want James! | Leeds United Transfer News",
    "ch": "The Leeds Lens",
    "date": "2026-12-22"
   },
@@ -3360,33 +3414,15 @@
    "date": "2026-12-21"
   },
   {
-   "id": "pMRjzNvhQJM",
-   "t": "DCL double sends Leeds United into top five! | Uncut exclusive footage | Leeds United 3-0 Fulham",
-   "ch": "Leeds United Official",
-   "date": "2026-12-21"
-  },
-  {
    "id": "Au-KqzQoz4Q",
    "t": "Calvert-Lewin Just Overtook Five Leeds United Legends",
    "ch": "Football Stories with Jack Sterling",
    "date": "2026-12-21"
   },
   {
-   "id": "x60Mfy2mnPU",
-   "t": "🚨 Leeds United WEREN'T Supposed To Be THIS GOOD!😱",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-20"
-  },
-  {
    "id": "VueeLgU5oxM",
    "t": "MAN UNITED BOTTOM AT CHRISTMAS! 🎅 Santa’s Delivered! | Arsenal 3–2 Man United",
    "ch": "JUSTJOE Football Show",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "rHJwiPXcpII",
-   "t": "Leeds United Are 5th At Christmas: Why Fear Europe?",
-   "ch": "Kagey 1v1",
    "date": "2026-12-20"
   },
   {
@@ -3432,27 +3468,9 @@
    "date": "2026-12-19"
   },
   {
-   "id": "f33Cwocq3kw",
-   "t": "LEEDS UNITED 3-0 FULHAM 🚨 | TOP FOUR AT CHRISTMAS! | MATCH REACTION",
-   "ch": "One Leeds",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "zNzzQphLYms",
-   "t": "Leeds United 3-0 Fulham Premier League Match Reaction | DCL DOUBLE GUARANTEES A TOP 5 CHRISTMAS! 🎄",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-19"
-  },
-  {
    "id": "qnKuQVNAFXs",
    "t": "CALVERT-LEWINS PENALTY MISS & GOAL VS FULHAM",
    "ch": "Leeds Bros",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "AVXZ0DuCzXs",
-   "t": "ELITE! Leeds United in Battle for £30m Star Striker",
-   "ch": "Joe Blackburn",
    "date": "2026-12-19"
   }
  ],
@@ -3574,7 +3592,14 @@
   "6l5t9dW9nMI": 0,
   "aQCK_R9-Xso": 0,
   "ZlVp19JpeXE": 0,
-  "VDtcyQCAtcg": 1
+  "VDtcyQCAtcg": 1,
+  "g7juLMG2URE": 0,
+  "NuHfmrz3tKY": 0,
+  "F7_scRdgWzQ": 0,
+  "16wKawUoCkE": 0,
+  "xpfTPs_QE5I": 0,
+  "3wt4F7ZiV9o": 0,
+  "FP3OLQ9crTQ": 0
  },
  "plHistory": {
   "seasons": {
@@ -5570,7 +5595,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-23T11:00:46.729Z",
+ "updatedAt": "2026-12-23T17:45:49.174Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5578,12 +5603,6 @@
   "f": 3,
   "a": 0,
   "news": [
-   {
-    "t": "Fulham vs. Leeds United - Live Score - February 26, 2027",
-    "date": "2026-12-22",
-    "src": "FOX Sports",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2NpSTYzc2dYY2VPY3lmLVhCVHJ3VnhnamNqOVloeXBkTGNfQlZyV0gxMENWSS1ydXJWUW5IMHRCWDVOOGtDc0lnSVM3ZzRfSWQzMEhJMTFnLUZuMmJtZDdka3ZUaVNBbnQ0djBjdFpVcUZBZ3BZcUhGdW1tQjR3OXJsdlNVYzF6c1NWR2JmeE9KZnAwd2VLWmNYMU9HU0VOWGNhc2hR?oc=5"
-   },
    {
     "t": "Leeds United 3-0 Fulham: Pat Nevin on lack of 'line-breakers' in first half",
     "date": "2026-12-22",
@@ -5625,6 +5644,12 @@
     "date": "2026-12-21",
     "src": "Yorkshire Evening Post",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVyQ1c0bllBdy15Z04zX25HRFVCUGNFOVAyTVdfRUlPMDdqSlc1akh1X1dYc19ZSE8temQ2XzQxb3BNWDlyb1VCYkdGUVpCZ3A1MXg1bzQta3hBSVRqbnQwRWZoclN6TXdXUk9maFQ2MnlQaERGMW92R0I5MkdQYWFNV3pFNFJfQkNGekJoMXJHemh3M2g2a0dFQ2lKZHk5U2l4MExSYVRXNFRHeE0tVFFoNVNKNjg?oc=5"
+   },
+   {
+    "t": "Leeds United vs Fulham | December 19, 2026 | EPL Matchup",
+    "date": "2026-12-21",
+    "src": "theScore",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fWUFZY0pLTExSYjdYbnF3SUZxNGdzbTdveHVNVXFOcUM2aVI4aDgxSkIxVEg0ci1naFRnTGxUZE1uMThtVjFtWFFwVmZYcVU3bUdpZA?oc=5"
    }
   ],
   "videos": [
@@ -5633,12 +5658,6 @@
     "t": "BEST CHRISTMAS EVER? Leeds United 3-0 Fulham LIVE recap plus Q&A!",
     "ch": "LeedsAllOver",
     "date": "2026-12-22"
-   },
-   {
-    "id": "pMRjzNvhQJM",
-    "t": "DCL double sends Leeds United into top five! | Uncut exclusive footage | Leeds United 3-0 Fulham",
-    "ch": "Leeds United Official",
-    "date": "2026-12-21"
    },
    {
     "id": "lWMgbmGErg4",
@@ -5674,6 +5693,12 @@
     "id": "eJBgieQc3-k",
     "t": "LEEDS UNITED 3-0 FULHAM | DCL BRACE, ANOTHER CLEAN SHEET, TOP 4 IN THE PREMIER LEAGUE! - Reaction!",
     "ch": "Ollie Ward",
+    "date": "2026-12-19"
+   },
+   {
+    "id": "qnKuQVNAFXs",
+    "t": "CALVERT-LEWINS PENALTY MISS & GOAL VS FULHAM",
+    "ch": "Leeds Bros",
     "date": "2026-12-19"
    }
   ]
