@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -642,7 +642,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "22 Dec 2026",
+ "tableDate": "23 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -1275,6 +1275,13 @@
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/22/15/10/GettyImages-2309521018.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
   },
   {
+   "t": "Leeds are 5th for Christmas - where does history tell us they’ll finish?",
+   "s": "",
+   "date": "2026-12-22",
+   "src": "Yorkshire Evening Post",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3hzSjlUaWJlTmd2aXcyYUg1blZiVEpDWEFvLWhDeTFQQmFpTXFPOU5uT0lZWTF5cmtibG5RNk51U2Raa2Z5UklxTC03MXAyR3podmxreW15em9jXzR1S3RDdVVrd24tM2cwVHZ1Q2lrUWFNVEx3RnVnMzMzOFRJdTNxRjFfVDdjY2NFRkVEWlBvbktHQXB5SktLQkp1cm96QVdqME1HUkF1UlB4NkRvcDJFeGUtVG9TTkVIZGlvdm1pbmM?oc=5"
+  },
+  {
    "t": "Ticket information for trip to Tottenham Hotspur",
    "s": "",
    "date": "2026-12-22",
@@ -1317,14 +1324,6 @@
    "date": "2026-12-22",
    "src": "Yorkshire Post",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONUs5LWFDMHgtWUFPQ1JWeEhRRWRCMmxJVUJ1clRtWVZvY2tpMGlYcnFEY0tIOTJRRFluQlJvblNFaE1OSkUxY0ZLU2hNNENFYmVNOHk3Q1BuQk1mS0hiRFlCTTBNZVE5bWt3eDZxT3FJVDJKY3pacTllYXVRT1Y1ODFwVWJlTXN3dzcxVkhMbE5yLXZSX1RXUEdwQ0tkems5Wm5sTHFwOGhyYlVwUFk0VHVxWGFVR050a1gtWGJvS2pVSmZScGUxeGNRLXdqeHliY2xuQlFEcHdNN0dFSVBr?oc=5"
-  },
-  {
-   "t": "‘We should dream’ - Leeds United star’s honest Europe admission with Whites fifth for Christmas",
-   "s": "Leeds United fans are dreaming of Europe after an excellent first-half of the Premier League season",
-   "date": "2026-12-22",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-europe-christmas-9521114",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/22/9/25/GettyImages-2308412520.jpeg?width=1200&auto=webp&trim=67%2C0%2C117%2C1"
   }
  ],
  "match": {
@@ -1933,7 +1932,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 22 Dec 2026"
+  "tableDate": "Updated 23 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2440,7 +2439,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 22 Dec 2026"
+  "tableDate": "Updated 23 Dec 2026"
  },
  "history": [
   [
@@ -5571,7 +5570,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-22T23:55:33.330Z",
+ "updatedAt": "2026-12-23T03:49:23.251Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5579,6 +5578,12 @@
   "f": 3,
   "a": 0,
   "news": [
+   {
+    "t": "Fulham vs. Leeds United - Live Score - February 26, 2027",
+    "date": "2026-12-22",
+    "src": "FOX Sports",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2NpSTYzc2dYY2VPY3lmLVhCVHJ3VnhnamNqOVloeXBkTGNfQlZyV0gxMENWSS1ydXJWUW5IMHRCWDVOOGtDc0lnSVM3ZzRfSWQzMEhJMTFnLUZuMmJtZDdka3ZUaVNBbnQ0djBjdFpVcUZBZ3BZcUhGdW1tQjR3OXJsdlNVYzF6c1NWR2JmeE9KZnAwd2VLWmNYMU9HU0VOWGNhc2hR?oc=5"
+   },
    {
     "t": "Leeds United 3-0 Fulham: Pat Nevin on lack of 'line-breakers' in first half",
     "date": "2026-12-22",
@@ -5620,12 +5625,6 @@
     "date": "2026-12-21",
     "src": "Yorkshire Evening Post",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVyQ1c0bllBdy15Z04zX25HRFVCUGNFOVAyTVdfRUlPMDdqSlc1akh1X1dYc19ZSE8temQ2XzQxb3BNWDlyb1VCYkdGUVpCZ3A1MXg1bzQta3hBSVRqbnQwRWZoclN6TXdXUk9maFQ2MnlQaERGMW92R0I5MkdQYWFNV3pFNFJfQkNGekJoMXJHemh3M2g2a0dFQ2lKZHk5U2l4MExSYVRXNFRHeE0tVFFoNVNKNjg?oc=5"
-   },
-   {
-    "t": "Leeds United vs Fulham | December 19, 2026 | EPL Matchup",
-    "date": "2026-12-21",
-    "src": "theScore",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fWUFZY0pLTExSYjdYbnF3SUZxNGdzbTdveHVNVXFOcUM2aVI4aDgxSkIxVEg0ci1naFRnTGxUZE1uMThtVjFtWFFwVmZYcVU3bUdpZA?oc=5"
    }
   ],
   "videos": [
