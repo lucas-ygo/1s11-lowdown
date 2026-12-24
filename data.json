@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -642,7 +642,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "23 Dec 2026",
+ "tableDate": "24 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -1246,13 +1246,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkRHQ21PaGNHWGstS1NJRkdxbXY3a2poRUNiSmZjRXozUUN1MDlXS25LelRWOVBqd3JmM2NNTmN0VFl5MTkxN21SQjNNLWkxM1JfVWhGb05oSVVlNkswNVhrV1MwU0I2aFJjZkoza0ZfWjRQYWJsVy1ZV2JBMWR2S2JQa0ZHMl9QNW1PeUdHY1B6X0hua1RvVnNyRUJ3LVRZNkV0MXMwZndLVXNoOXYwNEFxREhTbFduQVBFRnBlMTF6MmVPR3QxTDR0ZjFreGhTdUpBWXhhT0ZLZw?oc=5"
   },
   {
-   "t": "Matchday Guide: Aston Villa v Leeds United",
-   "s": "",
-   "date": "2026-12-23",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWc0SmhWc3BlR2Z3RkJway1adjh2cnk4QzFqSWtNOVBsT2hkZ1ZsYUFWQ0xCdXFmRHNOSGdlUmM4YjNQVTZNeWhxMUk4aVctOWpsM18tNUxaSGZGTGx0b1FfS2RYRmEtUVZ5UTh0Uk4ySkFvb1RXS3ZEcG9tSDZUSUZWaktqRUl4Rldtay10WVozWml2Z1dPUEp3QW5VeDZqTU9qOXlR?oc=5"
-  },
-  {
    "t": "Jayden Bogle’s Aston Villa assessment and insight on team’s mentality",
    "s": "",
    "date": "2026-12-23",
@@ -1327,6 +1320,13 @@
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-noah-okafor-ethan-ampadu-brenden-aaronson-gabi-gudmundsson-anton-stach-jean-matteo-bahoya-9519834",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/22/19/39/01MA7MJ15C30TNG6X9FYVK4HP4.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
+   "t": "Triple Leeds blow with star pair doubtful v Villa but attacker boost in team news",
+   "s": "",
+   "date": "2026-12-23",
+   "src": "Yorkshire Evening Post",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcVJ4X18wdldvd1BSU2l4U05NRmNGajk5VkRsY2FUYVhvdDJpLWtfNnAyR0dQam0tTkJSTzBYcE5aX2JXSzEyLW1ZakUwaFp1Nmd4UUpwRFF4cERSUVQ3UjhiTU9VNHlPZ2g4SXEzY2xLRGFxVWlaVXVWcEQ0QWQ0RC03aS1LMUg0aGZNY1VQRDBCNWN6R09aMndqOEI4UHF6bHdpZGJUeU1LY0lDdm51Q2UwT1NGWi11Vy1pSUlnUGtzRW85RWZ2SVM0WC1DZ21GQ2Vab1pFNmFUQW1WNDhQQUNtd3pTNjI2TlVoTTlSbmZlckYzVllaV2hzTXlzVG9NdUZ2QjhHY0o?oc=5"
   },
   {
    "t": "Man City boss makes James Trafford Leeds United transfer admission amid Gianluigi Donnarumma mistakes",
@@ -1950,7 +1950,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 23 Dec 2026"
+  "tableDate": "Updated 24 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2457,7 +2457,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 23 Dec 2026"
+  "tableDate": "Updated 24 Dec 2026"
  },
  "history": [
   [
@@ -3263,69 +3263,9 @@
  ],
  "videos": [
   {
-   "id": "1iu7Fjm_b4c",
-   "t": "Leeds United In Talks For £33m Star?! | El Khannouss, Dan James & Barcelona",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "F29vtSP5nBo",
-   "t": "The Leeds View Podcast | Fulham Review, Aston Villa Preview | A Leeds United Podcast",
-   "ch": "The Leeds View",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "P_6CZYl2Lhg",
-   "t": "FE’LEEDS NAVIDAD! The Brocast Christmas Special",
-   "ch": "Leeds Bros",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "g7juLMG2URE",
-   "t": "Okafor RETURNS! | MAJOR Leeds BOOST! | Gudmundsson Injury! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "NuHfmrz3tKY",
-   "t": "ABSOLUTE GUFF! - Farke Confirms TERRIBLE Squad News! 🤬",
-   "ch": "One Leeds",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "F7_scRdgWzQ",
-   "t": "Key Players Out: Why Aston Villa Are Leeds United’s Toughest Test So Far",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "16wKawUoCkE",
-   "t": "Aston Villa vs Leeds United Live Premier League Match Reaction",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "xpfTPs_QE5I",
-   "t": "🚨 Leeds United Facing MAJOR Injury Blow😱… But A Surprise Boost?!",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-23"
-  },
-  {
    "id": "3wt4F7ZiV9o",
    "t": "Daniel Farke pre-match press conference | Aston Villa v Leeds United | Premier League",
    "ch": "Leeds United Official",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "FP3OLQ9crTQ",
-   "t": "Dan James Interest, How Much Can Leeds Spend? & Baumgartner & El Khannous Links | Leeds United News",
-   "ch": "The Leeds View",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "6l5t9dW9nMI",
-   "t": "🚨 EXCLUSIVE: Leeds United Target £35M Bundesliga Star!🔥",
-   "ch": "Imagine Not Being Leeds",
    "date": "2026-12-23"
   },
   {
@@ -3335,142 +3275,10 @@
    "date": "2026-12-23"
   },
   {
-   "id": "5ZKdEkwdU5c",
-   "t": "ASTON VILLA vs. LEEDS | Big Match Preview & Predictions",
-   "ch": "All Leeds TV",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "ZlVp19JpeXE",
-   "t": "Leeds United Can't Drop Sean Longstaff Now",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "unvxzZjmfiY",
-   "t": "WOW! | Villa's Midfield Injury CRISIS! | Simon Jordan MAJOR Leeds Verdict | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "1uefYkucsZk",
-   "t": "\"European Bound\"! | Carra and Neville HUGE Leeds Verdict! | Trafford Speaks Out! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "RtvCLBO0Fxs",
-   "t": "Neville & Carragher Pick FOUR Leeds Stars! And ZERO Man United!",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "ukyUGyrqrAM",
-   "t": "Dreams Of Europe: This Is Leeds United’s Biggest January Transfer Window In Years",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "40xNlK155HA",
-   "t": "THE ZOLTAN GERA INCIDENT | FAN REACTION! | Propaganda",
-   "ch": "The Square Ball",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "_luEwPW6txE",
-   "t": "Leeds Sounded Out Richarlison, Burnley Embargo Ramazani Impact, DCL Chance Data| Leeds United News",
-   "ch": "The Leeds View",
-   "date": "2026-12-22"
-  },
-  {
    "id": "A_VYm7Nbn1M",
    "t": "Outrageous DCL flick! | All The Angles",
    "ch": "Leeds United Official",
    "date": "2026-12-22"
-  },
-  {
-   "id": "Y-AFxSR3URM",
-   "t": "WE NEED A LITTLE CHAT LEEDS UNITED FANS...",
-   "ch": "One Leeds",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "HRG23HgqpGU",
-   "t": "BEST CHRISTMAS EVER? Leeds United 3-0 Fulham LIVE recap plus Q&A!",
-   "ch": "LeedsAllOver",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "9Cj9CD9Hc98",
-   "t": "We Haven't Seen The Real Anton Stach Yet",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "WZo83d38Ndo",
-   "t": "Leeds Are TWO Points Off the Top Four! How High Can We Go? | The Final Word LIVE",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-21"
-  },
-  {
-   "id": "bNOFzDV8hCw",
-   "t": "🚨 LEEDS MAKE SHOCK RICHARLISON CONTACT!? 😲 | DAN JAMES STAYING PUT? | AMPADU REPLACEMENT!",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-21"
-  },
-  {
-   "id": "Is0rpe6EKEQ",
-   "t": "BEREN CROSS: FIFTH FOR A REASON | The Square Ball",
-   "ch": "The Square Ball",
-   "date": "2026-12-21"
-  },
-  {
-   "id": "Au-KqzQoz4Q",
-   "t": "Calvert-Lewin Just Overtook Five Leeds United Legends",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-21"
-  },
-  {
-   "id": "lOukHmnuxoQ",
-   "t": "Leeds United's January Moves, DCL, European Charge! | 5 Things We Learned 🚨",
-   "ch": "One Leeds",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "lWMgbmGErg4",
-   "t": "Leeds 3–0 Fulham, Player Ratings: Calvert-Lewin & James Run Riot",
-   "ch": "All Leeds TV",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "IdJeAaE0M4k",
-   "t": "DCL ON FIRE! Leeds United Fifth After Beating Fulham",
-   "ch": "Joe Blackburn",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "TALs7pxu7gY",
-   "t": "Match Reaction: Leeds United 3-0 Fulham",
-   "ch": "Leeds Bros",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "OmH7amCAl7U",
-   "t": "SCENES AS LEEDS BEAT FULHAM 3-0 | FAN CAM",
-   "ch": "All Leeds TV",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "ud2OBzYUrCY",
-   "t": "Match Reaction: Leeds United 3-0 Fulham",
-   "ch": "The Square Ball",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "eJBgieQc3-k",
-   "t": "LEEDS UNITED 3-0 FULHAM | DCL BRACE, ANOTHER CLEAN SHEET, TOP 4 IN THE PREMIER LEAGUE! - Reaction!",
-   "ch": "Ollie Ward",
-   "date": "2026-12-19"
   }
  ],
  "historySrc": [
@@ -3500,109 +3308,21 @@
   "Manchester United": "LLWLL"
  },
  "shortsCheck": {
-  "iVySu3gPSqc": 0,
-  "4iql4RGll5I": 1,
-  "WZo83d38Ndo": 0,
-  "_eARNEXMLOA": 0,
-  "Is0rpe6EKEQ": 0,
   "pMRjzNvhQJM": 0,
-  "c-wgVwmhehU": 0,
-  "sX6E_2u7l3E": 0,
-  "Au-KqzQoz4Q": 0,
   "nyccGI4BiC4": 1,
-  "2b5_gpqNDYM": 0,
-  "x60Mfy2mnPU": 0,
-  "VueeLgU5oxM": 0,
-  "eTAmmEPMxUY": 0,
-  "rHJwiPXcpII": 0,
-  "xfKe5RiNWAI": 1,
-  "JgkumjjGSto": 0,
-  "lOukHmnuxoQ": 0,
-  "LvOyJYVMytg": 0,
-  "lWMgbmGErg4": 0,
-  "zNnWeL4Dw0g": 0,
-  "IdJeAaE0M4k": 0,
-  "TALs7pxu7gY": 0,
-  "OmH7amCAl7U": 0,
   "zd6DDfOrm78": 1,
-  "3tq11jSlRsk": 0,
-  "ud2OBzYUrCY": 0,
   "9oUBWbMhKQY": 1,
   "jNvRY4uc3QM": 0,
   "11SEUgriauI": 0,
-  "Kctblv6l3gQ": 0,
-  "MPpEY9gnXhY": 0,
-  "EcFzqZLIHTA": 0,
-  "-KhyqFi-ljU": 0,
   "pC19JpkotUc": 0,
   "4fx41mHVhHA": 0,
-  "eJBgieQc3-k": 0,
-  "f33Cwocq3kw": 0,
-  "zNzzQphLYms": 0,
-  "j14NtYe0XLg": 0,
-  "qnKuQVNAFXs": 0,
-  "SKE8DOJOpUo": 0,
   "iE6SQjTPhOw": 0,
-  "DL5wkLtmass": 1,
-  "qZCCj6rZivg": 0,
-  "02ygekpdfAA": 0,
-  "AVXZ0DuCzXs": 0,
-  "ENdxCdOat5Y": 0,
-  "g_yGQHmBdtQ": 0,
-  "GxNClKNw8jw": 1,
-  "HgdCLVa999U": 0,
-  "Xwa4vL-z-5k": 0,
   "xY45J70GsRU": 1,
-  "1afUNsN_2zQ": 0,
-  "ZsmzxVTogqM": 0,
-  "tfjGS0KkqWw": 0,
-  "Qnm29ctAYTc": 0,
-  "-M2YGGLgoSk": 0,
-  "sms7is7Z7Os": 0,
-  "9q_2hIQWbtM": 0,
-  "GX3vzJ-yE0U": 0,
-  "zeKW2B5l0ic": 0,
-  "iifjmqW-Tu0": 0,
-  "JmvooFIU5GE": 0,
-  "66pbA9cf9yU": 0,
-  "ziE0pkucEFU": 0,
-  "cO902e5cAy0": 0,
-  "H2Ch5eAPaXU": 0,
-  "IU-UgMsmeSE": 0,
-  "tLGGKw6UFkc": 0,
-  "bNOFzDV8hCw": 0,
-  "HRG23HgqpGU": 0,
-  "1uefYkucsZk": 0,
-  "zJ574TbS71M": 1,
-  "9Cj9CD9Hc98": 0,
-  "ghFYtFJLcjs": 1,
-  "CAKQ8cFMBKU": 0,
-  "OsB0Ws6BuEY": 1,
-  "RtvCLBO0Fxs": 0,
-  "ukyUGyrqrAM": 0,
-  "40xNlK155HA": 0,
-  "_luEwPW6txE": 0,
   "A_VYm7Nbn1M": 0,
-  "Y-AFxSR3URM": 0,
-  "unvxzZjmfiY": 0,
-  "5ZKdEkwdU5c": 0,
-  "JE4fmeVDha4": 1,
-  "X327URAyHpc": 1,
-  "6l5t9dW9nMI": 0,
   "aQCK_R9-Xso": 0,
-  "ZlVp19JpeXE": 0,
-  "VDtcyQCAtcg": 1,
-  "g7juLMG2URE": 0,
-  "NuHfmrz3tKY": 0,
-  "F7_scRdgWzQ": 0,
-  "16wKawUoCkE": 0,
-  "xpfTPs_QE5I": 0,
   "3wt4F7ZiV9o": 0,
-  "FP3OLQ9crTQ": 0,
-  "1iu7Fjm_b4c": 0,
-  "F29vtSP5nBo": 0,
-  "reSqCz2A48s": 1,
-  "P_6CZYl2Lhg": 0
+  "PtggYA1mf5w": 1,
+  "k3X7HRXa2kY": 0
  },
  "plHistory": {
   "seasons": {
@@ -5598,7 +5318,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-23T22:21:28.845Z",
+ "updatedAt": "2026-12-24T02:49:56.050Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5625,6 +5345,12 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVlQVkpYOXo0Z3R2Y25QSDF6Q1Y3dllqN3FtMUdscGhKR1ZLSmRGN2t1VEdjUW5qNmxwYU45OFZYcUE2aU9WWURGeXdyTldiNmNQaUVwZ2RUUHc5NVJqR0dKRU1lXzZUQ1VycllmM2FqRGVXSGFja3ZtOFBNbFg4V1pnS3dER2FzeEtfU1RMSnplQ01wc0o5cUJzZ0QyYjdyeG9QNXdxaXJkaDVlbEhCOXlDa2FlUQ?oc=5"
    },
    {
+    "t": "Leeds United v. Fulham",
+    "date": "2026-12-21",
+    "src": "USA Network",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BdmlSdW9FTUhieGhYVGloQWdQUWdOQlN2Q1d0MTNFZkRKcVZxMllWc0ZERHVwRGo2WFpKc2lqQ0dXd19weWxTQ3p4ZGZ3RkxwLUY2YW13X0hiYWpJZ2RkOVpYc2ZaUEpIVFVoSllxNUI2WWc?oc=5"
+   },
+   {
     "t": "Daniel James reaches new Leeds United apex vs Fulham after rough 18 months - this is how",
     "date": "2026-12-21",
     "src": "Leeds Live",
@@ -5647,63 +5373,8 @@
     "date": "2026-12-21",
     "src": "BBC",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02aHowRDlVMnBpd1JXLU01UXRjdkQ5WVRYSkFKWk83anJjZHpQR0U2dVhIUFZaekVGY3l4YVVsNW93UkZCRm5kbTlxS0N1b2Y2bEJHbzNFY2U4TE5PZ3FCVnZfWUNrWWNf?oc=5"
-   },
-   {
-    "t": "“Needed” - Leeds fans on win vs Fulham, harsh observation and historic feat praise",
-    "date": "2026-12-21",
-    "src": "Yorkshire Evening Post",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVyQ1c0bllBdy15Z04zX25HRFVCUGNFOVAyTVdfRUlPMDdqSlc1akh1X1dYc19ZSE8temQ2XzQxb3BNWDlyb1VCYkdGUVpCZ3A1MXg1bzQta3hBSVRqbnQwRWZoclN6TXdXUk9maFQ2MnlQaERGMW92R0I5MkdQYWFNV3pFNFJfQkNGekJoMXJHemh3M2g2a0dFQ2lKZHk5U2l4MExSYVRXNFRHeE0tVFFoNVNKNjg?oc=5"
    }
   ],
-  "videos": [
-   {
-    "id": "F29vtSP5nBo",
-    "t": "The Leeds View Podcast | Fulham Review, Aston Villa Preview | A Leeds United Podcast",
-    "ch": "The Leeds View",
-    "date": "2026-12-23"
-   },
-   {
-    "id": "HRG23HgqpGU",
-    "t": "BEST CHRISTMAS EVER? Leeds United 3-0 Fulham LIVE recap plus Q&A!",
-    "ch": "LeedsAllOver",
-    "date": "2026-12-22"
-   },
-   {
-    "id": "lWMgbmGErg4",
-    "t": "Leeds 3–0 Fulham, Player Ratings: Calvert-Lewin & James Run Riot",
-    "ch": "All Leeds TV",
-    "date": "2026-12-20"
-   },
-   {
-    "id": "IdJeAaE0M4k",
-    "t": "DCL ON FIRE! Leeds United Fifth After Beating Fulham",
-    "ch": "Joe Blackburn",
-    "date": "2026-12-20"
-   },
-   {
-    "id": "TALs7pxu7gY",
-    "t": "Match Reaction: Leeds United 3-0 Fulham",
-    "ch": "Leeds Bros",
-    "date": "2026-12-20"
-   },
-   {
-    "id": "OmH7amCAl7U",
-    "t": "SCENES AS LEEDS BEAT FULHAM 3-0 | FAN CAM",
-    "ch": "All Leeds TV",
-    "date": "2026-12-20"
-   },
-   {
-    "id": "ud2OBzYUrCY",
-    "t": "Match Reaction: Leeds United 3-0 Fulham",
-    "ch": "The Square Ball",
-    "date": "2026-12-19"
-   },
-   {
-    "id": "eJBgieQc3-k",
-    "t": "LEEDS UNITED 3-0 FULHAM | DCL BRACE, ANOTHER CLEAN SHEET, TOP 4 IN THE PREMIER LEAGUE! - Reaction!",
-    "ch": "Ollie Ward",
-    "date": "2026-12-19"
-   }
-  ]
+  "videos": []
  }
 }
