@@ -1224,11 +1224,33 @@
  ],
  "news": [
   {
+   "t": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
+   "s": "The Leeds United players will be doing everything from spending time with family to eating Swiss cheese before focus turns to Aston Villa",
+   "date": "2026-12-25",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/23/16/01/GettyImages-2308412994.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "Unai Emery on Boxing Day bout against Leeeds",
+   "s": "",
+   "date": "2026-12-24",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0MwT0p3UVBWN3BvRFZHelN5VHYxS0xWUi0za25HM29scFNOMlNKUmlVT3dTSzVWNjlwWTdrUGlKZnU2NzR1NTNqcDFmYWpaUHB4QkVpWmJISkFKYlJYOG9QcXh4Ui1vQWpxU2RYekhtM3ppMDlJYVZZR2tMSUh2MFZ6VHZJcG9KbGZ3MVJtMkZuUGlieVBvOA?oc=5"
+  },
+  {
    "t": "Aston Villa v Leeds United: Key stats and talking points",
    "s": "",
    "date": "2026-12-24",
    "src": "BBC",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NE9SY0hyOU9aYmk0LTFJTmxEVERpcElhNGJEU0FEWUNxdFdpRXZWa3VHTHQ5R2RadHZvdHk1cXFVWEhYU2pfMkR0ZnJsNWs1U2stTVVZckd5NjM2WEpnb095aFpQb3Ji?oc=5"
+  },
+  {
+   "t": "Preview: Aston Villa vs Leeds United - prediction, team news, lineups",
+   "s": "",
+   "date": "2026-12-24",
+   "src": "Sports Mole",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjBWVFh3azZLVDJRMTJCNVpQVlpHNC1pNzNkZlJOX3UtSExySmZDczdnY2ttdDkyT2t1eGJiSUxaWjJaTzgyS3M4N0p1R0tUN2Z5OHFYREVhRWRfWEozTjMwYkgwZDdpblZpLWk5YldxWnlaVkRfckl3WWVqLXhxUTVJdzMyWjh4RHJWQ0EtbnpqWjNuRElna1QxU3RGYi1fYXIwTXg5eHo1SGpTd1hoaWxRNTJYRkhjcTU4?oc=5"
   },
   {
    "t": "Leeds United vs Crystal Palace Match Preview & Report | 2026/2027",
@@ -1244,20 +1266,6 @@
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-predictions-9525863",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/09/28/12/2026_09_28_11_29_32_664_ASH_70692D80C9B34233AFD0859225DD5BAD.JPG?width=1200&auto=webp&trim=107%2C0%2C542%2C0"
-  },
-  {
-   "t": "Unai Emery on Boxing Day bout against Leeeds",
-   "s": "",
-   "date": "2026-12-24",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0MwT0p3UVBWN3BvRFZHelN5VHYxS0xWUi0za25HM29scFNOMlNKUmlVT3dTSzVWNjlwWTdrUGlKZnU2NzR1NTNqcDFmYWpaUHB4QkVpWmJISkFKYlJYOG9QcXh4Ui1vQWpxU2RYekhtM3ppMDlJYVZZR2tMSUh2MFZ6VHZJcG9KbGZ3MVJtMkZuUGlieVBvOA?oc=5"
-  },
-  {
-   "t": "Team news for Leeds encounter",
-   "s": "",
-   "date": "2026-12-24",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmtvSmpqM0xoLTNrMUxLZmtLTTF5S3QxSTN5cFBOVzdQc09uLVpYR3pHQko5Z2VwZXZrODRTaGh6bTJPVkNXbzhIc1F3QmpOSnhYVEF4aFd0aTRkZEdzN3ZlUEhjVFBSajRGSU51S1U4SDRvWlZtZTJPWnQzY1hWSzRJazhqbTE3VHNNOQ?oc=5"
   },
   {
    "t": "Triple Aston Villa injury update as Unai Emery drops honest verdict on Leeds United and Daniel Farke",
@@ -1280,6 +1288,13 @@
    "date": "2026-12-24",
    "src": "BBC",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOVlCUVpMTFl0SWs1VHNENHdTOVdvbzdacXJzUmlEWThxRzhoMmdoUFRBQ1JSNmhuWlN5bmpHeC1IR1FUVm15Wm5rMkphRzY2V2lCN0tVX1lURGtLQndvNEN1b3Q3NGxOVFNtM2VCV0VmNndhV2JIY3RpY3c2dE9MVVNrMV9jR2NSQk1JZ1JpNTVta2hOOFdwUmFlQXpjU2NwMkkyUm54cE1XMHUxREFBZDZkaGZoeE9PREszRHE2b21xaVZ2dFVJS3k4NEdMNko5NENsYlkzRmVnU0pEcmRqSWZtYWp1TUthM0JuOXoyOTdjUQ?oc=5"
+  },
+  {
+   "t": "Team news for Leeds encounter",
+   "s": "",
+   "date": "2026-12-24",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmtvSmpqM0xoLTNrMUxLZmtLTTF5S3QxSTN5cFBOVzdQc09uLVpYR3pHQko5Z2VwZXZrODRTaGh6bTJPVkNXbzhIc1F3QmpOSnhYVEF4aFd0aTRkZEdzN3ZlUEhjVFBSajRGSU51S1U4SDRvWlZtZTJPWnQzY1hWSzRJazhqbTE3VHNNOQ?oc=5"
   },
   {
    "t": "Leeds United fans in full agreement with Aston Villa verdict amid ‘key’ absence and injury question",
@@ -1326,20 +1341,6 @@
    "src": "Leeds United",
    "url": "https://www.leedsunited.com/en/news/viduka-roofe-stach-leeds-best-goals-against-aston-villa",
    "img": "https://images.ctfassets.net/phva2knh4vy5/4yeNbp9PQsymYBcFzzQ6sz/355604265d4aab24b66d84a02abe9127/Stach_Villa_Feb_26_Celebration_02.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Bogle asked who is most competitive in Leeds United training",
-   "s": "",
-   "date": "2026-12-24",
-   "src": "Leeds United News",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMjNPRmhSRV9oOVF2THVWM0wwT3Byb3FjYVFteHk2MWtLdm1XZWRjS3FTbTlNSUlEYzV1NHNyZDl2OVIwbWRXdXBoUVFQUmZQUmJudTJ6dDVOc3pVVkQxTXVDVVdtc2JLZEVNNndieGJnREc3d0M0VC16RTE3VFlEcGZuNHBvNm5TWndGYUZGbm05YWY4SXAtMG9VVlRKMzZNQ3ZoeDluTUpGcXZFS2NwTTZXUm5hSnMySVR0NA?oc=5"
-  },
-  {
-   "t": "Matchday Guide: Aston Villa v Leeds United",
-   "s": "",
-   "date": "2026-12-24",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWc0SmhWc3BlR2Z3RkJway1adjh2cnk4QzFqSWtNOVBsT2hkZ1ZsYUFWQ0xCdXFmRHNOSGdlUmM4YjNQVTZNeWhxMUk4aVctOWpsM18tNUxaSGZGTGx0b1FfS2RYRmEtUVZ5UTh0Uk4ySkFvb1RXS3ZEcG9tSDZUSUZWaktqRUl4Rldtay10WVozWml2Z1dPUEp3QW5VeDZqTU9qOXlR?oc=5"
   }
  ],
  "match": {
@@ -3261,6 +3262,30 @@
  ],
  "videos": [
   {
+   "id": "Bj995MGSt00",
+   "t": "We Checked Every Leeds January Rumour",
+   "ch": "Football Stories with Jack Sterling",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "4wqx7QUzBhM",
+   "t": "Leeds' 40m MEGA January Transfer Budget! | Gallagher Transfer Talks? | Leeds United Transfer News!",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "lnZ81Oy8o2g",
+   "t": "OKAFOR BACK, WIN COMING? Leeds United Prepare for Villa Battle",
+   "ch": "Joe Blackburn",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "dcxowBxRw2s",
+   "t": "MERRY CHRISTMAS!! Aston Villa v Leeds United - Everything you need to know!!",
+   "ch": "LeedsAllOver",
+   "date": "2026-12-25"
+  },
+  {
    "id": "BhRarEkUrls",
    "t": "🚨 £40M JAN WAR CHEST?! El Khannouss, Gallagher & Baumgartner IN?! | James & Gruev OUT?! MERRY XMAS🎅",
    "ch": "Imagine Not Being Leeds",
@@ -3270,12 +3295,6 @@
    "id": "7owTDnGR1yQ",
    "t": "Can Leeds End Villa’s 12-Game Unbeaten Run?! | Aston Villa v Leeds United Preview",
    "ch": "JUSTJOE Football Show",
-   "date": "2026-12-24"
-  },
-  {
-   "id": "4wqx7QUzBhM",
-   "t": "Leeds' 40m MEGA January Transfer Budget! | Gallagher Transfer Talks? | Leeds United Transfer News!",
-   "ch": "The Leeds Lens",
    "date": "2026-12-24"
   },
   {
@@ -3435,12 +3454,6 @@
    "date": "2026-12-22"
   },
   {
-   "id": "9Cj9CD9Hc98",
-   "t": "We Haven't Seen The Real Anton Stach Yet",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-22"
-  },
-  {
    "id": "Is0rpe6EKEQ",
    "t": "BEREN CROSS: FIFTH FOR A REASON | The Square Ball",
    "ch": "The Square Ball",
@@ -3456,18 +3469,6 @@
    "id": "IdJeAaE0M4k",
    "t": "DCL ON FIRE! Leeds United Fifth After Beating Fulham",
    "ch": "Joe Blackburn",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "TALs7pxu7gY",
-   "t": "Match Reaction: Leeds United 3-0 Fulham",
-   "ch": "Leeds Bros",
-   "date": "2026-12-20"
-  },
-  {
-   "id": "OmH7amCAl7U",
-   "t": "SCENES AS LEEDS BEAT FULHAM 3-0 | FAN CAM",
-   "ch": "All Leeds TV",
    "date": "2026-12-20"
   }
  ],
@@ -3580,7 +3581,11 @@
   "Pto1u3YisHw": 0,
   "7owTDnGR1yQ": 0,
   "8CXMgftV3MM": 1,
-  "BhRarEkUrls": 0
+  "BhRarEkUrls": 0,
+  "Bj995MGSt00": 0,
+  "VchDOA5FLTQ": 1,
+  "lnZ81Oy8o2g": 0,
+  "dcxowBxRw2s": 0
  },
  "plHistory": {
   "seasons": {
@@ -5576,7 +5581,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-25T01:57:59.739Z",
+ "updatedAt": "2026-12-25T08:27:40.825Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5656,18 +5661,6 @@
     "id": "IdJeAaE0M4k",
     "t": "DCL ON FIRE! Leeds United Fifth After Beating Fulham",
     "ch": "Joe Blackburn",
-    "date": "2026-12-20"
-   },
-   {
-    "id": "TALs7pxu7gY",
-    "t": "Match Reaction: Leeds United 3-0 Fulham",
-    "ch": "Leeds Bros",
-    "date": "2026-12-20"
-   },
-   {
-    "id": "OmH7amCAl7U",
-    "t": "SCENES AS LEEDS BEAT FULHAM 3-0 | FAN CAM",
-    "ch": "All Leeds TV",
     "date": "2026-12-20"
    }
   ]
