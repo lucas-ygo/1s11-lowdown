@@ -4,12 +4,6 @@
  "manager": "Daniel Farke",
  "fixtures": [
   {
-   "d": "2026-12-26 12:30",
-   "opp": "Aston Villa",
-   "ha": "A",
-   "comp": "Premier League"
-  },
-  {
    "d": "2026-12-29 19:30",
    "opp": "Hull City",
    "ha": "A",
@@ -685,13 +679,23 @@
    29
   ],
   [
+   "Aston Villa",
+   17,
+   7,
+   7,
+   3,
+   31,
+   23,
+   28
+  ],
+  [
    "Leeds United",
-   16,
+   17,
    7,
    6,
-   3,
+   4,
    22,
-   12,
+   14,
    27
   ],
   [
@@ -702,16 +706,6 @@
    3,
    29,
    17,
-   25
-  ],
-  [
-   "Aston Villa",
-   16,
-   6,
-   7,
-   3,
-   29,
-   23,
    25
   ],
   [
@@ -1084,18 +1078,6 @@
    "issue": "Knock",
    "ret": "50% chance of playing",
    "s": "doubt"
-  },
-  {
-   "name": "Noah Okafor",
-   "issue": "Thigh injury",
-   "ret": "50% chance of playing",
-   "s": "doubt"
-  },
-  {
-   "name": "Jean-Mattéo Bahoya",
-   "issue": "Groin injury",
-   "ret": "75% chance of playing",
-   "s": "doubt"
   }
  ],
  "injurySrc": [
@@ -1224,6 +1206,109 @@
  ],
  "news": [
   {
+   "t": "Gruev scores 'calamitous' own goal to double Villa lead",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "TNT Sports",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSmtTNFJfd09jX01pOWJLZF9FMHk4MUxJVE1KLUhicGROSW9QOERfdmc3YThJV3dmYm4yb01Qc29aWVc0VWYtRnRMOVZ6M0p1VzNKZmhsMmttTktxbk1SVDN3OXluWDNVSWY3aXI2RXBpZGNpdnVNSVF1UGM1aHRyQ29CZExhSWpaX1MzOVhkMGp2MDdqcXllZGJpV0ZtZ2MwSkRoX2NQWjMtVGZndmFiRlY2M2dObFk1NWhJV3d2c0p5R2x6ZDA4S2NqeWtuUXNmYWVEOGpqYWxMQ09mSExmTm9B?oc=5"
+  },
+  {
+   "t": "Farke describes challenge of managing expectations at Leeds - 'You have to play it cool'",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "TNT Sports",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaW1YbWx4Q3pIRjlxcWxLYlBrVU1tWl8xSU9JZjhlTDVXbV9tTGJQVzRTNUtXc3ZLYkhfZmd2N0ZYQmo2TFBFb3J0YktBSlZ5d0FqMW1LbGlBdkcyWUpFQlpXTTIyMmZPclRpemprZGY4ZmxvVTNLdmJhVmM3X0VfQ3ZqMGtXMFdiNlpEb2Etbk9lNjViTlZWSi05eHFRUG1UVy11eW55S0tyVGxlNXJlT0IyUTV4ZUNNUU1UVkJ3OE1ZWEVxb1YwRWpXV2gyVkxPX3liSnFaQXI4NVFzdkxMalpXR0tWZ3hKVGN3VmJLOGJCcjdiWDhfWXRWeFRNUGJHUC1UNGhOcHc4b1JtZnRiZXRKTFRwV2QwWXR5emNrclM1TV90?oc=5"
+  },
+  {
+   "t": "Aston Villa vs Leeds Stats: Premier League Live",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "Opta Analyst",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHdaYVVmWFl2aDFaWFZfSGM2ZUJDbnpPdnZxYURQVlRsa1ZFdnVhRzJ5WnF0OUxUNG42d2wyblA1Z1MyUFpYdE80WHZIbENaUFBfYlVRZURzd1dUMjh5NUdkbVFGTG9pM2RuY2l4SG9zdzBDaFFhZTNzdWV6REg0a05xTEdiV1R3WV9HcnUwUXB1RVU?oc=5"
+  },
+  {
+   "t": "Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/muharemovic-explains-why-hes-relishing-frenetic-festive-fixture-list-ahead-of-villa-clash",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/5ZmUUeCdbj2RlGdB7VasQ2/7da35970134cfcb2adbdcc8e4c066be4/tarik_arrivals.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Three changes to face Leeds",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR2pHcnpBSFpDei1TZ0JyZWxPcEFfRW5pdk9vUUpERHUyOXZNOW1fZmJ5YXhKeGFUaUlJV0dtV0l0cG5uajVtZi05OWNIRnNCekc3MEx1bDBJWEQ4VG1Xa0VBa0xwZDh1TUd2OEQ0Wk1JaFE1ZlRFRzlwU2pZNFhWaUUzMGs?oc=5"
+  },
+  {
+   "t": "Aston Villa v Leeds United confirmed lineups and team news",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "news.bet365.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0xmMU9uWjNTTHh5UVZtU21OZ2w4Z190VUxfTmNwcWRsakJWcmFOdVQwRlIyb2RseDZWcThVdk52U3k5bkotOUlBNVU1M0RvYmZuY082NngwNDhrYURQT2lKMTRYMGxoRkkxXzQtMk94dldtcktJUThyYzJ5MGg5MEFuX280MWtXa0toNG8zbXJoYjBoYTBPQ2luQ0FnbDdocjB3YUtKWnZaeVBKQ2lIVWFRUmpKNFU?oc=5"
+  },
+  {
+   "t": "Leeds United team news vs Aston Villa with decision taken on three injury doubts & Ethan Ampadu replacement",
+   "s": "Leeds United’s Boxing Day clash at Aston Villa gets underway at 12.30pm",
+   "date": "2026-12-26",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/23/16/01/GettyImages-2308412994.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "Daniel Farke makes two changes at Villa due to injury and suspension",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/3miriyDJvjycxfVvwtOLOD/e010e0aa4eb90686f39b6a66ed282695/jj_arrivals.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "How to watch Aston Villa v Leeds United: Live stream, TV channel, kick-off time and head-to-head stats",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "news.bet365.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZXdtczlUbnJhakJMdnR5b1BLRXQ5cnJ4VkozOGF2NFZxRkNYb3pYbWpxRF9lcW03X2k3aEdxTU12WHFsWU1SSmt4YWhCdXpVZExBRDJCZUJ4NFZkRTNVaUZzZ1paYU1yWUtiU2tsV0tFMWZKRXZKRDJCYW1HaW1nc0xCZmZrcUtjdDliQ2x0UVNlckx5SURlYnM4SjJjMEtEenhrR2lDVS16dHpqZnFXaFoyNzhLakJmeUwwRGpCQ2R4TDVXQVUyZmFGTjJJT29nVFZfZGx1bjJaNmNoVEY2XzZYS3E1Vzd1QjBfNnFB?oc=5"
+  },
+  {
+   "t": "Villa still two up after nightmare Leeds own-goal LIVE!",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+   "img": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg?20261226130545"
+  },
+  {
+   "t": "How to watch Aston Villa vs Leeds United for FREE: Live stream details",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "FourFourTwo",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHRCQVlfTUtYdVNoR1hVVUpTTmotLWJDWTFqdzVCcHlPaElicjF4SW03LUtBNnNmQVhFdGE4Y2hMNTc5X1pYenA0endtdGVYd3hhM25Sc180TDUzajFEcFFyeFByb2R2LXpVek5uaDBoRVV2S0dhSk9xME9acnNiaDBiYjBoSTViQmRkYXJ5MDFWeHZLbjcxdTVwNGN3VG5WZDhj?oc=5"
+  },
+  {
+   "t": "Aston Villa vs Leeds United live: Updates from Villa Park, Noah Okafor back on bench, TV details",
+   "s": "Team news as Leeds United take on Aston Villa at Villa Park.",
+   "date": "2026-12-26",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/25/10/45/GettyImages-2294860367-(1).jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "Aston Villa vs Leeds United predictions: Premier League bet builder, tips and odds",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "The Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWhYZjlFUVlBY2FyTGtaZzBEdHJadXgxcWNnTDZjUldsTF9hNUI5ZWpTRnZsOWNIWmU4RHVRVjNYNG9LOEd0aVV3SGZSWUFPeEpUN002X1d3T29FSUVKWUg0NHllX215b0Rta0l6cnFtTE5tSWM2TS1BSHNxUjB2Nnd3YWhTQkZ4dnRkSWlvYWkwX0pIcHZrdkt3?oc=5"
+  },
+  {
+   "t": "'Everyone wants the sky from Leeds, and we're prepared to do our best to give it to them'",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "Yorkshire Post",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdDVuSk5hSFVRSDI5SFpSX1owbnFtNzN4Z0lRUDNBdEo1TWlXWlhmMDRjeEt2TFR3aW1keGh5azV2djV0LWFjSXA2cUxpblphQlIycFdkN0pWUk85a2RCVE41eUZoTUFjRnpmWS1jUkhyVmphdzNBY19pMTRfN2hPWl9OVGV3SEhuUnJ4OU9HWGxYVHZqcFIxSlIwX0dtU084LTJWRnlRNmtYcHMyRnRZZzRSZzNQMkJrVFNaVzVHT0lXb3k5MGxNTVREa2d2TVVaNDdDQkxtZ21fWDVCdFAxQUVaNFl6dVpNc25WSDF6Z3BfMGtLeDBVWEpaMlloMmRpbnRaa01MRUhUVkg3cllfd0xFVEk1eEx6RXBMM3NMbFdFMzZROUxyUUh1WQ?oc=5"
+  },
+  {
    "t": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
    "s": "Leeds United head to Villa Park this afternoon looking to go fourth in the Premier League",
    "date": "2026-12-26",
@@ -1232,243 +1317,96 @@
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/24/10/45/GettyImages-2306211073.jpeg?width=1200&auto=webp&trim=53%2C0%2C0%2C8"
   },
   {
-   "t": "Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
-   "s": "Inside Elland Road host Chris O’Connor puts Leeds United Under The Spotlight 🔦",
+   "t": "Aston Villa vs Leeds United: Prediction, Tips and Odds | Premier League",
+   "s": "",
    "date": "2026-12-26",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/why-2026-has-been-the-best-year-to-be-a-leeds-united-fan-in-decades-9520068",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/21/15/25/01MA7M6166CPFBJZSN3WRNNCAS.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-  },
-  {
-   "t": "Norwich City broke Leeds United hearts with Jonny Howson transfer swoop",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Football League World",
-   "url": "https://footballleagueworld.co.uk/norwich-city-broke-leeds-united-hearts-with-howson-transfer/",
-   "img": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/copy-of-copy-of-copy-of-flw-fi-3000x1500-2026-12-08t235951-990.jpg"
-  },
-  {
-   "t": "Stefan Borson shares promising Leeds investment verdict amid '£20m' reveal",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Football Insider",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2FvZTd0VFdRTmJZUnpXQlBaRERHNDVBeFhOcjVvbk1UZXg1U3RWcnM0OHdhMnlXYS1vVlpLUS1IbURRc0M0V3FIR3NxLWZwT2g0UmRhSnJVMWhXYjFsUnE4MFJGX25JV2NLWHhZTUV1VU9nc3lrWlo0QVkxY3ZvWkNtcU9fSWtKdGt1REVhaVZFaVNIU1lzZGNqR3RwYndWZmRSVFhzYnJQY0dVR1E5ZS15WWpmTXBZckpz?oc=5"
-  },
-  {
-   "t": "Aston Villa v Leeds: Whites 'would be in real, real trouble' if they lost their 'Harry Kane' for a long spell",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Yorkshire Post",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdHZ4ZlhtYjBvQVF5VU5md2ZJaTJTVVFaZGh3U3RIUnZXN0hHTnYxMElUSHFFVUtGb21RVGVZTV9hYXFWZzZBV21uYTJvZWk2cERHd2U4WVJlU0JXYkM0YTUzdzVFeTNvN1c3NUFlLW9XemQzUDZiQk1NUmpmMTdNdXNmSC1sUnEteWwzSHlkT082MWpvS1BCc0RaS2loMXhPd2lnbUZMMWswVGR0SWstS2xVSnFMTWpMakNVeUhJQWtYUTVTYUxOT2tBRzFkOUdDS3dRS0E2dkhyUXNrajBfWlY0S09nTkFZOWo1QjNNR0Fwc25yQkFtRy1XTFlwcG14azc4?oc=5"
-  },
-  {
-   "t": "What channel is Aston Villa vs Leeds United on? Kick-off time, TV & stream details for Boxing Day clash",
-   "s": "All the key details ahead of Leeds United’s Boxing Day trip to Villa Park",
-   "date": "2026-12-25",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-kick-off-tv-stream-premier-league-9524131",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/23/11/43/GettyImages-2308377150.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "Villa vs Leeds kick-off time, TV & stream details for Boxing Day clash",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd0U5YWRkb0NYR3d3VS1qZktvbllvQkZhdTh2VTgybUYwSWhtTGNEbDNwc2dvQ19kS1FMV3FzWWU4Y3lGY0Q5bFNEQ2g2dXJMSlZ3VHgyTU5zUmdHR2E2VExzX0pIZEpJUXpJX01uOGVGQWpaZXZrRmZkeTk3azJNSlRGX3lHR0hSTEg5WHUzZjRUMUQ3R0o5YzY3TndPT042LVhzOVp5emhwYnkwaFp5bjFYamlmVmZqeEF4Snp4Tm9tNGtSMzgyZ3FfZG5Rdw?oc=5"
-  },
-  {
-   "t": "‘Too close to call’, ‘Tough one’: Chris Sutton & Alan Shearer agree on Aston Villa vs Leeds United predictions",
-   "s": "Leeds United head to Aston Villa for their Boxing Day Premier League clash",
-   "date": "2026-12-25",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-chris-sutton-alan-shearer-predictions-9526753",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/24/15/45/GettyImages-2262810128-(1).jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
-  },
-  {
-   "t": "Leeds' last Christmas Day game: When club icon starred in 1956",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Leeds Live",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNzFEalhzanJ2RERlUlNJcUVNd1ZibGdJVGFEQ3VWWnpKZFdGdjFnNTBzZWdTV0Zpbi0tdmRJNG0xU0xrenpwcG04TDZEazJCZGVtVUJVdFBIUkdmRHplUzczczZ3U1NOVm84RVF4YnFSeTV0YWZYNEtPSFVubW9vYU5CMnUwUzVSdFFsMmJwSQ?oc=5"
-  },
-  {
-   "t": "The key TV and streaming details ahead of Aston Villa v Leeds United",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Yorkshire Post",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEhUNUYwU3diT0ttdEFtQVhpbUhZQTROdWwyeklhR0YtY2puMHZLVVQ5eUVnVURMcVpPYS1JTXlYdk9DQWpKNmRGUDM5Zk5TbWR2R2IzNDBkb2hoNHJfSkZXUkRDOVVGd21UNVRqS1cxa1czaVFIRTFzNmFIV1gyRWhWa1l1a3pQcjRlQjVZdE1JSEdYMXZKSXRiSGo4amVGQm5PU3VQai1LYjBDY1hkVkNPaFVyZw?oc=5"
-  },
-  {
-   "t": "Leeds United finish vs Man Utd, Chelsea & Villa in Opta’s new predicted final Premier League table and points",
-   "s": "Where data experts Opta think Leeds United will now finish and with how many points.",
-   "date": "2026-12-25",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-opta-premier-league-man-united-chelsea-aston-villa-9523481",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/23/8/48/GettyImages-2298927973.jpg?width=1200&auto=webp&trim=0%2C32%2C0%2C0"
-  },
-  {
-   "t": "Leeds finish v Man Utd, Chelsea, Villa in Opta’s new predicted final table and points",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1IyUkN4N0FxYy00WEJLRUxQeWNOWXNYc0NRQlpweXlxNVQ4QjFJV0dQaThyMkJhUE5mbnFIWnU4R0kwNjZkZ0J1YzlLb2ltNGhnQWFCUnpiUjlPTlduWGlrMW9iSHp0UE44bnhvYU1ySS1TaGdwUXJiOUNRLWtTS0FyN19sSXJ6cm13NUliWnNsZWNGdUxTUWhPRi1HSTFJR2M3YXBsRi1CSk01ODd0YjFBVFN4VUdJX3FEUGNEVVlPdE0wY256a3p6Nnh3eGxLUEJKUQ?oc=5"
-  },
-  {
-   "t": "Merry Christmas from Santa Cairns and everyone at Leeds United!",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/merry-christmas-from-santa-cairns-and-everyone-at-leeds-united",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/1gDwelY3Sq2UzvINhaBDqF/b95dd485d9f3e2f6829d3d9d6aeeab18/Santa_Cairns_Christmas_Message_Dec_26_Stood_next_to_tree.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Taylor Harwood-Bellis expects tough Leeds challenge",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGpiNHpjWVNrZ2Q1VHRROFBWcV8zSUU2am5fekdHdjlkWlVCR2dERVRoQWswLTY1UERJd1AxajVrd2VtSW5jMTBmeTJzYmpyQmVxNmtST3phcC0yOXY3Z1BiaXo4X3lkQ2JiTDd1SGpVYTNPX0R4U3RJc0JHNDdzbG1XMzJpSzFwUkEtRXlhOU5VREJ0c2lwcXpn?oc=5"
-  },
-  {
-   "t": "Daniel Farke reveals 'biggest task' that comes with managing Leeds United - 'To be successful, you have to play it cool'",
-   "s": "",
-   "date": "2026-12-25",
    "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVZtUmFFTzBDWXJidXNjYVZUQW9PbU5zUDI2dWhNdFdHeC1ITTA1ZTJHSk1IWVJuNUtiNGFPLTY5VUNTUV9rZ2loTlhvWXlWZGx5azZCVEs3Tjg4R2pCeUR4eUhvR213eWZWUnZBU3FSY1pyVWRwNVRQQUJTRFlxOEVlb3BhWk56eDJ1MUtmQ1A1bGNGM3BnOEV6WjRIbWxKc282a2NoZmdHZXo3Mkt1SEZuT0c1N1NVbzF6QzE2SEVGcmFvNzZn?oc=5"
-  },
-  {
-   "t": "Farke describes challenge of managing expectations at Leeds - 'You have to play it cool'",
-   "s": "",
-   "date": "2026-12-25",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaW1YbWx4Q3pIRjlxcWxLYlBrVU1tWl8xSU9JZjhlTDVXbV9tTGJQVzRTNUtXc3ZLYkhfZmd2N0ZYQmo2TFBFb3J0YktBSlZ5d0FqMW1LbGlBdkcyWUpFQlpXTTIyMmZPclRpemprZGY4ZmxvVTNLdmJhVmM3X0VfQ3ZqMGtXMFdiNlpEb2Etbk9lNjViTlZWSi05eHFRUG1UVy11eW55S0tyVGxlNXJlT0IyUTV4ZUNNUU1UVkJ3OE1ZWEVxb1YwRWpXV2gyVkxPX3liSnFaQXI4NVFzdkxMalpXR0tWZ3hKVGN3VmJLOGJCcjdiWDhfWXRWeFRNUGJHUC1UNGhOcHc4b1JtZnRiZXRKTFRwV2QwWXR5emNrclM1TV90?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlZSMnBta0xORlB6Rk5HTjUzdnB6Y193RVRvU1RCdktEX0V6dEctMTk1Tm1SSjRTSDNGQ01OZkcyN2Rwckc4ajNJZkQ4Y2Frbm5TUFJXbDVZTEQ1bU9ibXJIVW52SHVIM2NBVzVibkJrblFsOVE4Yk00SHdCaGE1RXkzSE1feDJlcmhqYS12TkFZYWM5aVB6OXM4NGNnLW9NQ1NmOTM0cjlBX2lEU3JzeFF6c3AzUlJ6RXc?oc=5"
   }
  ],
  "match": {
-  "opp": "Aston Villa",
-  "oppPos": "7th with 25 points from 16 games",
+  "opp": "Hull City",
+  "oppPos": "9th with 24 points from 16 games",
   "oppForm": [
    [
-    "Chelsea",
+    "Manchester City",
+    "A",
+    "1-2",
+    "L"
+   ],
+   [
+    "Tottenham Hotspur",
+    "H",
+    "2-0",
+    "W"
+   ],
+   [
+    "Bournemouth",
     "A",
     "2-0",
     "W"
    ],
    [
-    "Coventry City",
-    "A",
-    "6-0",
-    "W"
+    "Nottingham Forest",
+    "H",
+    "1-1",
+    "D"
    ],
    [
     "Crystal Palace",
-    "H",
-    "3-3",
-    "D"
-   ],
-   [
-    "Everton",
-    "H",
-    "2-1",
-    "W"
-   ],
-   [
-    "Ipswich Town",
     "A",
-    "2-2",
-    "D"
+    "3-2",
+    "W"
    ]
   ],
-  "oppKey": "Nicolas Jackson is their top scorer with 9 league goals and 1 assist.",
+  "oppKey": "Oliver McBurnie is their top scorer with 7 league goals and 3 assists.",
   "oppOut": [
    [
-    "Victor Lindelöf",
-    "Hamstring injury, expected back 2 Jan",
+    "Tim Iroegbunam",
+    "Hamstring injury, unknown return date",
     "out"
    ],
    [
-    "Amadou Onana",
+    "Lewie Coyle",
+    "Concussion, expected back 29 Dec",
+    "out"
+   ],
+   [
+    "Ryan Giles",
+    "Calf injury, 50% chance of playing",
+    "doubt"
+   ],
+   [
+    "Eliot Matazo",
     "Knee injury, unknown return date",
     "out"
    ],
    [
-    "Joao Gomes",
-    "Suspended until 2 Jan",
+    "Oli McBurnie",
+    "Thigh injury, unknown return date",
     "out"
    ],
    [
-    "Leon Goretzka",
-    "Unspecified injury, expected back 16 Jan",
+    "Darko Gyabi",
+    "Thigh injury, 75% chance of playing",
+    "doubt"
+   ],
+   [
+    "Matt Targett",
+    "Ankle injury, unknown return date",
+    "out"
+   ],
+   [
+    "Hidemasa Morita",
+    "Groin injury, unknown return date",
+    "out"
+   ],
+   [
+    "Elliot Stroud",
+    "Calf injury, unknown return date",
     "out"
    ]
   ],
-  "h2hList": [
-   {
-    "d": "2026-02-21",
-    "ha": "A",
-    "f": 1,
-    "a": 1
-   },
-   {
-    "d": "2025-11-23",
-    "ha": "H",
-    "f": 1,
-    "a": 2
-   },
-   {
-    "d": "2023-01-13",
-    "ha": "A",
-    "f": 1,
-    "a": 2
-   },
-   {
-    "d": "2022-10-02",
-    "ha": "H",
-    "f": 0,
-    "a": 0
-   },
-   {
-    "d": "2022-03-10",
-    "ha": "H",
-    "f": 0,
-    "a": 3
-   },
-   {
-    "d": "2022-02-09",
-    "ha": "A",
-    "f": 3,
-    "a": 3
-   },
-   {
-    "d": "2021-02-27",
-    "ha": "H",
-    "f": 0,
-    "a": 1
-   },
-   {
-    "d": "2020-10-23",
-    "ha": "A",
-    "f": 3,
-    "a": 0
-   },
-   {
-    "d": "2004-02-07",
-    "ha": "A",
-    "f": 0,
-    "a": 2
-   },
-   {
-    "d": "2003-12-26",
-    "ha": "H",
-    "f": 0,
-    "a": 0
-   }
-  ],
-  "h2hTally": {
-   "w": 3,
-   "d": 6,
-   "l": 5,
-   "n": 14
-  },
   "src": [
    [
     "Premier League, football-data.org and ESPN",
@@ -1728,14 +1666,14 @@
   "Noah Okafor": {
    "nat": "Switzerland",
    "apps": 13,
-   "mins": 744,
    "g": 4,
    "y": 1,
    "a": 0,
    "starts": 10,
    "r": 0,
    "saves": 0,
-   "cs": 0
+   "cs": 0,
+   "mins": 744
   },
   "Alex Cairns": {
    "nat": "England",
@@ -3262,6 +3200,30 @@
  ],
  "videos": [
   {
+   "id": "8jBjAT-fl8g",
+   "t": "Matchday Live | Aston Villa v Leeds United",
+   "ch": "Leeds United Official",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "1cAYEIUHh4E",
+   "t": "🚨LIVE: Aston Villa vs Leeds United | Match Reaction!",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "0NcJtcF2T6Q",
+   "t": "Why Daniel James Chose Leeds United Twice",
+   "ch": "Football Stories with Jack Sterling",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "8l0Mr-Fg8xY",
+   "t": "GREAT YEAR! Leeds United 2026 Review and Channel News...",
+   "ch": "Joe Blackburn",
+   "date": "2026-12-26"
+  },
+  {
    "id": "jmw_94SZuhM",
    "t": "Match Reaction: Aston Villa Vs Leeds United",
    "ch": "Leeds Bros",
@@ -3352,12 +3314,6 @@
    "date": "2026-12-24"
   },
   {
-   "id": "g7juLMG2URE",
-   "t": "Okafor RETURNS! | MAJOR Leeds BOOST! | Gudmundsson Injury! | Leeds United News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-24"
-  },
-  {
    "id": "kgizHdqnMm0",
    "t": "Leeds Fans Didn't Expect This From Elvedi",
    "ch": "Football Stories with Jack Sterling",
@@ -3424,12 +3380,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "ZlVp19JpeXE",
-   "t": "Leeds United Can't Drop Sean Longstaff Now",
-   "ch": "Football Stories with Jack Sterling",
-   "date": "2026-12-23"
-  },
-  {
    "id": "ukyUGyrqrAM",
    "t": "Dreams Of Europe: This Is Leeds United’s Biggest January Transfer Window In Years",
    "ch": "Kagey 1v1",
@@ -3439,12 +3389,6 @@
    "id": "40xNlK155HA",
    "t": "THE ZOLTAN GERA INCIDENT | FAN REACTION! | Propaganda",
    "ch": "The Square Ball",
-   "date": "2026-12-22"
-  },
-  {
-   "id": "A_VYm7Nbn1M",
-   "t": "Outrageous DCL flick! | All The Angles",
-   "ch": "Leeds United Official",
    "date": "2026-12-22"
   },
   {
@@ -3475,9 +3419,9 @@
   "Manchester City": "WDDWD",
   "Brighton": "WWDDL",
   "Liverpool": "WDLWD",
+  "Aston Villa": "WWDWD",
   "Leeds United": "WDWLW",
   "Brentford": "LWDDW",
-  "Aston Villa": "WWDWD",
   "Newcastle United": "WWLWW",
   "Hull City": "LWWDW",
   "Chelsea": "LDWWL",
@@ -3492,7 +3436,78 @@
   "Ipswich Town": "LLLLD",
   "Manchester United": "LLWLL"
  },
- "shortsCheck": {},
+ "shortsCheck": {
+  "8jBjAT-fl8g": 0,
+  "1cAYEIUHh4E": 0,
+  "0NcJtcF2T6Q": 0,
+  "8l0Mr-Fg8xY": 0,
+  "jmw_94SZuhM": 0,
+  "lxMld-80qrw": 1,
+  "4ayrCpLJRZc": 1,
+  "GLp6jgoLBQo": 0,
+  "Nl5qPdZbJP4": 0,
+  "Oj-wFvSDUdg": 0,
+  "4g8TojVhwII": 0,
+  "Bj995MGSt00": 0,
+  "VchDOA5FLTQ": 1,
+  "4wqx7QUzBhM": 0,
+  "lnZ81Oy8o2g": 0,
+  "dcxowBxRw2s": 0,
+  "BhRarEkUrls": 0,
+  "7owTDnGR1yQ": 0,
+  "8CXMgftV3MM": 1,
+  "Vn6GX8J7WfY": 0,
+  "8aO25cVxxac": 0,
+  "Pto1u3YisHw": 0,
+  "VHdrD95cABU": 0,
+  "P_6CZYl2Lhg": 0,
+  "g7juLMG2URE": 0,
+  "DoXbh9gBbjU": 1,
+  "kgizHdqnMm0": 0,
+  "fIPIVeI0gZI": 0,
+  "unvxzZjmfiY": 0,
+  "1iu7Fjm_b4c": 0,
+  "F29vtSP5nBo": 0,
+  "reSqCz2A48s": 1,
+  "NuHfmrz3tKY": 0,
+  "F7_scRdgWzQ": 0,
+  "16wKawUoCkE": 0,
+  "xpfTPs_QE5I": 0,
+  "3wt4F7ZiV9o": 0,
+  "FP3OLQ9crTQ": 0,
+  "X327URAyHpc": 1,
+  "6l5t9dW9nMI": 0,
+  "aQCK_R9-Xso": 0,
+  "5ZKdEkwdU5c": 0,
+  "ZlVp19JpeXE": 0,
+  "VDtcyQCAtcg": 1,
+  "1uefYkucsZk": 0,
+  "CAKQ8cFMBKU": 0,
+  "JE4fmeVDha4": 1,
+  "ghFYtFJLcjs": 1,
+  "OsB0Ws6BuEY": 1,
+  "RtvCLBO0Fxs": 0,
+  "ukyUGyrqrAM": 0,
+  "40xNlK155HA": 0,
+  "_luEwPW6txE": 0,
+  "A_VYm7Nbn1M": 0,
+  "Y-AFxSR3URM": 0,
+  "zJ574TbS71M": 1,
+  "HRG23HgqpGU": 0,
+  "9Cj9CD9Hc98": 0,
+  "WZo83d38Ndo": 0,
+  "iVySu3gPSqc": 0,
+  "bNOFzDV8hCw": 0,
+  "4iql4RGll5I": 1,
+  "_eARNEXMLOA": 0,
+  "Is0rpe6EKEQ": 0,
+  "pMRjzNvhQJM": 0,
+  "c-wgVwmhehU": 0,
+  "sX6E_2u7l3E": 0,
+  "Au-KqzQoz4Q": 0,
+  "nyccGI4BiC4": 1,
+  "2b5_gpqNDYM": 0
+ },
  "plHistory": {
   "seasons": {
    "2001": [
@@ -5487,7 +5502,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T06:50:02.205Z",
+ "updatedAt": "2026-12-26T13:52:14.217Z",
  "report": {
   "d": "2026-12-19",
   "opp": "Fulham",
@@ -5496,10 +5511,28 @@
   "a": 0,
   "news": [
    {
+    "t": "Fulham transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+    "date": "2026-12-23",
+    "src": "Sky Sports",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXpaTFpBek9qVWl3Ui1zWTZrWnRibUFacURicW1xTGpkVTVQdEhCSkZwT0VHSnZLN0JNV1FxSl9zZ1V1OHlqTEpGUExEbWhmTUhNSFRILWNDOEJkZ01yT1hyd2NDZUhvVy1HR2pxS0JrMW9GcmM3NFdrWjFlcWVBXzRRWS0ycHhBV2JtbkVQRHRqazVUQUNsdXUzbXZNeFR0SnNmbEpkQjFySTZjUmdHX0tFT01pX2V6RDVGR0p2MHV6UkVSTjRkOWlUUU1hQ1pq?oc=5"
+   },
+   {
+    "t": "Fulham Stats, Fixtures, Results and Predictions",
+    "date": "2026-12-23",
+    "src": "Opta Analyst",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TdTZSX0lhNVc3U0p0MkJEeG9TOU92dF84c2FoVUhiWVdZNVJ4YnJseUdybGpPa0VCalNEWHZFVzVGTTdmMlVxenI1VG1Xa1lqcVRXVUY3ZEtlM1l0UGo0?oc=5"
+   },
+   {
     "t": "Fulham vs. Leeds United - Live Score - February 26, 2027",
     "date": "2026-12-22",
     "src": "FOX Sports",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2NpSTYzc2dYY2VPY3lmLVhCVHJ3VnhnamNqOVloeXBkTGNfQlZyV0gxMENWSS1ydXJWUW5IMHRCWDVOOGtDc0lnSVM3ZzRfSWQzMEhJMTFnLUZuMmJtZDdka3ZUaVNBbnQ0djBjdFpVcUZBZ3BZcUhGdW1tQjR3OXJsdlNVYzF6c1NWR2JmeE9KZnAwd2VLWmNYMU9HU0VOWGNhc2hR?oc=5"
+   },
+   {
+    "t": "Leeds United - Fulham - Premier League - 2026/2027 season - Round 16",
+    "date": "2026-12-22",
+    "src": "Biwenger",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1AwQ080QlBJRnAwTG9BRkNJVEtsRUxQcDdnUHJfcmI4Nk40a2h1U1RXOVZDSmtHc19vWllJdkpPdk40TVh2QXpzWnN4SHVydDdnbDM3NFFma29hckFHNFNYMWFlNmlwNFd5cEdWYWxBX0szZDJTNkp6OVljQ0xhT0JDZk9VcE0yZkR3Y1luQjJJV0NyY1RuMDViWC1XaWFZY3lvSVM0NTE?oc=5"
    },
    {
     "t": "Leeds United 3-0 Fulham: Pat Nevin on lack of 'line-breakers' in first half",
@@ -5524,24 +5557,6 @@
     "date": "2026-12-21",
     "src": "The Square Ball",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6bnU2dHFUYXBBU1ROYkM0Q1lZSXY0c0p4aUtzbDdxbEdUME56bE5od080Z3ZtY1NTLXRaTFAtdnRGbDhxRkxCN0FmakY1TTE2ZkxqS3FJNUJvUE1oZ3VMZjd5Nmt5dUZRaUg3T1NVVVhTcng2UDdSSW1RaXV4VnM?oc=5"
-   },
-   {
-    "t": "Fulham news: 'Tete already has hands in unnatural position'",
-    "date": "2026-12-21",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02aHowRDlVMnBpd1JXLU01UXRjdkQ5WVRYSkFKWk83anJjZHpQR0U2dVhIUFZaekVGY3l4YVVsNW93UkZCRm5kbTlxS0N1b2Y2bEJHbzNFY2U4TE5PZ3FCVnZfWUNrWWNf?oc=5"
-   },
-   {
-    "t": "“Needed” - Leeds fans on win vs Fulham, harsh observation and historic feat praise",
-    "date": "2026-12-21",
-    "src": "Yorkshire Evening Post",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWnVyQ1c0bllBdy15Z04zX25HRFVCUGNFOVAyTVdfRUlPMDdqSlc1akh1X1dYc19ZSE8temQ2XzQxb3BNWDlyb1VCYkdGUVpCZ3A1MXg1bzQta3hBSVRqbnQwRWZoclN6TXdXUk9maFQ2MnlQaERGMW92R0I5MkdQYWFNV3pFNFJfQkNGekJoMXJHemh3M2g2a0dFQ2lKZHk5U2l4MExSYVRXNFRHeE0tVFFoNVNKNjg?oc=5"
-   },
-   {
-    "t": "Leeds United vs Fulham | December 19, 2026 | EPL Matchup",
-    "date": "2026-12-21",
-    "src": "theScore",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fWUFZY0pLTExSYjdYbnF3SUZxNGdzbTdveHVNVXFOcUM2aVI4aDgxSkIxVEg0ci1naFRnTGxUZE1uMThtVjFtWFFwVmZYcVU3bUdpZA?oc=5"
    }
   ],
   "videos": [
