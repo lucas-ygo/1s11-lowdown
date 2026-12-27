@@ -665,13 +665,13 @@
  "table": [
   [
    "Arsenal",
-   16,
+   17,
    11,
-   4,
+   5,
    1,
    28,
    14,
-   37
+   38
   ],
   [
    "Manchester City",
@@ -739,8 +739,8 @@
    8,
    2,
    7,
-   31,
-   29,
+   33,
+   30,
    26
   ],
   [
@@ -785,12 +785,12 @@
   ],
   [
    "Nottingham Forest",
-   16,
+   17,
    4,
    6,
-   6,
+   7,
    17,
-   21,
+   23,
    18
   ],
   [
@@ -819,9 +819,19 @@
    5,
    1,
    11,
-   17,
-   35,
+   18,
+   37,
    16
+  ],
+  [
+   "Manchester United",
+   17,
+   3,
+   5,
+   9,
+   23,
+   35,
+   14
   ],
   [
    "Fulham",
@@ -834,6 +844,16 @@
    13
   ],
   [
+   "Crystal Palace",
+   17,
+   3,
+   4,
+   10,
+   22,
+   38,
+   13
+  ],
+  [
    "Ipswich Town",
    17,
    3,
@@ -842,26 +862,6 @@
    18,
    35,
    13
-  ],
-  [
-   "Crystal Palace",
-   16,
-   3,
-   3,
-   10,
-   22,
-   38,
-   12
-  ],
-  [
-   "Manchester United",
-   16,
-   2,
-   5,
-   9,
-   21,
-   35,
-   11
   ]
  ],
  "scorers": [
@@ -1230,6 +1230,28 @@
  ],
  "news": [
   {
+   "t": "Aston Villa 2-0 Leeds United: Do we have to?",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "The Square Ball",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnRyRWEzRDZpMDFoclVKN1hQWWllU2p6S3JwclFRZXl4ZFBNTmtWa25GM1hNZUV4X2RTbGM2VVRlTGFXdlF1SWE5QldXU21sRXJVUDdPbkxNSEZPS2VVQjQ3ektObVo2VDJNYjNSLVRuNkdpT2JtUzhGczN1a0M4Ykh2d1VtMTRwTFE?oc=5"
+  },
+  {
+   "t": "Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other rivals after Aston Villa defeat",
+   "s": "A look at how the next few weeks will pan out for Leeds United and their Premier League rivals",
+   "date": "2026-12-27",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-fixtures-liverpool-newcastle-aston-villa-9527432",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/26/14/12/GettyImages-2311784603.jpeg?width=1200&auto=webp&trim=0%2C20%2C0%2C0"
+  },
+  {
+   "t": "Leeds’ next 5 Premier League fixtures compared to key rivals after Villa defeat",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Yorkshire Evening Post",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYXFEM0VJeHYzTWozd3ZhcWFKN1dENkd4VkxscE5BM05kU2VJWGsyajJvTmNHOHQ4c2dlTm14cmFhVTA0RjdzbkZQUkJ0ODVoMW1aTEtaT282SnphM0wtX2s3b2RBa281MVdEamZsdHQ0SmFEQVNyYTlHSEZ2VnNqdFJRa1JOM2YyQ3c4REQ0QXBqSHVKb2xWSjRWODQ0TUdvbGJySDdWZm9ETGRNQksyOFNZeEdoQVVmRDJkanBNLXpJbHNxRGIwTF9zczJ4YldXM1ZIbUcwSm1fSjQ?oc=5"
+  },
+  {
    "t": "Why Daniel Farke could be the biggest obstacle in Leeds’ reported Conor Gallagher pursuit",
    "s": "",
    "date": "2026-12-27",
@@ -1245,12 +1267,33 @@
    "img": "https://images.ctfassets.net/phva2knh4vy5/7DMLXwrCstrs3CUJeC6Iv4/72228acba163212289bffe53dd40bc34/Daniel_James_and_Noah_Okafor_vs_Aston_Villa__A__Dec_26.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
+   "t": "Boxing Day delight at Villa Park",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLU5JV2Z2Y0U0U1Vva0JrRy16Zk5Tajh6MUxkeWJoN1ctdjg4cEZEODNnNWFJckxHSk9pRHotcUEyOVJJTms1ZDc2cTZIbFhOM0lpckdSVTNlVDVtWF9SOHh1bWY3aFFJQl9GOEVjRk41NVdJbDhCWWFPT09DZjNHMV83MlVDREU1Znpvaks2dw?oc=5"
+  },
+  {
    "t": "“They are” - Unai Emery’s Leeds United declaration in Aston Villa victory verdict with admission and key",
    "s": "Unai Emery on Leeds United after Boxing Day’s win against the Whites.",
    "date": "2026-12-27",
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-unai-emery-aston-villa-ilia-gruev-daniel-farke-johan-manzambi-nicolas-jackson-9527976",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/27/9/40/GettyImages-2310777549.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0"
+  },
+  {
+   "t": "“They are” - Emery on Leeds in Villa victory verdict with admission and key",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Yorkshire Evening Post",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeE5ORllGNHh0Zjd6TWdZb3dsNXZVUG1KMzNnRGp1dzBUdy0yOXRxUVFnVlpRZEU3dGNoSjY5Y0tfZnFDRHE1Y2pKY2NXcnp5NmtxcXJoc0ZCdmI1MnI2VHdkbE5JOVAycEJMU1FtU1QyQnpJY0VOYTBYT1hoSDAtSFZfUDhvdDFJci1EdDFkWFJncWk4eURzUzRucENnMEd2M0tDMW1HemNXZUFkLWpZM0lXZ2NVdXRmeW9CNUVaT3lHWGxpWm5HVXhaZ2xUMlliei1OR0c0S2FQX0JZaF9DdEdqUWtSV3hmLTRGWjRUZE1lV09vWjFVVw?oc=5"
+  },
+  {
+   "t": "Preview: Hull City vs Leeds United - prediction, team news, lineups",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Sports Mole",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZllicWp6RnZfN0lmZzdPaVJWeGR3LW96d3JJWUN5Y0h5WEJURFFoZmlPbHdZVUtkMXhBRFpqLVNoaGdZX3lwU1p3ZjIwSmlVWF9WcVFwWjFWYzU1OHNFV1htem1yYzNQcmh3NzdlbWdnRXpRTGlUTWhHZzVmaWZ4UWlHOVR6VU1hQnBtY0pkM0xabGJRdVZQcVFPLXVCWXZDRV9GUl9obXNPdUFCeDI2SDE3eFRSZw?oc=5"
   },
   {
    "t": "Leeds tick unwanted boxes and don't get away with it - Graham Smyth's Villa Verdict",
@@ -1261,27 +1304,33 @@
    "img": "https://images.ctfassets.net/phva2knh4vy5/1z3Q4eBzW3dStkoQTJeVcQ/887165b1d4906e75ffcfe7c585389762/Melvin_Bard_vs_Aston_Villa__A__Dec_26.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "Ross Barkley beams after victory over Leeds United",
-   "s": "",
-   "date": "2026-12-27",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT05JcEM3RWRyWGh4VVJxRUdnZC1SYi1ROEw0dDhxQV9xMk9wMXA3WUI0d1huSWg4eUQ2dVBfZmtNSmxFbVJMcnRRVzVRdDBLRmlXMFZMTldoUWpNUlQ0RFdRdWxoSlJ2NkNZa1VRTWEwYnU5VzRGemFiaTR2Vk12bEt5UTF6dGNlZ0RxNEJrVGFYYmxQLXliY01LV2JPNzJCbTJYQV9FVQ?oc=5"
-  },
-  {
-   "t": "Dan James' Leeds United contract situation as EFL Championship clubs start to circle",
-   "s": "Football League World has taken a closer look at Daniel James' current contract situation at Leeds United amid Championship interest",
-   "date": "2026-12-27",
-   "src": "Football League World",
-   "url": "https://footballleagueworld.co.uk/dan-james-leeds-united-contract-situation-as-efl-championship-clubs-start-to-circle/",
-   "img": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/3000x1500-47.jpg"
-  },
-  {
    "t": "Kyle Newbould: I watched Leeds United’s 2-0 defeat vs Aston Villa - first-half woes won’t dampen incredible 2026",
    "s": "Lessons learned from a disappointing first-half in defeat for Leeds United",
    "date": "2026-12-27",
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-lessons-learned-9527437",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/26/15/59/GettyImages-2310789037.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0"
+  },
+  {
+   "t": "Hull City facing major selection crisis for Leeds United clash on Tuesday",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Hull Live",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3N0MTM2RUNNRXF6TlZWc2FSaGlyVHRRaHBrSEF0eERRSUtMTTVjNGpaRzZOU0x1a2Q1WU8zYkFyMXNyREJieHFDb2V1YzZBWEpKendEZHoxZS1jaHFEZV8xd010NGs4N2ZBVk9oTGRSZ1puZVhadmlEZEU2VEl6SzVOME9UQ2VleEN0V3I2Z3A2dC1xYUZ4c3Y3VnZsMkRFdmpXNQ?oc=5"
+  },
+  {
+   "t": "Aston Villa 2-0 Leeds United",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kYTRZdzBMY01JOGZ3V3NCX0lNbk1Wam5NTHA1SnVBVFdmQjFNUHVTaU1MUmVINllKb20xdDA0RXJUYTZRZUhDcGlWazEtd2hTUjhiTzYxUG9hc3QzTUQwSllFRUM0VVVIS3lqc3IyWHBLLTZf?oc=5"
+  },
+  {
+   "t": "Ross Barkley beams after victory over Leeds United",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT05JcEM3RWRyWGh4VVJxRUdnZC1SYi1ROEw0dDhxQV9xMk9wMXA3WUI0d1huSWg4eUQ2dVBfZmtNSmxFbVJMcnRRVzVRdDBLRmlXMFZMTldoUWpNUlQ0RFdRdWxoSlJ2NkNZa1VRTWEwYnU5VzRGemFiaTR2Vk12bEt5UTF6dGNlZ0RxNEJrVGFYYmxQLXliY01LV2JPNzJCbTJYQV9FVQ?oc=5"
   },
   {
    "t": "Villa 2-0 Leeds United | Premier League Highlights",
@@ -1296,57 +1345,6 @@
    "date": "2026-12-26",
    "src": "BBC",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kdUMyLUYzQmhia3FWWU5kN2xleGktRldJRUxFcC04Nms1Z3JudXJVZC1hOFBRSzRtdjNyV1FrRnFCeWhyVk9WeERkcmY0MFZ5U2ZSOEhRS1JUOHN1empjcE9hTDFOMEtK?oc=5"
-  },
-  {
-   "t": "Gruev howler condemns Leeds to defeat at Villa",
-   "s": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-   "date": "2026-12-26",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "t": "Hull City - Leeds United Line-up: Premier League Football",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXZRUXJLWHBwaWpyOU9QYmxPaDBwMDFtX29hUHNvZXlPakVxMUR1amdZX1RHZ0NiYjlsTEdhc0lSS0Z6ZmxOMHhJLUdVN0pHSzZfNHA3OVZvSm11bzdDbUo2ZGlXUTdhNi1aYUlMTWFsdXE1bEVnY01ualRMNTBOd3JvOVBDSnZ4VV9lVk95TXoxVXdBd2NuMGY2VnJaV21VblZnZlBCbHJoRm81YThFUkFYZnQ?oc=5"
-  },
-  {
-   "t": "'Shocker' Ilia Gruev own goal summed up Leeds United, says fan",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aXzdyVGNRbnNpbWhlQWlCdFhIV2ltUFhjREhzSHRLUW5mOE9HUTNlWHNNZmJReGJSTTZwV3hVYlNmb3A5NXlsUENtUjd1NkRIc0Jwb2dkTFplYi05QmZJTjAzcktTWVZO?oc=5"
-  },
-  {
-   "t": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
-   "s": "'Shocker' Ilia Gruev own goal summed up Leeds United, says fan",
-   "date": "2026-12-26",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be31/live/43c710e0-0169-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "t": "Hull City - Leeds United Live - Premier League: Football Scores & Highlights - 29/12/2026",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzZYWV9mUVhvYmc4UG1HeU9vbzlBX3o1RjhINFR2aTEwUU5pRVZoMlQzdldIZzdMMFFvTkEtQnN5QWhkRENfaS1xWW45Ymc1N1VxODZtNG1QSWx6bUx2cHRYQUdQaTU3djE3cFNYUW11X0FkMGoySVVUMll1ZzdHcjZaNndEaU9hZmU2LXh2MGJCeDlQZll0eEdpSGVuQjlCek5SMHVLWlplWXc?oc=5"
-  },
-  {
-   "t": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWt2blF4YXNIYWdHcnRua2NxLTQ0REMza2RSYTM1NFNmd1FDVTEyNTRYTVZDVHpHczA1LWNiYWtvQ2w5cFN3RE1Ed1gzTDA1aTlsTFdLekNYMHlkT2lETndzTzlVQ0l6VGFneFV6N3Q3ZU5fcTVBUDN6RU1QbS01TVlKc1h6MnJFV01sVl9qWjJwaXRuZ0tZejNR?oc=5"
-  },
-  {
-   "t": "Aston Villa 2-0 Leeds | Premier League highlights",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVENSSTYxOGxnZGpFbFBnVHBpZGc2V0F0c014RUdINXJGb3ZUTVV5M1JSdDhEVm5FTkFueHFVeDZnTWVRTUlmRC0xS29JQ1RGaE5FODc2THEyTFpKc0tYdGZOSFhwN0VnWEhtR3o5RFN4QjNWRm1EQzBWWjk5Z09BamlxTG5jS29PeXlWdE5jRWc2dHFKX3d2NF96U0xwZw?oc=5"
   }
  ],
  "match": {
@@ -3250,8 +3248,20 @@
  ],
  "videos": [
   {
+   "id": "nzGnO3jwfVo",
+   "t": "🚨 I GOT A LEEDS UNITED HAND TATTOO! 😱",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "V6FP8jnYA_0",
+   "t": "HORROR OWN GOAL STUNS LEEDS FANS!😳 Aston Villa 2-0 Leeds United | Premier League 2026/27",
+   "ch": "LUFC Lewis",
+   "date": "2026-12-27"
+  },
+  {
    "id": "XYnbplzbSqg",
-   "t": "Leeds United Must Be Ruthless In January To Maintain The Push For Europe",
+   "t": "Farke’s January Transfer Excuse Could Cost Leeds United Europe",
    "ch": "Kagey 1v1",
    "date": "2026-12-27"
   },
@@ -3452,18 +3462,6 @@
    "t": "The Leeds View Podcast | Fulham Review, Aston Villa Preview | A Leeds United Podcast",
    "ch": "The Leeds View",
    "date": "2026-12-23"
-  },
-  {
-   "id": "F7_scRdgWzQ",
-   "t": "Key Players Out: Why Aston Villa Are Leeds United’s Toughest Test So Far",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "xpfTPs_QE5I",
-   "t": "🚨 Leeds United Facing MAJOR Injury Blow😱… But A Surprise Boost?!",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-23"
   }
  ],
  "historySrc": [
@@ -3478,19 +3476,19 @@
   "Aston Villa": "WWWDW",
   "Leeds United": "LWDWL",
   "Brentford": "DLWDD",
-  "Chelsea": "LDWWL",
+  "Chelsea": "WLDWW",
   "Hull City": "DLWWD",
   "Newcastle United": "LWWLW",
   "Tottenham Hotspur": "WLLDD",
   "Bournemouth": "LDLLD",
-  "Nottingham Forest": "WDDDW",
+  "Nottingham Forest": "LWDDD",
   "Everton": "LLLDL",
   "Sunderland": "WDDWL",
-  "Coventry City": "DLLWL",
+  "Coventry City": "LDLLW",
+  "Manchester United": "WLLWL",
   "Fulham": "LLLDD",
-  "Ipswich Town": "DLLLL",
   "Crystal Palace": "DWDLL",
-  "Manchester United": "LLWLL"
+  "Ipswich Town": "DLLLL"
  },
  "shortsCheck": {
   "MddbAtpeo90": 1,
@@ -3541,7 +3539,6 @@
   "P_6CZYl2Lhg": 0,
   "g7juLMG2URE": 0,
   "DoXbh9gBbjU": 1,
-  "kgizHdqnMm0": 0,
   "fIPIVeI0gZI": 0,
   "unvxzZjmfiY": 0,
   "1iu7Fjm_b4c": 0,
@@ -3552,7 +3549,6 @@
   "xpfTPs_QE5I": 0,
   "3wt4F7ZiV9o": 0,
   "FP3OLQ9crTQ": 0,
-  "X327URAyHpc": 1,
   "6l5t9dW9nMI": 0,
   "aQCK_R9-Xso": 0,
   "5ZKdEkwdU5c": 0,
@@ -3562,7 +3558,11 @@
   "ghFYtFJLcjs": 1,
   "OsB0Ws6BuEY": 1,
   "RtvCLBO0Fxs": 0,
-  "ukyUGyrqrAM": 0
+  "ukyUGyrqrAM": 0,
+  "X0_k6C2dEGQ": 1,
+  "OVkVZFDmVw4": 1,
+  "nzGnO3jwfVo": 0,
+  "V6FP8jnYA_0": 0
  },
  "plHistory": {
   "seasons": {
@@ -5565,7 +5565,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T14:55:26.050Z",
+ "updatedAt": "2026-12-27T19:16:14.901Z",
  "report": {
   "d": "2026-12-26",
   "opp": "Aston Villa",
@@ -5573,6 +5573,13 @@
   "f": 0,
   "a": 2,
   "news": [
+   {
+    "t": "Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other rivals after Aston Villa defeat",
+    "date": "2026-12-27",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-fixtures-liverpool-newcastle-aston-villa-9527432",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/26/14/12/GettyImages-2311784603.jpeg?width=1200&auto=webp&trim=0%2C20%2C0%2C0"
+   },
    {
     "t": "“They are” - Unai Emery’s Leeds United declaration in Aston Villa victory verdict with admission and key",
     "date": "2026-12-27",
@@ -5588,44 +5595,31 @@
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/26/15/59/GettyImages-2310789037.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0"
    },
    {
-    "t": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
-    "date": "2026-12-26",
-    "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/26/15/12/GettyImages-2310783018.jpg?width=1200&auto=webp&trim=0%2C2%2C0%2C0"
-   },
-   {
-    "t": "The Holy Trinity: Aston Villa conclusions from comfortable Premier League over Leeds United",
+    "t": "Aston Villa 2-0 Leeds United: Do we have to?",
     "date": "2026-12-27",
-    "src": "Aston Villa Review",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkhqQ3ZjdkRnTWFpcWpaaU15S2wzSjJmcnZvS0VFQ1RWM1dna3c5Z3dpR0JzMTAtUWNTS0syaTN1M1NfaTNYVVRPNlkwVk9OcTJTc1daREdlR0JuTUN5aThhLWVaSXQ2YWZLMFBnVTRvZEdZdG5oZDdsNHpnT2Q0X3ZyN1lWNUdIcEp3LVZxMGlvcFhKLTZhVHVJRzlJbGZYVnEyX1VwNDlHOWxhdEtsc3NDdWdEWjA?oc=5"
+    "src": "The Square Ball",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnRyRWEzRDZpMDFoclVKN1hQWWllU2p6S3JwclFRZXl4ZFBNTmtWa25GM1hNZUV4X2RTbGM2VVRlTGFXdlF1SWE5QldXU21sRXJVUDdPbkxNSEZPS2VVQjQ3ektObVo2VDJNYjNSLVRuNkdpT2JtUzhGczN1a0M4Ykh2d1VtMTRwTFE?oc=5"
    },
    {
-    "t": "Aston Villa 2-0 Leeds: Ilia Gruev's own goal after Nicolas Jackson's opener helps Villa leapfrog opponents into fifth",
+    "t": "Aston Villa 2-0 Leeds United",
     "date": "2026-12-27",
-    "src": "Sky Sports",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2xIS2VLWkFERWFvcUplWDBPaE1GN2c4U2NOb3ozRkFfcW93b1Y2UGYtODMtZnBzMURZXy03TVJpWW40YTRjRzlYWG1ENzdkOTFiUHptYlprLUxhYmViSzRPUDdHODl2MHZXalgxNHp2SkVvblBnV255VTE4cW9aSFJYSFM5U3lMVjBmSnRPWlJPdWM0cjFrZVVSMkUxNDhDNlliOXRlTkV2aXRubTNiVG54dE9wdDR6STN4OWdSUTdwcHUtaHpld2pvbG94aHNHSlh0ZlFkOExEZGV4a2dHN1RWdFlmdFVlYTEtV0w1eld1TWhxLWc?oc=5"
-   },
-   {
-    "t": "Premier League - Aston Villa 2 - 0 Leeds United",
-    "date": "2026-12-26",
-    "src": "OneFootball",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXZSSEJISDNraUg1YWJDM1JKcmpndnBRc2FUU0pqRmdOVjNZaEpjRnpQYXExX3lfTlBSTzBQWDBxZXdjUGhyOGY5RTUyRlQ5cmdsaktEem9OT19uTGpqZmRRRkVhOWNhWkUtWmZJRmhidndxMHRMeV9DVkJUeUFWMW5pVUhNdHllaDZlV2Zn?oc=5"
+    "src": "Aston Villa",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kYTRZdzBMY01JOGZ3V3NCX0lNbk1Wam5NTHA1SnVBVFdmQjFNUHVTaU1MUmVINllKb20xdDA0RXJUYTZRZUhDcGlWazEtd2hTUjhiTzYxUG9hc3QzTUQwSllFRUM0VVVIS3lqc3IyWHBLLTZf?oc=5"
    },
    {
     "t": "Premier League highlights: Aston Villa 2-0 Leeds United",
     "date": "2026-12-26",
     "src": "BBC",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kdUMyLUYzQmhia3FWWU5kN2xleGktRldJRUxFcC04Nms1Z3JudXJVZC1hOFBRSzRtdjNyV1FrRnFCeWhyVk9WeERkcmY0MFZ5U2ZSOEhRS1JUOHN1empjcE9hTDFOMEtK?oc=5"
-   },
-   {
-    "t": "Aston Villa 2 Leeds 0: Gruev scores horror own goal as Farke’s side come unstuck - The Athletic",
-    "date": "2026-12-26",
-    "src": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUFqdnNHWjRDOTVFS1ZCZzVqVXZzZ3BjVFA4QkFucG0wMllaNEJXMkVQdFYyaU9XbVdCdUc4WE10eE95b2ZtaDRDOW5nSlgybmE4WXJXSWdtRDBQSGlMSjlZRlJoUEVSQ21kaDZUMi1JUUZfaFlkUlRFeDQwckZGeFZzaU9fV3VVeXdiZ0U5Y3JwRGtOMWxYVkdSUQ?oc=5"
    }
   ],
   "videos": [
+   {
+    "id": "V6FP8jnYA_0",
+    "t": "HORROR OWN GOAL STUNS LEEDS FANS!😳 Aston Villa 2-0 Leeds United | Premier League 2026/27",
+    "ch": "LUFC Lewis",
+    "date": "2026-12-27"
+   },
    {
     "id": "YZm6Bs-TIJE",
     "t": "Embarrassing First Half! Aston Villa 2-0 Leeds United | Leeds Fan Reaction & Player Ratings",
@@ -5666,12 +5660,6 @@
     "id": "Nl5qPdZbJP4",
     "t": "Leeds Gift It Away! | Aston Villa 2–0 Leeds United | Instant Reaction",
     "ch": "JUSTJOE Football Show",
-    "date": "2026-12-26"
-   },
-   {
-    "id": "T_E7ejQTRzI",
-    "t": "Aston Villa 2-0 Leeds | Post match review",
-    "ch": "All Leeds TV",
     "date": "2026-12-26"
    }
   ]
