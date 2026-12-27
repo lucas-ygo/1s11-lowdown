@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -661,7 +661,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "26 Dec 2026",
+ "tableDate": "27 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -1038,6 +1038,11 @@
    "MF"
   ],
   [
+   "72",
+   "Callum Mills",
+   "MF"
+  ],
+  [
    "7",
    "Daniel James",
    "FW"
@@ -1225,11 +1230,19 @@
  ],
  "news": [
   {
-   "t": "'Shocker' Ilia Gruev own goal summed up Leeds United, says fan",
+   "t": "Premier League highlights: Aston Villa 2-0 Leeds United",
    "s": "",
    "date": "2026-12-26",
    "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aXzdyVGNRbnNpbWhlQWlCdFhIV2ltUFhjREhzSHRLUW5mOE9HUTNlWHNNZmJReGJSTTZwV3hVYlNmb3A5NXlsUENtUjd1NkRIc0Jwb2dkTFplYi05QmZJTjAzcktTWVZO?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kdUMyLUYzQmhia3FWWU5kN2xleGktRldJRUxFcC04Nms1Z3JudXJVZC1hOFBRSzRtdjNyV1FrRnFCeWhyVk9WeERkcmY0MFZ5U2ZSOEhRS1JUOHN1empjcE9hTDFOMEtK?oc=5"
+  },
+  {
+   "t": "Gruev howler condemns Leeds to defeat at Villa",
+   "s": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+   "date": "2026-12-26",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
   },
   {
    "t": "Jose Mourinho ‘didn’t rate me’ - I’m in non-league after Wolves & Leeds United stints",
@@ -1261,6 +1274,13 @@
    "date": "2026-12-26",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWt2blF4YXNIYWdHcnRua2NxLTQ0REMza2RSYTM1NFNmd1FDVTEyNTRYTVZDVHpHczA1LWNiYWtvQ2w5cFN3RE1Ed1gzTDA1aTlsTFdLekNYMHlkT2lETndzTzlVQ0l6VGFneFV6N3Q3ZU5fcTVBUDN6RU1QbS01TVlKc1h6MnJFV01sVl9qWjJwaXRuZ0tZejNR?oc=5"
+  },
+  {
+   "t": "Extended HLs: Aston Villa v. Leeds Matchweek 17",
+   "s": "",
+   "date": "2026-12-26",
+   "src": "NBC Sports",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRkNzX0JkUjRUcTJXWHU1NS1Yc3dSRk14NGgzWmM5b2lWN1Y2d3JwOGlfbTBwWHZqbkYtS0ZCR1paMzZua25IVHJ0NFZkdlVSbEN6NmYxYVNrUndLV05pYzg2T3Y4TWllWGhwdDFKVzlrdkpBRE9yb2YwbVU5cnhxaXRSSXQzVlhkV1BVOWFoZ0IySVNwamM4ZnlzT01uR3ZJVUdMZHUzdmFlV05kNVBpa2Z4Zmg?oc=5"
   },
   {
    "t": "Aston Villa 2-0 Leeds | Premier League highlights",
@@ -1328,28 +1348,18 @@
    "date": "2026-12-26",
    "src": "TNT Sports",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU1B3bDNEUnNmOVpOVHc3TGdJNFFMbmc5ZnhaY205YlZYT3Z5dk1acEZKbkNqeU1WcE5TNWJYWnpzMU9ncHlpcmlJS2VzZk9sXy1GanppWGlLZ2FFMUFacnU2N1FhTzR4a3BNWTA3dVRMcl83RE5CUklxMGlrSktBc1JPNnVBa044d2U5Z3VaTlVfY1NyaDNXcUg0QkFEcFVSZ21NVU16cEx4Smt0a2pkdTJCRndGVGt5dEoyUWhHSFR3eGwwVl9DNW1Kd3QwMDNDbm0wWTFQSGV0SWc?oc=5"
-  },
-  {
-   "t": "\"Not our best day\" Farke reflects on Boxing Day loss to Villa",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/not-our-best-day-farke-reflects-on-boxing-day-loss-to-villa",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/7EUYA8qmDIBhLMeUmKLHq4/b1eff28948beb0a59fc99d981b1bfae3/Daniel_Farke_Aston_Villa_Dec_26_Post_Match_Clapping.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
-   "s": "",
-   "date": "2026-12-26",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/1P6WccN4fZoW2LbSeSOoui/eb44e35ecf878846bf4adfa018e11fd4/James_Justin_vs_Aston_Villa__A__Dec_26.jpg?w=1200&h=630&fit=crop&f=face"
   }
  ],
  "match": {
   "opp": "Hull City",
   "oppPos": "8th with 25 points from 17 games",
   "oppForm": [
+   [
+    "Liverpool",
+    "H",
+    "1-1",
+    "D"
+   ],
    [
     "Manchester City",
     "A",
@@ -1373,12 +1383,6 @@
     "H",
     "1-1",
     "D"
-   ],
-   [
-    "Crystal Palace",
-    "A",
-    "3-2",
-    "W"
    ]
   ],
   "oppKey": "Oliver McBurnie is their top scorer with 7 league goals and 3 assists.",
@@ -1786,6 +1790,16 @@
    "r": 0,
    "saves": 0,
    "cs": 0
+  },
+  "Callum Mills": {
+   "nat": "England",
+   "apps": 0,
+   "starts": 0,
+   "mins": 0,
+   "g": 0,
+   "a": 0,
+   "y": 0,
+   "r": 0
   }
  },
  "playersSrc": [
@@ -1924,7 +1938,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 26 Dec 2026"
+  "tableDate": "Updated 27 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2431,7 +2445,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 26 Dec 2026"
+  "tableDate": "Updated 27 Dec 2026"
  },
  "history": [
   [
@@ -3237,6 +3251,12 @@
  ],
  "videos": [
   {
+   "id": "mVkEFVg61Iw",
+   "t": "Leeds Stay 6th! | Brentford, Newcastle & Hull Drop Points! | Farke's BIG Message | Leeds United News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-26"
+  },
+  {
    "id": "XXqqHfTys1s",
    "t": "Aston Villa 2-0 Leeds United | Premier League highlights",
    "ch": "Leeds United Official",
@@ -3399,12 +3419,6 @@
    "date": "2026-12-24"
   },
   {
-   "id": "VHdrD95cABU",
-   "t": "Leeds In Talks For El Khannouss? €40m Price Tag! | Leeds United Transfer News!",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-24"
-  },
-  {
    "id": "P_6CZYl2Lhg",
    "t": "FE’LEEDS NAVIDAD! The Brocast Christmas Special",
    "ch": "Leeds Bros",
@@ -3459,23 +3473,23 @@
  ],
  "forms": {
   "Arsenal": "WWDDD",
-  "Manchester City": "WDDWD",
-  "Brighton": "WWDDL",
-  "Liverpool": "WDLWD",
-  "Aston Villa": "WWDWD",
-  "Leeds United": "WDWLW",
-  "Brentford": "LWDDW",
-  "Hull City": "LWWDW",
-  "Newcastle United": "WWLWW",
+  "Manchester City": "WWDDW",
+  "Brighton": "WWWDD",
+  "Liverpool": "DWDLW",
+  "Aston Villa": "WWWDW",
+  "Leeds United": "LWDWL",
+  "Brentford": "DLWDD",
+  "Hull City": "DLWWD",
+  "Newcastle United": "LWWLW",
   "Chelsea": "LDWWL",
-  "Tottenham Hotspur": "LLDDW",
-  "Bournemouth": "DLLDW",
+  "Tottenham Hotspur": "WLLDD",
+  "Bournemouth": "LDLLD",
   "Nottingham Forest": "WDDDW",
-  "Everton": "LLDLD",
-  "Sunderland": "DDWLL",
+  "Everton": "LLLDL",
+  "Sunderland": "WDDWL",
   "Coventry City": "DLLWL",
-  "Fulham": "LLDDL",
-  "Ipswich Town": "LLLLD",
+  "Fulham": "LLLDD",
+  "Ipswich Town": "DLLLL",
   "Crystal Palace": "DWDLL",
   "Manchester United": "LLWLL"
  },
@@ -3561,7 +3575,8 @@
   "_Fi1PYyRsG8": 0,
   "YZm6Bs-TIJE": 0,
   "Hev5q9SAokk": 1,
-  "U_iFyN7ySIA": 0
+  "U_iFyN7ySIA": 0,
+  "mVkEFVg61Iw": 0
  },
  "plHistory": {
   "seasons": {
@@ -5564,7 +5579,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-26T22:16:13.532Z",
+ "updatedAt": "2026-12-27T01:44:14.097Z",
  "report": {
   "d": "2026-12-26",
   "opp": "Aston Villa",
@@ -5594,13 +5609,6 @@
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/26/13/29/GettyImages-2310777555.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
    },
    {
-    "t": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
-    "date": "2026-12-26",
-    "src": "Leeds United",
-    "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
-    "img": "https://images.ctfassets.net/phva2knh4vy5/1P6WccN4fZoW2LbSeSOoui/eb44e35ecf878846bf4adfa018e11fd4/James_Justin_vs_Aston_Villa__A__Dec_26.jpg?w=1200&h=630&fit=crop&f=face"
-   },
-   {
     "t": "Leeds United team news vs Aston Villa with decision taken on three injury doubts & Ethan Ampadu replacement",
     "date": "2026-12-26",
     "src": "Yorkshire Evening Post",
@@ -5623,9 +5631,15 @@
    },
    {
     "t": "Aston Villa 2-0 Leeds: Ilia Gruev's own goal after Nicolas Jackson's opener helps Villa leapfrog opponents into fifth",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "src": "Sky Sports",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2xIS2VLWkFERWFvcUplWDBPaE1GN2c4U2NOb3ozRkFfcW93b1Y2UGYtODMtZnBzMURZXy03TVJpWW40YTRjRzlYWG1ENzdkOTFiUHptYlprLUxhYmViSzRPUDdHODl2MHZXalgxNHp2SkVvblBnV255VTE4cW9aSFJYSFM5U3lMVjBmSnRPWlJPdWM0cjFrZVVSMkUxNDhDNlliOXRlTkV2aXRubTNiVG54dE9wdDR6STN4OWdSUTdwcHUtaHpld2pvbG94aHNHSlh0ZlFkOExEZGV4a2dHN1RWdFlmdFVlYTEtV0w1eld1TWhxLWc?oc=5"
+   },
+   {
+    "t": "Premier League - Aston Villa 2 - 0 Leeds United",
+    "date": "2026-12-26",
+    "src": "OneFootball",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXZSSEJISDNraUg1YWJDM1JKcmpndnBRc2FUU0pqRmdOVjNZaEpjRnpQYXExX3lfTlBSTzBQWDBxZXdjUGhyOGY5RTUyRlQ5cmdsaktEem9OT19uTGpqZmRRRkVhOWNhWkUtWmZJRmhidndxMHRMeV9DVkJUeUFWMW5pVUhNdHllaDZlV2Zn?oc=5"
    }
   ],
   "videos": [
