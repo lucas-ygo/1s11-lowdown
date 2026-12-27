@@ -669,8 +669,8 @@
    11,
    5,
    1,
-   28,
-   14,
+   29,
+   15,
    38
   ],
   [
@@ -849,8 +849,8 @@
    3,
    4,
    10,
-   22,
-   38,
+   23,
+   39,
    13
   ],
   [
@@ -1252,6 +1252,13 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYXFEM0VJeHYzTWozd3ZhcWFKN1dENkd4VkxscE5BM05kU2VJWGsyajJvTmNHOHQ4c2dlTm14cmFhVTA0RjdzbkZQUkJ0ODVoMW1aTEtaT282SnphM0wtX2s3b2RBa281MVdEamZsdHQ0SmFEQVNyYTlHSEZ2VnNqdFJRa1JOM2YyQ3c4REQ0QXBqSHVKb2xWSjRWODQ0TUdvbGJySDdWZm9ETGRNQksyOFNZeEdoQVVmRDJkanBNLXpJbHNxRGIwTF9zczJ4YldXM1ZIbUcwSm1fSjQ?oc=5"
   },
   {
+   "t": "Ross Barkley beams after victory over Leeds United",
+   "s": "",
+   "date": "2026-12-27",
+   "src": "Aston Villa",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT05JcEM3RWRyWGh4VVJxRUdnZC1SYi1ROEw0dDhxQV9xMk9wMXA3WUI0d1huSWg4eUQ2dVBfZmtNSmxFbVJMcnRRVzVRdDBLRmlXMFZMTldoUWpNUlQ0RFdRdWxoSlJ2NkNZa1VRTWEwYnU5VzRGemFiaTR2Vk12bEt5UTF6dGNlZ0RxNEJrVGFYYmxQLXliY01LV2JPNzJCbTJYQV9FVQ?oc=5"
+  },
+  {
    "t": "Why Daniel Farke could be the biggest obstacle in Leeds’ reported Conor Gallagher pursuit",
    "s": "",
    "date": "2026-12-27",
@@ -1324,13 +1331,6 @@
    "date": "2026-12-27",
    "src": "Aston Villa",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kYTRZdzBMY01JOGZ3V3NCX0lNbk1Wam5NTHA1SnVBVFdmQjFNUHVTaU1MUmVINllKb20xdDA0RXJUYTZRZUhDcGlWazEtd2hTUjhiTzYxUG9hc3QzTUQwSllFRUM0VVVIS3lqc3IyWHBLLTZf?oc=5"
-  },
-  {
-   "t": "Ross Barkley beams after victory over Leeds United",
-   "s": "",
-   "date": "2026-12-27",
-   "src": "Aston Villa",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT05JcEM3RWRyWGh4VVJxRUdnZC1SYi1ROEw0dDhxQV9xMk9wMXA3WUI0d1huSWg4eUQ2dVBfZmtNSmxFbVJMcnRRVzVRdDBLRmlXMFZMTldoUWpNUlQ0RFdRdWxoSlJ2NkNZa1VRTWEwYnU5VzRGemFiaTR2Vk12bEt5UTF6dGNlZ0RxNEJrVGFYYmxQLXliY01LV2JPNzJCbTJYQV9FVQ?oc=5"
   },
   {
    "t": "Villa 2-0 Leeds United | Premier League Highlights",
@@ -3248,6 +3248,12 @@
  ],
  "videos": [
   {
+   "id": "L-DPPf_bozY",
+   "t": "Bijol BIG Bid? | Page Linked to Leeds? | Gloukh Transfer Talk! | Leeds United Transfer News",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-27"
+  },
+  {
    "id": "nzGnO3jwfVo",
    "t": "🚨 I GOT A LEEDS UNITED HAND TATTOO! 😱",
    "ch": "Imagine Not Being Leeds",
@@ -3410,12 +3416,6 @@
    "date": "2026-12-25"
   },
   {
-   "id": "4wqx7QUzBhM",
-   "t": "Leeds' 40m MEGA January Transfer Budget! | Gallagher Transfer Talks? | Leeds United Transfer News!",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-25"
-  },
-  {
    "id": "dcxowBxRw2s",
    "t": "MERRY CHRISTMAS!! Aston Villa v Leeds United - Everything you need to know!!",
    "ch": "LeedsAllOver",
@@ -3476,16 +3476,16 @@
   "Aston Villa": "WWWDW",
   "Leeds United": "LWDWL",
   "Brentford": "DLWDD",
-  "Chelsea": "WLDWW",
+  "Chelsea": "LDWWL",
   "Hull City": "DLWWD",
   "Newcastle United": "LWWLW",
   "Tottenham Hotspur": "WLLDD",
   "Bournemouth": "LDLLD",
-  "Nottingham Forest": "LWDDD",
+  "Nottingham Forest": "WDDDW",
   "Everton": "LLLDL",
   "Sunderland": "WDDWL",
-  "Coventry City": "LDLLW",
-  "Manchester United": "WLLWL",
+  "Coventry City": "DLLWL",
+  "Manchester United": "LLWLL",
   "Fulham": "LLLDD",
   "Crystal Palace": "DWDLL",
   "Ipswich Town": "DLLLL"
@@ -3559,10 +3559,10 @@
   "OsB0Ws6BuEY": 1,
   "RtvCLBO0Fxs": 0,
   "ukyUGyrqrAM": 0,
-  "X0_k6C2dEGQ": 1,
   "OVkVZFDmVw4": 1,
   "nzGnO3jwfVo": 0,
-  "V6FP8jnYA_0": 0
+  "V6FP8jnYA_0": 0,
+  "L-DPPf_bozY": 0
  },
  "plHistory": {
   "seasons": {
@@ -5565,7 +5565,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-27T19:16:14.901Z",
+ "updatedAt": "2026-12-27T23:01:50.693Z",
  "report": {
   "d": "2026-12-26",
   "opp": "Aston Villa",
