@@ -1,14 +1,8 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
-  {
-   "d": "2026-12-29 19:30",
-   "opp": "Hull City",
-   "ha": "A",
-   "comp": "Premier League"
-  },
   {
    "d": "2027-01-01 20:00",
    "opp": "Everton",
@@ -137,6 +131,49 @@
   }
  ],
  "results": [
+  {
+   "d": "2026-12-29",
+   "opp": "Hull City",
+   "ha": "A",
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "pen",
+     "Dominic Calvert-Lewin",
+     "5"
+    ],
+    [
+     "L",
+     "g",
+     "James Justin",
+     "37"
+    ],
+    [
+     "L",
+     "g",
+     "Nico Elvedi",
+     "40"
+    ],
+    [
+     "L",
+     "g",
+     "Anton Stach",
+     "80"
+    ],
+    [
+     "L",
+     "g",
+     "Anton Stach",
+     "87"
+    ]
+   ],
+   "id": 560716,
+   "f": 5,
+   "a": 0,
+   "att": 24468,
+   "venue": "The MKM Stadium"
+  },
   {
    "d": "2026-12-26",
    "opp": "Aston Villa",
@@ -661,7 +698,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "29 Dec 2026",
+ "tableDate": "30 Dec 2026",
  "table": [
   [
    "Arsenal",
@@ -675,23 +712,33 @@
   ],
   [
    "Manchester City",
-   17,
+   18,
    10,
-   4,
+   5,
    3,
    34,
    22,
-   34
+   35
   ],
   [
    "Brighton",
-   17,
+   18,
    10,
-   3,
    4,
-   36,
-   11,
-   33
+   4,
+   37,
+   12,
+   34
+  ],
+  [
+   "Leeds United",
+   18,
+   8,
+   6,
+   4,
+   27,
+   14,
+   30
   ],
   [
    "Liverpool",
@@ -714,16 +761,6 @@
    28
   ],
   [
-   "Leeds United",
-   17,
-   7,
-   6,
-   4,
-   22,
-   14,
-   27
-  ],
-  [
    "Brentford",
    17,
    6,
@@ -744,16 +781,6 @@
    26
   ],
   [
-   "Hull City",
-   17,
-   6,
-   7,
-   4,
-   23,
-   17,
-   25
-  ],
-  [
    "Newcastle United",
    17,
    7,
@@ -764,14 +791,24 @@
    25
   ],
   [
-   "Tottenham Hotspur",
-   17,
-   6,
-   5,
-   6,
+   "Hull City",
    18,
-   17,
-   23
+   6,
+   7,
+   5,
+   23,
+   22,
+   25
+  ],
+  [
+   "Tottenham Hotspur",
+   18,
+   6,
+   6,
+   6,
+   19,
+   18,
+   24
   ],
   [
    "Bournemouth",
@@ -784,6 +821,16 @@
    23
   ],
   [
+   "Everton",
+   18,
+   4,
+   7,
+   7,
+   18,
+   25,
+   19
+  ],
+  [
    "Nottingham Forest",
    17,
    4,
@@ -791,16 +838,6 @@
    7,
    17,
    23,
-   18
-  ],
-  [
-   "Everton",
-   17,
-   4,
-   6,
-   7,
-   18,
-   25,
    18
   ],
   [
@@ -867,11 +904,19 @@
  "scorers": [
   [
    "Dominic Calvert-Lewin",
-   9
+   10
   ],
   [
    "Noah Okafor",
    4
+  ],
+  [
+   "Anton Stach",
+   3
+  ],
+  [
+   "James Justin",
+   2
   ],
   [
    "Sean Longstaff",
@@ -882,33 +927,33 @@
    2
   ],
   [
+   "Nico Elvedi",
+   1
+  ],
+  [
    "Daniel James",
    1
   ],
   [
    "Brenden Aaronson",
    1
-  ],
-  [
-   "James Justin",
-   1
-  ],
-  [
-   "Anton Stach",
-   1
   ]
  ],
  "assists": [
+  [
+   "Harry Wilson",
+   3
+  ],
+  [
+   "Sean Longstaff",
+   3
+  ],
   [
    "Dominic Calvert-Lewin",
    2
   ],
   [
    "Gabriel Gudmundsson",
-   2
-  ],
-  [
-   "Harry Wilson",
    2
   ],
   [
@@ -933,10 +978,6 @@
   ],
   [
    "Nico Elvedi",
-   1
-  ],
-  [
-   "Sean Longstaff",
    1
   ]
  ],
@@ -1218,220 +1259,241 @@
  ],
  "news": [
   {
-   "t": "Jayden Bogle says Leeds United have put Boxing Day to bed ahead of derby clash",
+   "t": "\"Good night to end a good year\" Stach reflects on brace against Hull",
    "s": "",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/jayden-bogle-says-leeds-united-have-put-boxing-day-to-bed-ahead-of-derby-clash",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/3bRhwF9HbtVoZ1cSyEVtyp/5dd9e91aa3410bc520e60c2cace94c0b/jayden_arrival.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.leedsunited.com/en/news/good-night-to-end-a-good-year-stach-reflects-on-brace-against-hull",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/nTapLJvJ9TKfuyWxPWlfy/7add8ff582bcda28131dc15e888cb858/Anton_Stach_Hull_City_Dec_26_Post_match_celebrations.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "Hull City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+   "t": "Farke declares \"perfect night\" after five star performance",
    "s": "",
-   "date": "2026-12-29",
-   "src": "Sky Sports",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYk5TVkZTaERWS3RlbDNSMDM5OG45dGNfRHF2SnR0SGg1UVRXblVQTEtDR1Jtdkw4WWpCVUxHVXFDaE5BTzNBWGVCc3NUb0ZPbE83bWNoWDFfdlFTUk40cU1jVnJpcm1PNk1SNXRJWlhKU3Z5MndXYmJZbzdWM0MyOGlHc29rOVQ5c1dWMnBpSmJ4U2MxbmFPeFVRUDZJcTl3NWFIeWZMbGhoTklDLTl2MGJYcVlCdVBPa3NpSlRxS2pnMmJJdTk1SDZFVURQOU4wZEN4MzNZcTNXZWRoWkhzRkdhQng2bURjZllsM2JPZw?oc=5"
-  },
-  {
-   "t": "Big defensive change amid quadruple boost as Daniel Farke names Leeds United team vs Hull City",
-   "s": "The Leeds United for this evening’s Yorkshire derby at Hull City.",
-   "date": "2026-12-29",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-dan-james-9529465",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/17/54/GettyImages-2310707204.jpg?width=1200&auto=webp&trim=0%2C13%2C9%2C0"
-  },
-  {
-   "t": "Captain, defender and attacker all return to Daniel Farke’s side for Hull visit",
-   "s": "",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/captain-defender-and-attacker-all-return-to-daniel-farkes-side-for-hull-visit",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/5FTtkCcsKMXtaDteB8H42l/5fb57d918c0f5b84f15d149554cc003e/MB_Manchester_City_Leeds_United_20261202_181906_4261.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.leedsunited.com/en/news/farke-declares-perfect-night-after-five-star-performance",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/6nA8IY4rCWLpVh2ljvGhIw/0ce6428ca21acdde4985d371069d7b2b/Daniel_Farke_Hull_City_Dec_26_Post_match_clapping.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "Okafor and Rodon start for Leeds at Hull LIVE!",
+   "t": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
+   "s": "",
+   "date": "2026-12-30",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/mauled-the-tigers-watch-leeds-5-0-win-away-to-hull-city",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/2SOHPmEYqmjN28XJYM6LsP/3a6b722080bb7cde28b9c0a430fdb1c8/Nico_Elvedi_Hull_City_Dec_26_Celebrating_goal.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
    "s": "",
    "date": "2026-12-29",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
-   "img": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-hull_7439119.jpg?20261221092238"
+   "src": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdW9zREFRZUVDc1FIOUd3NVJLekJzWmd6eUM1MGFoNlcxejR3WVNrMTZkSHNKa2lSRnk4NDlxbGVwWmMyZ3VyTWxBS2dkTVh3R1BQVzJxZ1gxOHNHVlZfdzFPUmxfQjl0cXI1STUwNWh2c3A2YlRoR2V5Vl8tRkZnMnFkNGlENDdXYmJzVkNVNjg?oc=5"
   },
   {
-   "t": "How to watch Hull City vs Leeds United: Live stream details and TV channels for all-Yorkshire Premier League clash",
+   "t": "Leeds United: Daniel Farke 'inspired' by 'massive club' in search for Europe",
    "s": "",
    "date": "2026-12-29",
-   "src": "FourFourTwo",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTlob0daUENNei01dEpzREh2bkNMRXY3aURRdDYyamJKVkc5dXdPWUVWZGNVUlhvTUVyV1k5YVpVX01UV09aY0tfcEJPME4xalFvU3Qtcm1nNzBiQzZYdVZmNlpxMmJRV2Y2a2lxNlpRT1FXS1dvYy1zanZDLUhWY2V1bnZlWFVvWExpTVNiNnNBMXc5a1hyOElB?oc=5"
+   "src": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MVmFEdThJbXVSd1RnR05Ub2ZmOHRaWGR1cXVqaUI3RXowZGRNcElMZXhUY0EwM29sQzY3SWFGOVYtM0dXeS1iN1VsV2dJeXhlZmVvdTZubFNnejdWOGVUZ01tZENBZjRf?oc=5"
   },
   {
-   "t": "Hull City vs Leeds United: Confirmed team news & live updates from MKM Stadium",
-   "s": "Leeds United head to Hull City’s MKM Stadium this evening",
+   "t": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+   "s": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
    "date": "2026-12-29",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/28/17/17/GettyImages-2311791404.jpg?width=1200&auto=webp&trim=0%2C8%2C62%2C0"
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg"
   },
   {
-   "t": "Leeds 'like' El Khannouss and Mo Missanga ahead of January as £40m budget emerges – report",
-   "s": "",
-   "date": "2026-12-29",
-   "src": "www.leedsunited.news",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeU1uRURuU2VTMXBkbzRyMFdXRzFLb1RmUlpjakRGQUZHWlQ2ZFEzNVhVTHlWMS1pOFlJZURaMkZtTGtQTWV6M0Jydzdadks2Z0FYdmJ3WHRVSWdHWlVBUmpOUUtfWkJxOVREc0JtLUJUSVpIZ0F0NTZzZkVBMXJnVFVLemRidm5jdDdmTWlHMzJTRXFVcHhsQS1TVFhRZFcyTUljYk5aa2R0TVRXb0ZxaC1RdnFtVURSekNKLThEVXpGOVk?oc=5"
-  },
-  {
-   "t": "Ex-Sheffield United, Hull City & Leeds United men among early favourites for EFL job",
+   "t": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
    "s": "",
    "date": "2026-12-29",
    "src": "Yorkshire Post",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQXzVYTTZQMU5pMm4wWmxXcGpQbk1JMURpYlBKWElZOFRzUW1aaURmNkdmb0NXRTBrd0ZnOWpBellzbkt2T3Z3VmxCZnk5QjNNQ3JITmcxUVJyelhxRDc4b3QyMThNS3hnU1A2RmVYM1RqWFlMa3h2bmMtOXg5Q2lKa1pvSS1jdl9KSnU5YW8yb29MQ1hZcFRmMHNKVHlsWXhmYW9IVkQ5THVuMXdteHJnM3ZITUx6bnVBOEVtNlRELW9VNXFrS2pYVkgza3Y?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUdZUlF6WW1ROUlHV0x0VWlQY3IwSUhtUXptajhIdDBrOVZjQkg4NHhFQVBYdmpzeWxpNHh5Q2VMZVFlSUxoUUxJN2dlLXlEcGtZdVpCVFVmelBiaXh2SG9KRDFHbnlsb1BLT0o5S0tKTjZjZkF0b3BqSDdxMDhYaURrLTJ1MzVYNF91YmQzQ0huUDlJaW5EdHdRR0hkUTlzMU5adlBldHVkeF81MU5UTkQ2TWF6Z09fQTRzSjlNeEk2eW5icmV6eGgtWmVvUGh1MkJnNEVoQ3Rpa2lkQzRn?oc=5"
   },
   {
-   "t": "Bringing 2026 to a close! How to watch Hull City vs Leeds United",
+   "t": "Hull City boss certain of Leeds United’s European credentials after 5-0 battering",
+   "s": "The Hull City manager was gracious in defeat to Leeds United",
+   "date": "2026-12-29",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sergej-jakirovic-reaction-9531483",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/22/57/GettyImages-2311233412.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0"
+  },
+  {
+   "t": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+   "s": "Hull City manager Sergej Jakirovic shares his thoughts after his side's 5-0 defeat at home to Leeds United in the Premier League.",
+   "date": "2026-12-29",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9164/live/0b5a6740-03d8-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "t": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
+   "s": "Leeds United manager Daniel Farke reacts to his side's emphatic 5-0 away win over Hull City in the Premier League.",
+   "date": "2026-12-29",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4955/live/3b32e5b0-03d7-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "t": "Daniel Farke picks out unexpected ‘best scene’ of Leeds United’s five-goal Hull City battering",
+   "s": "Leeds United enjoyed a near-perfect night at the MKM Stadium on Tuesday",
+   "date": "2026-12-29",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-daniel-farke-9531407",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/22/46/GettyImages-2311257009.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "Five star Leeds thrash Hull to move into top four",
+   "s": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "date": "2026-12-29",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "t": "Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City",
    "s": "",
    "date": "2026-12-29",
    "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/bringing-2026-to-a-close-how-to-watch-hull-city-vs-leeds-united",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/4uNCHq3d0W3rrLMdxBo24m/040da3418fbaeea2f59b757d944c8897/Dominic_Calvert-Lewin_Fulham_Dec_26_Celebration_Roar.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.leedsunited.com/en/news/farke-explains-why-hes-so-proud-of-away-fans-after-5-0-rout-of-hull-city",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/61Vqcat3UNCTW6H0IC0zTE/5d2160f14ce7fb6c9900a044baed7090/Nico_Elvedi_goal_vs_Hull_City__A__Dec_26.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "19 games unbeaten: The Yorkshire derby record Leeds want to extend",
+   "t": "James Justin on how 'best game plan of the season' led to Hull City win",
    "s": "",
    "date": "2026-12-29",
    "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/19-games-unbeaten-the-yorkshire-derby-record-leeds-want-to-extend",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/20MgTg6gXV8JM2Ia7x6ELU/e4e07756f9d2cd5a56a404a657bb1b3d/Daniel_James_Hull_City_Jan_25_Celebrating_goal.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.leedsunited.com/en/news/james-justin-on-how-best-game-plan-of-the-season-led-to-hull-city-win",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/7s6ayJuzrimOArZo101JWB/df02913f351035502d29a0fd876e5ef9/MB_Hull_City_Leeds_United_20261229_200709_1669.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "What Leeds' squad felt about Raphinha's move to Barcelona",
+   "t": "Anton Stach makes health admission after two-goal cameo in rout of Hull City",
    "s": "",
    "date": "2026-12-29",
-   "src": "Leeds United News",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVlZ4cEF3UVlGVXBRbXFRWGh1MDNFZms4blFPLXhWNTA0Z2NfM1VzcWZaUENQcEhmb2VqSVhYVWtva1VfMjVHczBEM2VFRlZOS3o4dXJ5TVVVQWoxUFl0UjRRbno2OUlPbVNFQWNTRmRBS2dFN3g4TU5jdEoweTR6b3FJZEhjbmRBbVVUSjlYMm1qdUlJRjA5eEg4TVVUR3VTSmZra0ZlYi1ZTDhLV0RmcEtkdVhLS0VEMlNfQjNFVm5wazdlZ2c?oc=5"
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/anton-stach-makes-health-admission-after-two-goal-cameo-in-rout-of-hull-city",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/6wbKxcjc2AkcCBRKxYpzXy/379b269b915b19d5938e29a2d896d22c/MB_Hull_City_Leeds_United_20261229_210322_2251.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer",
-   "s": "Daniel Farke’s stance on Leeds United’s squad and the January transfer window.",
-   "date": "2026-12-29",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-conor-gallagher-tottenham-hotspur-january-transfer-window-9530121",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/11/09/GettyImages-2310789031.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "Hull vs Leeds predictions: Premier League bet builder, tips and odds",
+   "t": "Hull City 0-5 Leeds United | Premier League highlights",
    "s": "",
    "date": "2026-12-29",
-   "src": "The Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcjQ4MDZ6dWlreGh4aF84VmthZC1SWEx3RE1lWFRSQWpYMnhvT3R2TGZTTGZyLWEyTzJmNVI4SUZDZ05qZ2xDTUo2TlNWUnQxLTV2ejFIU095WVhmOHRDdU5LbndncTBfdG12U0ctRjRJTmFYRjIwZDZCVUc0TFdIblc0elBVbThRblhkNUQ4QlhISzFQUkxfbHZrMEZ2dmc?oc=5"
-  },
-  {
-   "t": "Hull City's predicted XI to face Leeds United as Jakirovic faces selection nightmare",
-   "s": "",
-   "date": "2026-12-29",
-   "src": "Hull Live",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUwza2FCZWt5eWQzcGY1WWR6dnY5YWF0X0JRdVZxSC0yMGV3amNOUUljMHBNRjZlYUVXQ3paN2hHRFZMOXgzazNTZ0JkNzVZWGNKUURRcDhJRTlfLWVEc0ZJQnd6cW9Tb19vVGxkTWRGTnVSSWhDd09qdm5EWXVFSGlOSFFZcFpVOUpabUh4N1p5Y1lqZ0s5SmhXVEM5cFk?oc=5"
-  },
-  {
-   "t": "Leeds United given big fresh backing ahead of Hull City test after Aston Villa setback",
-   "s": "Big fresh backing for Leeds United ahead of tonight’s clash at Hull City.",
-   "date": "2026-12-29",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-aston-villa-dominic-calvert-lewin-lukas-nmecha-joe-gelhardt-9529302",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/28/17/22/GettyImages-2311773200.jpg?width=1200&auto=webp&trim=0%2C80%2C0%2C0"
+   "src": "Sky Sports",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUNWQ1I1WjZsRlVRZ2w2NWltZllqQTNBRFZnQm0zUGNxd3JRMnBWb3J2ak9yRF90X0RuUXptbFR0NkJDX3FMM1RuX0hXbEVQaVVvVEkxa3NPRUoxa1hQdFdQYi13Ry04SEZQWEV0YnItaU9wRmJmMUNWMmdWYUVGX1hJMHVPcWR3MS1OZHB3STV6Q3hvOWFaZWhRX1BHa2lySWh4N2xBbC1DejdHYi1jMzF0Y1Bjcm5UdU1z?oc=5"
   }
  ],
  "match": {
-  "opp": "Hull City",
-  "oppPos": "9th with 25 points from 17 games",
+  "opp": "Everton",
+  "oppPos": "13th with 19 points from 18 games",
   "oppForm": [
    [
-    "Liverpool",
+    "Manchester City",
     "H",
-    "1-1",
+    "0-0",
     "D"
    ],
    [
-    "Manchester City",
+    "Sunderland",
+    "H",
+    "0-2",
+    "L"
+   ],
+   [
+    "Nottingham Forest",
     "A",
     "1-2",
     "L"
    ],
    [
-    "Tottenham Hotspur",
-    "H",
-    "2-0",
-    "W"
-   ],
-   [
-    "Bournemouth",
+    "Brighton",
     "A",
-    "2-0",
-    "W"
+    "1-2",
+    "L"
    ],
    [
-    "Nottingham Forest",
+    "Fulham",
     "H",
-    "1-1",
+    "2-2",
     "D"
    ]
   ],
-  "oppKey": "Oliver McBurnie is their top scorer with 7 league goals and 3 assists.",
+  "oppKey": "Thierno Barry is their top scorer with 7 league goals and 2 assists.",
   "oppOut": [
    [
-    "Tim Iroegbunam",
-    "Hamstring injury, unknown return date",
-    "out"
-   ],
-   [
-    "Lewie Coyle",
-    "Concussion, expected back 2 Jan",
-    "out"
-   ],
-   [
-    "Eliot Matazo",
-    "Knee injury, unknown return date",
-    "out"
-   ],
-   [
-    "Oli McBurnie",
-    "Thigh injury, unknown return date",
-    "out"
-   ],
-   [
-    "Darko Gyabi",
-    "Thigh injury, 75% chance of playing",
-    "doubt"
-   ],
-   [
-    "Matt Targett",
-    "Ankle injury, unknown return date",
-    "out"
-   ],
-   [
-    "Hidemasa Morita",
-    "Groin injury, unknown return date",
-    "out"
-   ],
-   [
-    "Elliot Stroud",
-    "Calf injury, unknown return date",
-    "out"
-   ],
-   [
-    "Nobel Mendy",
-    "Thigh injury, 75% chance of playing",
-    "doubt"
-   ],
-   [
-    "Lucas Gourna-Douath",
-    "Suspended until 2 Jan",
-    "out"
-   ],
-   [
-    "Brooke Norton-Cuffy",
-    "Suspended until 2 Jan",
+    "Christian Nørgaard",
+    "Achilles injury, unknown return date",
     "out"
    ]
   ],
+  "h2hList": [
+   {
+    "d": "2026-01-26",
+    "ha": "A",
+    "f": 1,
+    "a": 1
+   },
+   {
+    "d": "2025-08-18",
+    "ha": "H",
+    "f": 1,
+    "a": 0
+   },
+   {
+    "d": "2023-02-18",
+    "ha": "A",
+    "f": 0,
+    "a": 1
+   },
+   {
+    "d": "2022-08-30",
+    "ha": "H",
+    "f": 1,
+    "a": 1
+   },
+   {
+    "d": "2022-02-12",
+    "ha": "A",
+    "f": 0,
+    "a": 3
+   },
+   {
+    "d": "2021-08-21",
+    "ha": "H",
+    "f": 2,
+    "a": 2
+   },
+   {
+    "d": "2021-02-03",
+    "ha": "H",
+    "f": 1,
+    "a": 2
+   },
+   {
+    "d": "2020-11-28",
+    "ha": "A",
+    "f": 1,
+    "a": 0
+   },
+   {
+    "d": "2004-04-13",
+    "ha": "H",
+    "f": 1,
+    "a": 1
+   },
+   {
+    "d": "2003-09-28",
+    "ha": "A",
+    "f": 0,
+    "a": 4
+   }
+  ],
+  "h2hTally": {
+   "w": 3,
+   "d": 5,
+   "l": 6,
+   "n": 14
+  },
   "src": [
    [
     "Premier League, football-data.org and ESPN",
@@ -1476,11 +1538,11 @@
  "players": {
   "James Trafford": {
    "nat": "England",
-   "apps": 17,
-   "mins": 1530,
-   "saves": 56,
-   "cs": 7,
-   "starts": 17,
+   "apps": 18,
+   "mins": 1620,
+   "saves": 58,
+   "cs": 8,
+   "starts": 18,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1498,20 +1560,20 @@
   },
   "Jayden Bogle": {
    "nat": "England",
-   "apps": 16,
+   "apps": 17,
    "g": 2,
    "y": 5,
    "a": 0,
-   "starts": 16,
+   "starts": 17,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1351
+   "mins": 1441
   },
   "Gabriel Gudmundsson": {
    "nat": "Sweden",
-   "apps": 13,
-   "mins": 1047,
+   "apps": 14,
+   "mins": 1070,
    "a": 2,
    "y": 2,
    "starts": 13,
@@ -1522,11 +1584,11 @@
   },
   "Tarik Muharemović": {
    "nat": "Bosnia and Herzegovina",
-   "apps": 17,
-   "mins": 1530,
+   "apps": 18,
+   "mins": 1620,
    "a": 2,
    "y": 1,
-   "starts": 17,
+   "starts": 18,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1534,9 +1596,9 @@
   },
   "Joe Rodon": {
    "nat": "Wales",
-   "apps": 5,
-   "starts": 3,
-   "mins": 218,
+   "apps": 6,
+   "starts": 4,
+   "mins": 308,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1546,9 +1608,9 @@
   },
   "Jaka Bijol": {
    "nat": "Slovenia",
-   "apps": 6,
+   "apps": 7,
    "starts": 3,
-   "mins": 258,
+   "mins": 269,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1558,35 +1620,35 @@
   },
   "James Justin": {
    "nat": "England",
-   "apps": 17,
-   "g": 1,
+   "apps": 18,
+   "g": 2,
    "y": 2,
    "a": 0,
-   "starts": 17,
+   "starts": 18,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1426
+   "mins": 1493
   },
   "Nico Elvedi": {
    "nat": "Switzerland",
-   "apps": 15,
-   "mins": 1300,
+   "apps": 16,
    "a": 1,
    "y": 2,
-   "starts": 14,
-   "g": 0,
+   "starts": 15,
+   "g": 1,
    "r": 0,
    "saves": 0,
-   "cs": 0
+   "cs": 0,
+   "mins": 1379
   },
   "Ethan Ampadu": {
    "nat": "Wales",
-   "apps": 16,
-   "mins": 1440,
+   "apps": 17,
+   "mins": 1530,
    "a": 1,
    "y": 5,
-   "starts": 16,
+   "starts": 17,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1606,15 +1668,15 @@
   },
   "Sean Longstaff": {
    "nat": "England",
-   "apps": 13,
+   "apps": 14,
    "g": 2,
-   "a": 1,
+   "a": 3,
    "y": 4,
-   "starts": 8,
+   "starts": 9,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 674
+   "mins": 764
   },
   "Brenden Aaronson": {
    "nat": "United States",
@@ -1630,15 +1692,15 @@
   },
   "Anton Stach": {
    "nat": "Germany",
-   "apps": 14,
-   "g": 1,
+   "apps": 15,
+   "g": 3,
    "a": 0,
    "starts": 7,
    "y": 0,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 800
+   "mins": 829
   },
   "Ilia Gruev": {
    "nat": "Bulgaria",
@@ -1654,21 +1716,21 @@
   },
   "Dominic Calvert-Lewin": {
    "nat": "England",
-   "apps": 17,
-   "g": 9,
+   "apps": 18,
+   "g": 10,
    "a": 2,
    "y": 3,
-   "starts": 17,
+   "starts": 18,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1483
+   "mins": 1550
   },
   "Harry Wilson": {
    "nat": "Wales",
-   "apps": 15,
-   "mins": 647,
-   "a": 2,
+   "apps": 16,
+   "mins": 676,
+   "a": 3,
    "y": 2,
    "starts": 6,
    "g": 0,
@@ -1678,8 +1740,8 @@
   },
   "Lukas Nmecha": {
    "nat": "Germany",
-   "apps": 15,
-   "mins": 275,
+   "apps": 16,
+   "mins": 298,
    "a": 2,
    "starts": 1,
    "g": 0,
@@ -1690,15 +1752,15 @@
   },
   "Noah Okafor": {
    "nat": "Switzerland",
-   "apps": 14,
+   "apps": 15,
    "g": 4,
    "y": 2,
    "a": 0,
-   "starts": 10,
+   "starts": 11,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 772
+   "mins": 833
   },
   "Alex Cairns": {
    "nat": "England",
@@ -1765,9 +1827,9 @@
   },
   "Ao Tanaka": {
    "nat": "Japan",
-   "apps": 16,
-   "starts": 15,
-   "mins": 1149,
+   "apps": 17,
+   "starts": 16,
+   "mins": 1210,
    "g": 0,
    "a": 1,
    "y": 2,
@@ -1922,7 +1984,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 29 Dec 2026"
+  "tableDate": "Updated 30 Dec 2026"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2429,7 +2491,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 29 Dec 2026"
+  "tableDate": "Updated 30 Dec 2026"
  },
  "history": [
   [
@@ -3235,33 +3297,99 @@
  ],
  "videos": [
   {
-   "id": "e4C83_JKhZ8",
-   "t": "Watch Along: Hull City V Leeds United | Premier League Game Week 18",
-   "ch": "The Leeds View",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "ywwaadEwVb8",
-   "t": "🚨LIVE: Hull City vs Leeds United Match Reaction!",
+   "id": "rtztPv3D0fE",
+   "t": "Man City Eye Trafford? | Farke On Elvedi & Gruev | Stach Speaks Out! | Leeds United Transfer News",
    "ch": "The Leeds Lens",
    "date": "2026-12-29"
   },
   {
-   "id": "S_vVnRKZCWI",
-   "t": "Matchday Live | Hull City v Leeds United",
+   "id": "8h4jz9ScGDw",
+   "t": "Hull City 0-5 Leeds United | Premier League highlights | Five-star Whites maul Tigers!",
    "ch": "Leeds United Official",
    "date": "2026-12-29"
   },
   {
-   "id": "UqzzjlX-uJ8",
-   "t": "Hull City vs Leeds United | Starting XI Live",
-   "ch": "Leeds Bros",
+   "id": "_90JPrSCV48",
+   "t": "“Terrific from the boys” | Daniel Farke reaction | Hull City 0-5 Leeds United",
+   "ch": "Leeds United Official",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "LincRPInWQk",
+   "t": "Matchday Live: The Verdict | Hull City v Leeds United",
+   "ch": "Leeds United Official",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "ChN_nnc_J84",
+   "t": "🚨 LEEDS ABSOLUTELY BATTERED THEM! 🔥 | Hull City 0-5 Leeds United | Match Reaction🦚",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "z9qEHQmdekc",
+   "t": "HULL CITY 0-5 LEEDS UNITED! 🚨 | YOU'VE BEEN PECKED BY THE PEACOCKS! | MATCH REACTION",
+   "ch": "One Leeds",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "KX6MnFv93AQ",
+   "t": "Hull 0-5 Leeds !! | Post match review",
+   "ch": "All Leeds TV",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "4WeonKXCgrY",
+   "t": "Instant Match Reaction: Hull City 0 V 5 Leeds United - Match Review",
+   "ch": "The Leeds View",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "oQtK4WOyN1E",
+   "t": "HULL CITY 0-5 LEEDS UNITED | PERFECT PERFORMANCE, 5 GOAL THRILLER, AMAZING WIN! - Match Reaction!",
+   "ch": "Ollie Ward",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "ywwaadEwVb8",
+   "t": "\"The Perfect Day\" Hull City 0-5 Leeds United Match Reaction!",
+   "ch": "The Leeds Lens",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "AkbLt2_6ygA",
+   "t": "Hull 0-5 Leeds United Premier League Match Reaction | ELVEDI SCORES 1ST GOAL AS UNITED BOUNCE BACK!",
+   "ch": "Kagey 1v1",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "wKbQVGpmY0I",
+   "t": "Pecked by the Peacocks! | Hull City 0–5 Leeds United Player Ratings",
+   "ch": "All Leeds TV",
    "date": "2026-12-29"
   },
   {
    "id": "1ZDRK2xgho4",
    "t": "🚨 Hull City V Leeds United LIVE | Premier League WATCHALONG | Mauled By The Tigers?🤣",
    "ch": "Imagine Not Being Leeds",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "JaE53COjGIY",
+   "t": "HULL CITY 0-5 LEEDS UNITED WATCHALONG! 🟠 | Premier League Live Commentary & Reaction",
+   "ch": "One Leeds",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "e4C83_JKhZ8",
+   "t": "Watch Along: Hull City V Leeds United | Premier League Game Week 18",
+   "ch": "The Leeds View",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "UqzzjlX-uJ8",
+   "t": "Hull City vs Leeds United | Starting XI Live",
+   "ch": "Leeds Bros",
    "date": "2026-12-29"
   },
   {
@@ -3272,7 +3400,7 @@
   },
   {
    "id": "kJWnojKcchw",
-   "t": "Match Reaction: Hull City Vs Leeds United",
+   "t": "Match Reaction: Hull City 0-5 Leeds United",
    "ch": "Leeds Bros",
    "date": "2026-12-29"
   },
@@ -3301,18 +3429,6 @@
    "date": "2026-12-29"
   },
   {
-   "id": "mHUz_SsZjSs",
-   "t": "Leeds' January Transfer Plan!? | Fans Demand Signings! | Bahoya Stays? | Leeds United Transfer News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "4WeonKXCgrY",
-   "t": "Instant Match Reaction: Hull City V Leeds United - Match Review",
-   "ch": "The Leeds View",
-   "date": "2026-12-29"
-  },
-  {
    "id": "aXDh5BRoYok",
    "t": "Leeds United Nearly Sacked Daniel Farke",
    "ch": "Football Stories with Jack Sterling",
@@ -3337,18 +3453,6 @@
    "date": "2026-12-28"
   },
   {
-   "id": "z9qEHQmdekc",
-   "t": "HULL CITY VS LEEDS UNITED! 🚨 | CAN LEEDS BOUNCE BACK!? | MATCH REACTION",
-   "ch": "One Leeds",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "JaE53COjGIY",
-   "t": "HULL CITY VS LEEDS UNITED WATCHALONG! 🟠 | Premier League Live Commentary & Reaction",
-   "ch": "One Leeds",
-   "date": "2026-12-28"
-  },
-  {
    "id": "rYUT9487ENQ",
    "t": "Leeds Fans Might Finally Appreciate Aaronson",
    "ch": "Football Stories with Jack Sterling",
@@ -3358,24 +3462,6 @@
    "id": "gD5nYjUNTes",
    "t": "Hull Could Go Above Leeds United If Farke Doesn’t Drop His Struggling Favourites",
    "ch": "Kagey 1v1",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "AkbLt2_6ygA",
-   "t": "Hull vs Leeds United Live Premier League Match Reaction",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "i-R7mqEpZ5A",
-   "t": "🚨 I CAN’T BELIEVE What I’m Hearing😱",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-28"
-  },
-  {
-   "id": "XqQFIuOPRlw",
-   "t": "Daniel Farke pre-match press conference | Hull City v Leeds United | Premier League",
-   "ch": "Leeds United Official",
    "date": "2026-12-28"
   },
   {
@@ -3415,12 +3501,6 @@
    "date": "2026-12-27"
   },
   {
-   "id": "XXqqHfTys1s",
-   "t": "Aston Villa 2-0 Leeds United | Premier League highlights",
-   "ch": "Leeds United Official",
-   "date": "2026-12-26"
-  },
-  {
    "id": "_Fi1PYyRsG8",
    "t": "Match Reaction: Aston Villa 2-0 Leeds United",
    "ch": "The Square Ball",
@@ -3431,24 +3511,6 @@
    "t": "Aston Villa v Leeds United LIVE Watchalong | Can Leeds End Villa's 12-Game Unbeaten Run?!",
    "ch": "JUSTJOE Football Show",
    "date": "2026-12-26"
-  },
-  {
-   "id": "Nl5qPdZbJP4",
-   "t": "Leeds Gift It Away! | Aston Villa 2–0 Leeds United | Instant Reaction",
-   "ch": "JUSTJOE Football Show",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "T_E7ejQTRzI",
-   "t": "Aston Villa 2-0 Leeds | Post match review",
-   "ch": "All Leeds TV",
-   "date": "2026-12-26"
-  },
-  {
-   "id": "u9PJyNBmiV0",
-   "t": "RUBBISH! LEEDS WERE OUTCLASSED BY VILLA! | Aston Villa 2-0 Leeds United Match Reaction!",
-   "ch": "Ollie Ward",
-   "date": "2026-12-26"
   }
  ],
  "historySrc": [
@@ -3457,19 +3519,19 @@
  ],
  "forms": {
   "Arsenal": "DWWDD",
-  "Manchester City": "WWDDW",
-  "Brighton": "WWWDD",
+  "Manchester City": "DWWDD",
+  "Brighton": "DWWWD",
+  "Leeds United": "WLWDW",
   "Liverpool": "DWDLW",
   "Aston Villa": "WWWDW",
-  "Leeds United": "LWDWL",
   "Brentford": "DLWDD",
   "Chelsea": "WLDWW",
-  "Hull City": "DLWWD",
   "Newcastle United": "LWWLW",
-  "Tottenham Hotspur": "WLLDD",
+  "Hull City": "LDLWW",
+  "Tottenham Hotspur": "DWLLD",
   "Bournemouth": "LDLLD",
+  "Everton": "DLLLD",
   "Nottingham Forest": "LWDDD",
-  "Everton": "LLLDL",
   "Sunderland": "WDDWL",
   "Coventry City": "LDLLW",
   "Manchester United": "WLLWL",
@@ -3490,8 +3552,6 @@
   "RHELyYDdupE": 0,
   "DHMEgdci0IE": 0,
   "WPqy2rJ_ejM": 1,
-  "hLyqcHtyEDA": 0,
-  "ZKHlsurFDrc": 1,
   "mHUz_SsZjSs": 0,
   "BR64AiIkTQU": 1,
   "4WeonKXCgrY": 0,
@@ -3568,7 +3628,16 @@
   "JYw5DNT0WG4": 0,
   "drLhgl9pji4": 0,
   "WQz5wfuM1mw": 0,
-  "R8NSlA1mJT0": 0
+  "R8NSlA1mJT0": 0,
+  "rtztPv3D0fE": 0,
+  "8h4jz9ScGDw": 0,
+  "_90JPrSCV48": 0,
+  "LincRPInWQk": 0,
+  "XTngMShprhQ": 0,
+  "ChN_nnc_J84": 0,
+  "KX6MnFv93AQ": 0,
+  "oQtK4WOyN1E": 0,
+  "wKbQVGpmY0I": 0
  },
  "plHistory": {
   "seasons": {
@@ -5450,6 +5519,13 @@
    ],
    "2026": [
     {
+     "d": "2026-12-29",
+     "opp": "Hull City",
+     "ha": "A",
+     "f": 5,
+     "a": 0
+    },
+    {
      "d": "2026-12-26",
      "opp": "Aston Villa",
      "ha": "A",
@@ -5571,112 +5647,119 @@
    ]
   }
  },
- "updatedAt": "2026-12-29T19:17:18.650Z",
+ "updatedAt": "2026-12-30T00:52:37.190Z",
  "report": {
-  "d": "2026-12-26",
-  "opp": "Aston Villa",
+  "d": "2026-12-29",
+  "opp": "Hull City",
   "ha": "A",
-  "f": 0,
-  "a": 2,
+  "f": 5,
+  "a": 0,
   "news": [
    {
-    "t": "Leeds United given big fresh backing ahead of Hull City test after Aston Villa setback",
+    "t": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
+    "date": "2026-12-30",
+    "src": "Leeds United",
+    "url": "https://www.leedsunited.com/en/news/mauled-the-tigers-watch-leeds-5-0-win-away-to-hull-city",
+    "img": "https://images.ctfassets.net/phva2knh4vy5/2SOHPmEYqmjN28XJYM6LsP/3a6b722080bb7cde28b9c0a430fdb1c8/Nico_Elvedi_Hull_City_Dec_26_Celebrating_goal.jpg?w=1200&h=630&fit=crop&f=face"
+   },
+   {
+    "t": "Hull City boss certain of Leeds United’s European credentials after 5-0 battering",
     "date": "2026-12-29",
     "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-aston-villa-dominic-calvert-lewin-lukas-nmecha-joe-gelhardt-9529302",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/28/17/22/GettyImages-2311773200.jpg?width=1200&auto=webp&trim=0%2C80%2C0%2C0"
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sergej-jakirovic-reaction-9531483",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/22/57/GettyImages-2311233412.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0"
    },
    {
-    "t": "Aston Villa 2-0 Leeds United: Do we have to?",
-    "date": "2026-12-27",
-    "src": "The Square Ball",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnRyRWEzRDZpMDFoclVKN1hQWWllU2p6S3JwclFRZXl4ZFBNTmtWa25GM1hNZUV4X2RTbGM2VVRlTGFXdlF1SWE5QldXU21sRXJVUDdPbkxNSEZPS2VVQjQ3ektObVo2VDJNYjNSLVRuNkdpT2JtUzhGczN1a0M4Ykh2d1VtMTRwTFE?oc=5"
+    "t": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+    "date": "2026-12-29",
+    "src": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo?at_medium=RSS&at_campaign=rss",
+    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9164/live/0b5a6740-03d8-11f2-b462-6bbda1ac84cb.jpg"
    },
    {
-    "t": "The Holy Trinity: Aston Villa conclusions from comfortable Premier League over Leeds United",
-    "date": "2026-12-27",
-    "src": "Aston Villa Review",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkhqQ3ZjdkRnTWFpcWpaaU15S2wzSjJmcnZvS0VFQ1RWM1dna3c5Z3dpR0JzMTAtUWNTS0syaTN1M1NfaTNYVVRPNlkwVk9OcTJTc1daREdlR0JuTUN5aThhLWVaSXQ2YWZLMFBnVTRvZEdZdG5oZDdsNHpnT2Q0X3ZyN1lWNUdIcEp3LVZxMGlvcFhKLTZhVHVJRzlJbGZYVnEyX1VwNDlHOWxhdEtsc3NDdWdEWjA?oc=5"
+    "t": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
+    "date": "2026-12-29",
+    "src": "BBC Sport",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o?at_medium=RSS&at_campaign=rss",
+    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4955/live/3b32e5b0-03d7-11f2-83aa-1be806eb3ef7.jpg"
    },
    {
-    "t": "Aston Villa show their physical and technical superiority in dominant win over Leeds United",
-    "date": "2026-12-27",
-    "src": "roundtable.io",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZlg3TVBYeWlieFZqX2NQYkVHal9fUHh6VEVadEZjRjR1b0Rnc25iSG44MV93dnhtMGVIS1RseTFubW1RUmlEXzNDZEhXSlhCZVhFY2dQRDdhVzZMRjJGd09TRkItSlhaVGVJV3hQTC1rOGRXOWJFUkVOWkZtN3RXXzhtR21oUy0xdE9SaW0zZk1MeEttcHVMQy1nVXpsRy1iSlhMZUtiZXhUSGZRb1JOX1RDMER4OVdZVnlXYzZ3UXJROEZMc3YxQWw4dlYya2dmWm1mOEs0cGhvTGlaVlRWWW83czdJeWQzcjdzSUw2aWM?oc=5"
+    "t": "Daniel Farke picks out unexpected ‘best scene’ of Leeds United’s five-goal Hull City battering",
+    "date": "2026-12-29",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-daniel-farke-9531407",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/22/46/GettyImages-2311257009.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
    },
    {
-    "t": "Leeds United boss Daniel Farke on 'heart-breaking' moment for Ilia Gruev at Aston Villa",
-    "date": "2026-12-27",
-    "src": "Wakefield Express",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTTZsclVmS3E3SWZJeXdVUTRhZEwwdW1xenlkNDRTTVgzZS1sd3paamhRaFdvQjFaN2dHZFRublVNTjJaMXpEMDNsQU96ZXFRb1ZPS1ltR1NPTnI4UEsyeC1rb1ZjdHVYTzNYOUs4ZjNXWTMzU3pYZ1M1M0ZOdXpsQzd1MVRWWUd3YVgxMlJnREZaZkF4dFZ2QllCaHFLaERUTFVNZi1DX2RIdmJlTERZMjA5cEQtcHRXby1rcUdTUHBhV0VjdU9xdTVRVWRVLXk0X0hnRHdUZl9GV2c5emVlVlc5SFBOQ1dELUxSbg?oc=5"
+    "t": "Leeds United player ratings vs Hull City with ‘utterly dominant’ 9/10 & raft of 8s in Whites rout",
+    "date": "2026-12-29",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-vs-hull-city-9530891",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/20/26/GettyImages-2312164762.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
    },
    {
-    "t": "Aston Villa 2-0 Leeds United",
-    "date": "2026-12-27",
-    "src": "Aston Villa",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kYTRZdzBMY01JOGZ3V3NCX0lNbk1Wam5NTHA1SnVBVFdmQjFNUHVTaU1MUmVINllKb20xdDA0RXJUYTZRZUhDcGlWazEtd2hTUjhiTzYxUG9hc3QzTUQwSllFRUM0VVVIS3lqc3IyWHBLLTZf?oc=5"
+    "t": "Hull City 0 Leeds United 5: Defender’s big first as hugely dominant Whites maul Tigers to shatter record",
+    "date": "2026-12-29",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nico-elvedi-anton-stach-9529482",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/21/59/GettyImages-2312164762.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
    },
    {
-    "t": "Premier League - Aston Villa 2 - 0 Leeds United",
-    "date": "2026-12-26",
-    "src": "OneFootball",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXZSSEJISDNraUg1YWJDM1JKcmpndnBRc2FUU0pqRmdOVjNZaEpjRnpQYXExX3lfTlBSTzBQWDBxZXdjUGhyOGY5RTUyRlQ5cmdsaktEem9OT19uTGpqZmRRRkVhOWNhWkUtWmZJRmhidndxMHRMeV9DVkJUeUFWMW5pVUhNdHllaDZlV2Zn?oc=5"
-   },
-   {
-    "t": "Premier League highlights: Aston Villa 2-0 Leeds United",
-    "date": "2026-12-26",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kdUMyLUYzQmhia3FWWU5kN2xleGktRldJRUxFcC04Nms1Z3JudXJVZC1hOFBRSzRtdjNyV1FrRnFCeWhyVk9WeERkcmY0MFZ5U2ZSOEhRS1JUOHN1empjcE9hTDFOMEtK?oc=5"
+    "t": "Big defensive change amid quadruple boost as Daniel Farke names Leeds United team vs Hull City",
+    "date": "2026-12-29",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-dan-james-9529465",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/29/17/54/GettyImages-2310707204.jpg?width=1200&auto=webp&trim=0%2C13%2C9%2C0"
    }
   ],
   "videos": [
    {
-    "id": "V6FP8jnYA_0",
-    "t": "HORROR OWN GOAL STUNS LEEDS FANS!😳 Aston Villa 2-0 Leeds United | Premier League 2026/27",
-    "ch": "LUFC Lewis",
-    "date": "2026-12-27"
-   },
-   {
-    "id": "YZm6Bs-TIJE",
-    "t": "Embarrassing First Half! Aston Villa 2-0 Leeds United | Leeds Fan Reaction & Player Ratings",
-    "ch": "All Leeds TV",
-    "date": "2026-12-27"
-   },
-   {
-    "id": "jmw_94SZuhM",
-    "t": "Match Reaction: Aston Villa 2-0 Leeds United",
-    "ch": "Leeds Bros",
-    "date": "2026-12-27"
-   },
-   {
-    "id": "XXqqHfTys1s",
-    "t": "Aston Villa 2-0 Leeds United | Premier League highlights",
+    "id": "8h4jz9ScGDw",
+    "t": "Hull City 0-5 Leeds United | Premier League highlights | Five-star Whites maul Tigers!",
     "ch": "Leeds United Official",
-    "date": "2026-12-26"
+    "date": "2026-12-29"
    },
    {
-    "id": "_Fi1PYyRsG8",
-    "t": "Match Reaction: Aston Villa 2-0 Leeds United",
-    "ch": "The Square Ball",
-    "date": "2026-12-26"
+    "id": "_90JPrSCV48",
+    "t": "“Terrific from the boys” | Daniel Farke reaction | Hull City 0-5 Leeds United",
+    "ch": "Leeds United Official",
+    "date": "2026-12-29"
    },
    {
-    "id": "Oj-wFvSDUdg",
-    "t": "Aston Villa v Leeds United LIVE Watchalong | Can Leeds End Villa's 12-Game Unbeaten Run?!",
-    "ch": "JUSTJOE Football Show",
-    "date": "2026-12-26"
+    "id": "LincRPInWQk",
+    "t": "Matchday Live: The Verdict | Hull City v Leeds United",
+    "ch": "Leeds United Official",
+    "date": "2026-12-29"
    },
    {
-    "id": "Nl5qPdZbJP4",
-    "t": "Leeds Gift It Away! | Aston Villa 2–0 Leeds United | Instant Reaction",
-    "ch": "JUSTJOE Football Show",
-    "date": "2026-12-26"
+    "id": "ChN_nnc_J84",
+    "t": "🚨 LEEDS ABSOLUTELY BATTERED THEM! 🔥 | Hull City 0-5 Leeds United | Match Reaction🦚",
+    "ch": "Imagine Not Being Leeds",
+    "date": "2026-12-29"
    },
    {
-    "id": "T_E7ejQTRzI",
-    "t": "Aston Villa 2-0 Leeds | Post match review",
-    "ch": "All Leeds TV",
-    "date": "2026-12-26"
+    "id": "z9qEHQmdekc",
+    "t": "HULL CITY 0-5 LEEDS UNITED! 🚨 | YOU'VE BEEN PECKED BY THE PEACOCKS! | MATCH REACTION",
+    "ch": "One Leeds",
+    "date": "2026-12-29"
+   },
+   {
+    "id": "4WeonKXCgrY",
+    "t": "Instant Match Reaction: Hull City 0 V 5 Leeds United - Match Review",
+    "ch": "The Leeds View",
+    "date": "2026-12-29"
+   },
+   {
+    "id": "oQtK4WOyN1E",
+    "t": "HULL CITY 0-5 LEEDS UNITED | PERFECT PERFORMANCE, 5 GOAL THRILLER, AMAZING WIN! - Match Reaction!",
+    "ch": "Ollie Ward",
+    "date": "2026-12-29"
+   },
+   {
+    "id": "ywwaadEwVb8",
+    "t": "\"The Perfect Day\" Hull City 0-5 Leeds United Match Reaction!",
+    "ch": "The Leeds Lens",
+    "date": "2026-12-29"
    }
   ]
  }
