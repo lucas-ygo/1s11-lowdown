@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "season": "2026/27",
  "manager": "Daniel Farke",
  "fixtures": [
@@ -698,7 +698,7 @@
    "venue": "The City Ground"
   }
  ],
- "tableDate": "31 Dec 2026",
+ "tableDate": "1 Jan 2027",
  "table": [
   [
    "Arsenal",
@@ -1283,6 +1283,13 @@
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/11/05/14/55/Predicted-Leeds-United-XI-vs-Tottenham.jpeg?width=1200&auto=webp&trim=804%2C531%2C293%2C28"
   },
   {
+   "t": "Predicted Leeds XI vs Everton with ‘different beast’ verdict & key player rested",
+   "s": "",
+   "date": "2026-12-31",
+   "src": "Yorkshire Evening Post",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2paeEpFSUQ2Rk1UZU05UlZhVGpRYkNoWlFUSnBHMmlHOGdBUENRTzJKWUR6blh5R0MtME5lTDJMT2w2TXdtT09US1M1aFJGS01mX1Z3enIxblNHc3VNWHhZQlE2SmVMcDJpNnpFRkw3Tzk5Sng1OWxjSWVJQmg1czRReF9rS0JGTldYU3M1WHpLZ29IXzd6UmtaUXlfU19DaTI3X2ZIOUlSV0xI?oc=5"
+  },
+  {
    "t": "Daniel Farke: The Leeds United story so far...",
    "s": "",
    "date": "2026-12-31",
@@ -1351,14 +1358,6 @@
    "img": "https://images.ctfassets.net/phva2knh4vy5/W6LFPJVwMVCiRFbFkuMLa/93bb70024ae596f207e1810fd5dca151/BOSS_SIGNING_1.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "Daniel Farke opens up on contract relief, Thorp Arch relationships and 2029 hopes",
-   "s": "",
-   "date": "2026-12-31",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/daniel-farke-opens-up-on-contract-relief-thorp-arch-relationships-and-2029-hopes",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/1siHtmCXU4tnlc1UO05tB6/f7cbec6fa333352dc2937e04254b455d/Farke_interview.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
    "t": "Paraag Marathe and Robbie Evans on Daniel Farke’s new deal",
    "s": "",
    "date": "2026-12-31",
@@ -1367,19 +1366,20 @@
    "img": "https://images.ctfassets.net/phva2knh4vy5/3s029BVHzkmkxUDEQ1aEXQ/fb136d860b8b72e4fae2d21d1395a22e/DF_PARAAG.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
+   "t": "Daniel Farke opens up on contract relief, Thorp Arch relationships and 2029 hopes",
+   "s": "",
+   "date": "2026-12-31",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-opens-up-on-contract-relief-thorp-arch-relationships-and-2029-hopes",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/1siHtmCXU4tnlc1UO05tB6/f7cbec6fa333352dc2937e04254b455d/Farke_interview.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
    "t": "Farke signs new Leeds contract",
    "s": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
    "date": "2026-12-31",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
    "img": "https://e1.365dm.com/26/12/1920x1080/skysports-daniel-farke-leeds_7445090.jpg?20261231133336"
-  },
-  {
-   "t": "Leeds United: Daniel Farke signs new contract until 2029",
-   "s": "",
-   "date": "2026-12-31",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oRWprSG5kRDBIV3ZQX1RIR0FFT0doNFZKbW1MVlpoNVZ2Y0MwaGFDbmFDTDFHVDJ4b0JveURlMXE3NXdaNjJhaUZscVZqM2g3WlFXeUN4Yk55Z2RFUnJ0YVAtSXNKa2ox?oc=5"
   }
  ],
  "match": {
@@ -1983,7 +1983,7 @@
     4
    ]
   ],
-  "tableDate": "Updated 31 Dec 2026"
+  "tableDate": "Updated 1 Jan 2027"
  },
  "u21": {
   "name": "Leeds United U21",
@@ -2490,7 +2490,7 @@
     1
    ]
   ],
-  "tableDate": "Updated 31 Dec 2026"
+  "tableDate": "Updated 1 Jan 2027"
  },
  "history": [
   [
@@ -5642,7 +5642,7 @@
    ]
   }
  },
- "updatedAt": "2026-12-31T22:22:38.372Z",
+ "updatedAt": "2027-01-01T02:57:01.173Z",
  "report": {
   "d": "2026-12-29",
   "opp": "Hull City",
@@ -5682,12 +5682,6 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUW9nUG1wQUhjMF9OVDRSUWhWdjc1X2pCRjlxTGQ5R1kwOTItNGI1N2QwT2NRaXdQdkJURjgwNTJ2ZTl0S1BYcFl2TkdZTXhGNXczTzJSOVhNNFNwVGlYZll1TGYtdURXa0N3LTB3aWROaUtxYXI4ZGMyZ0lOV1ZXVFBEdmlyd0VFZ2dmdWpTbjFrSGVUVTFvWHVyNl96SEFr0gGmAUFVX3lxTE1ZNGJsTUR6ZUlWck9fOXFrWGZDenhvT0xwUzZLRlBpczJfalFUcEprVVNtV1NhaThNQTJPNVQtT3ZQUWtyRTNIWFQ0TWhBZ1JhcW5uZ0o3UmFaOFFxR2h3eWs2YVphdno5cUVpcVlZdWxEMTZfWklra2hLbmtJemw3OFphRC1wM1I1YUdEZG9YNzFndnlYeHp3ZWxsXzZxX3Znd0ExcUE?oc=5"
    },
    {
-    "t": "HERE’S [WAY] TO Leeds United vs Hull City livestreams - Any fresh…",
-    "date": "2026-12-30",
-    "src": "Steady",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMURUT0d4MGdjR1p1aEtTdmExc1gyUWhQNlRGQmozX1M5WGc0TVlTdDVndVNQT1FsMnZhT0oyaElQdGRuSDRkWkdGLXAzNkc3Z3FJdVd2c1BwSUt3c0FuVmFTVS1SVjNHZVJNYWZCckZuZXMyTG13Q2ZMX0p0aHczT0NhdWtGTVk5eHd0T2VNVQ?oc=5"
-   },
-   {
     "t": "Where bookies think Leeds United will finish in new predicted final Premier League table after Hull City romp",
     "date": "2026-12-30",
     "src": "Yorkshire Evening Post",
@@ -5698,6 +5692,12 @@
     "date": "2026-12-30",
     "src": "Yahoo",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LcnNxT3p4MUNSNmYxMW9xUFpyeVpNd0hramdjNWViR0MyY0JWbjBiVnNMei1sMFhtdXcycU5YOTlxZHMtS283dXVuVi1wemZ5VzNQRzlKMmdraTNkV290WnVTdlBJM2lpbWUxckt4WmY3TE50?oc=5"
+   },
+   {
+    "t": "Hull City 0-5 Leeds United: What Daniel Farke said",
+    "date": "2026-12-30",
+    "src": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bi0zeV9XTEJTSWNOZ1pfSl9LQ1ZPREZHUEpPVUlzV29fOEJzOVR1TWxKZnhZQXp4U1lqYlljd0NLc0k4dUdfNFI2VHRzZlpIUDNVTHpkckhtbG9lRTdkMkE4TWRXd2JrWmlj?oc=5"
    }
   ],
   "videos": [
