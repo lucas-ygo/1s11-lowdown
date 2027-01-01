@@ -4,12 +4,6 @@
  "manager": "Daniel Farke",
  "fixtures": [
   {
-   "d": "2027-01-01 20:00",
-   "opp": "Everton",
-   "ha": "H",
-   "comp": "Premier League"
-  },
-  {
    "d": "2027-01-06 20:15",
    "opp": "Manchester City",
    "ha": "H",
@@ -131,6 +125,43 @@
   }
  ],
  "results": [
+  {
+   "d": "2027-01-01",
+   "opp": "Everton",
+   "ha": "H",
+   "comp": "Premier League",
+   "ev": [
+    [
+     "L",
+     "g",
+     "Noah Okafor",
+     "9"
+    ],
+    [
+     "L",
+     "g",
+     "Sean Longstaff",
+     "24"
+    ],
+    [
+     "L",
+     "g",
+     "Dominic Calvert-Lewin",
+     "45"
+    ],
+    [
+     "O",
+     "g",
+     "Charly Alcaraz",
+     "80"
+    ]
+   ],
+   "id": 560724,
+   "f": 3,
+   "a": 1,
+   "att": 37060,
+   "venue": "Elland Road"
+  },
   {
    "d": "2026-12-29",
    "opp": "Hull City",
@@ -731,6 +762,16 @@
    34
   ],
   [
+   "Leeds United",
+   19,
+   9,
+   6,
+   4,
+   30,
+   15,
+   33
+  ],
+  [
    "Liverpool",
    18,
    9,
@@ -739,16 +780,6 @@
    29,
    19,
    33
-  ],
-  [
-   "Leeds United",
-   18,
-   8,
-   6,
-   4,
-   27,
-   14,
-   30
   ],
   [
    "Brentford",
@@ -832,12 +863,12 @@
   ],
   [
    "Everton",
-   18,
+   19,
    4,
    7,
-   7,
-   18,
-   25,
+   8,
+   19,
+   28,
    19
   ],
   [
@@ -904,11 +935,15 @@
  "scorers": [
   [
    "Dominic Calvert-Lewin",
-   10
+   11
   ],
   [
    "Noah Okafor",
-   4
+   5
+  ],
+  [
+   "Sean Longstaff",
+   3
   ],
   [
    "Anton Stach",
@@ -916,10 +951,6 @@
   ],
   [
    "James Justin",
-   2
-  ],
-  [
-   "Sean Longstaff",
    2
   ],
   [
@@ -941,6 +972,10 @@
  ],
  "assists": [
   [
+   "Dominic Calvert-Lewin",
+   3
+  ],
+  [
    "Harry Wilson",
    3
   ],
@@ -949,7 +984,7 @@
    3
   ],
   [
-   "Dominic Calvert-Lewin",
+   "Ao Tanaka",
    2
   ],
   [
@@ -963,10 +998,6 @@
   [
    "Tarik Muharemović",
    2
-  ],
-  [
-   "Ao Tanaka",
-   1
   ],
   [
    "Daniel James",
@@ -1259,239 +1290,241 @@
  ],
  "news": [
   {
-   "t": "Ticket Information revealed for Chelsea clash",
+   "t": "‘Great to be part of’ - Sean Longstaff on the group’s mentality after latest win",
    "s": "",
    "date": "2027-01-01",
    "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/ticket-information-revealed-for-chelsea-clash",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/unfRrx78KGlaVnpPCzUqk/303b689a4419c865c8aeb8cc9162914d/Elland_Road_5.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.leedsunited.com/en/news/great-to-be-part-of-sean-longstaff-on-the-groups-mentality-after-latest-win",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/DkGmWbdCODXgvVEqqu3Og/f36b844096b26f7d2098a68725028a08/Sean_Longstaff_goal_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
   },
   {
-   "t": "Leeds United vs Everton live : Early team news as star drops hint, predicted line-up, TV details",
-   "s": "Early team news as Leeds United begin 2027 with a New Year’s Day clash against Everton under the Elland Road lights.",
+   "t": "Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton",
+   "s": "The Leeds United striker scored in a 3-1 win against his former club on Friday.",
    "date": "2027-01-01",
    "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-anton-stach-noah-okafor-gabi-gudmundsson-joe-rodon-sean-longstaff-9535474",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/15/54/GettyImages-2310684865-(2).jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dominic-calvert-lewin-everton-9535798",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/22/18/GettyImages-2312525260.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
   },
   {
-   "t": "Leeds United vs Everton: Early team news as star drops hint, predicted line-up, TV details",
+   "t": "My family received death threats - Calvert-Lewin",
+   "s": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+   "date": "2027-01-01",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"
+  },
+  {
+   "t": "‘Happy New Year’ - Everton win the perfect start to 2027 says Noah Okafor",
+   "s": "",
+   "date": "2027-01-01",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/happy-new-year-everton-win-the-perfect-start-to-2027-says-noah-okafor",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/7qbPGOntYaiz5mYKsbpNso/40e6ece86dcc6085f60c9a8a33956ee5/Noah_Okafor_goal_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Premier League: Leeds United 3-1 Everton - David Moyes post-match interview",
+   "s": "",
+   "date": "2027-01-01",
+   "src": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94QnVnWm1BZnZhdjBpQWRjXzJaVEV6MTJnSDl1T3ZaVFVlalNUZk0wM09vc1N2MTIwMHpFSTh5bGNqV3huakVjXzZINVYxT3lhWWtPNFR2TWVoNG4wVGI3VWZkaTI1Z0Q5?oc=5"
+  },
+  {
+   "t": "Farke on Leeds United performance and Calvert-Lewin's 'fire' against former club Everton",
+   "s": "",
+   "date": "2027-01-01",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/farke-on-leeds-united-performance-and-calvert-lewins-fire-against-former-club-everton",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/289XApcYWwVKV7QMQ7dSrN/63e87760551e8d5829ef6485e858ec48/Celebration_shot_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "I'm happy to have Calvert-Lewin - Farke",
+   "s": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+   "date": "2027-01-01",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "t": "Leeds beat struggling Everton to jump into top four",
+   "s": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "date": "2027-01-01",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "t": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
+   "s": "",
+   "date": "2027-01-01",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "img": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
+  },
+  {
+   "t": "Calvert-Lewin: Scoring against Everton was about more than football",
+   "s": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+   "date": "2027-01-01",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+   "img": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
+  },
+  {
+   "t": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+   "s": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+   "date": "2027-01-01",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+   "img": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629"
+  },
+  {
+   "t": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+   "s": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+   "date": "2027-01-01",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+   "img": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811"
+  },
+  {
+   "t": "Lee Sobot’s Leeds United player ratings vs Everton as star man scores 9/10, raft of 8s and sole puzzling 4",
+   "s": "Leeds United player ratings against Everton.",
+   "date": "2027-01-01",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-lee-sobot-everton-9535487",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/20/30/GettyImages-2312522721.jpg?width=1200&auto=webp&trim=0%2C4%2C101%2C0"
+  },
+  {
+   "t": "Lee Sobot’s Leeds player ratings vs Everton as star man scores 9/10, raft of 8s",
    "s": "",
    "date": "2027-01-01",
    "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNOVZzXy1aYnJpZ2NsYU0yUVN0N08zMHdFQXZkX05PNEFEOU5Ua1ZnUlhacjVnOWxnY2dFNDlHMmwtU1QzamRkRDFUeWhCcVZCYUp1RGdLWjBreExBZWNaamprb3licFNySnh1a242ZTRpOVZhY1VfOUxlWS10c0kyRkRZOXdFc2RGX0VJNnU0MkZGejB6b1pqWGRhV0xUaE82YmNFWEItMnY1elBoY0ZyZHRDdWRzdS1fWHpOWGRYSU9nOEN3SFZGcWowd2g5amdiUnlfY2tWX3BjRzd1LVVHeVFDMWlGSEZhdjJ1THFkUHFENkk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDYtLW1zNjkyR01lY1M4bzZzQWtvcVhVOC05OXlBQUpmc2hCN3BJQ3ExdnpMQm5qRFFoX1RNVnJ2Uk1ZRUpVS1lOb05wWm5icTl0VjFELWp4aVJpZUxESmVVdDV1dnIwaU1lMzVpbWMzLXhNV1AyNy1pZW0xNnQ3X1ZZeEFENmFnTVlQQ1hKYndYM0lVXzljYUNlRmpfcFlOeTJfdXJMSVE2eHFHOE9iVkw3dDNIb3dxVW1zYQ?oc=5"
   },
   {
-   "t": "Leeds United players set to be joined by mascots with a difference as club says thank you to fans",
+   "t": "Leeds United player ratings with trio of 9/10s in win over Everton",
    "s": "",
    "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/leeds-united-players-set-to-be-joined-by-mascots-with-a-difference-as-club-says-thank-you-to-fans",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/54tU4LJqpuczUTnFpDlcnI/bfac2af7da25e0e3c0b1c43a5f6c1793/Fans_Man_Utd_Oct_26_Players_pitch_fans_stand.jpg?w=1200&h=630&fit=crop&f=face"
+   "src": "Yorkshire Post",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnZ1MlRHeEswNTc1TGNtUEdGX2x2NXV6NmVjaWF3ZGkxMWlaOGR5RkM2Q29RZzVydTNaalRhRDV0UUlTeTlDMDAyRHB1MXI4bUtuZW9OUmZPSTBlYkJkM3FmeUJBejJxV0NNTWNlVjdNcnQ2OVFLb2p2M2xMYzMtUUR5cnR3X2Fjd3UtQThaRzl6T3RUSTM4Q1JwN2praFJIT0I1SllSOEI?oc=5"
   },
   {
-   "t": "Kicking off 2027! How to watch Leeds United vs Everton",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/3wRZ3lvGLg1rIuIGIDhy1U/9e84e89aef7b49a7fe6de80183957262/Jayden_Bogle_Hull_City_Dec_26_Tunnel_arrival.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Leeds United learn tempting price to sign Irish star who has blitzed the Championship as manager speaks out",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "TEAMtalk",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUxxMHVjb3J1LWxEQVZmUk9Nc2pnYklxbTZ3ZS1ubDNERzZldHJ2QmlUdHJrWC10S1MyTkd3YzhuUm14bngydHlTOGFDX1ZNRXJLdjdNX1Mtc01oVElsd0hCNEhkVkd6SFB1RDJfaklYdWlHN1I3N2NqMkRMMTdMdFhXNnZmRl8tVVhFZWQyQXBmWHpEZDl4VkgzX0IzbFZvU3o5eGMtTk8?oc=5"
-  },
-  {
-   "t": "Reuben Lopata-White extends Altrincham loan",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-extends-altrincham-loan",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/2JFvF5frOmIQzD8KXnCgNY/4cab20c25844a8c2d8a591d268b30958/1.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Everton line-ups for Leeds United as Jack Grealish and Thierno Barry decisions made",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Liverpool Echo",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzdTaGdnQkE5Uk5GQkQ0ZG52QnVDaTlndk02VDNkSng0MnpDazFVRUZOWjhJd0tWWnV4VUJYOXlsalB4b251MGtyeXFmWFZuOVA3bG9ETlhld3pBUU1GYlB1d3lzakhyVG1JcWRWM2gwS2N4YkpsRzFxN0s0ZnlNVV81WjRkdjRMXzhnXzVNcnZqZWEwM3podzJpczhyMnBa0gGmAUFVX3lxTE1TSHI4VXI5VXI3cnZjNjNTNEc1SElha1c3dEZxVWNLUFpYWXlNME56MnI2b1pQRnlGd29JV0dma1J6TlR5VnVNcUIycF95SEJkQ2RZS2JmNGgwbWt3NmpyS1hHN3R5ZmR2S2c2Zy03NXRTdjlPZm5JYXpzLS1fOGRBUVRWb0tGUEllaXhJb1luQy1jSktrbGtfNW53ZGxRcHc0MkhMdmc?oc=5"
-  },
-  {
-   "t": "Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions",
-   "s": "The YEP Leeds United jury have cast their verdict on tonight’s meeting with Everton",
+   "t": "Leeds United 3 Everton 1: First-half demolition job as Dominic Calvert-Lewin comes back to haunt former club",
+   "s": "Leeds United kicked off 2027 with a bang at Elland Road on Friday",
    "date": "2027-01-01",
    "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-everton-anton-stach-9534450",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/30/10/20/01MB1TVFSKR9T0CW151GY7K4VG.jpg?width=1200&auto=webp&trim=0%2C88%2C0%2C463"
-  },
-  {
-   "t": "Abbie Graham donates Christmas presents to Healthy Holidays children",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/abbie-graham-donates-christmas-presents-to-healthy-holidays-children",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/4BOkUQGFwiBEDIzyl9cuCH/e47ac6606a12f523ef391f1ee81e1002/2212_Healthy_Holidays_-_Abbie_Graham.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "New Jack Moylan twist emerges involving Leeds United & Everton",
-   "s": "The Irish sensation is continuing to attract Premier League interest as the January window opens",
-   "date": "2027-01-01",
-   "src": "Football League World",
-   "url": "https://footballleagueworld.co.uk/new-jack-moylan-twist-emerges-leeds-united-everton-cardiff-city/",
-   "img": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2027/01/jack-moylan-at-cardiff-city-bb8568bf6de80de195cb6d6a8d1b6360.jpg"
-  },
-  {
-   "t": "Leeds United and Everton keen on Cardiff City star",
-   "s": "Cardiff City could face a battle to keep hold of the attacking midfielder this winter amid attention from clubs in the Premier League. The post Leeds United and Everton keen on Cardiff City star appeared first on The72 -",
-   "date": "2027-01-01",
-   "src": "The72",
-   "url": "https://the72.co.uk/2027/01/01/cardiff-city-jack-moylan-eyed-by-leeds-united-everton-brentford/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cardiff-city-jack-moylan-eyed-by-leeds-united-everton-brentford",
-   "img": "https://cdn.the72.co.uk/wp-content/uploads/2026/11/Family_Stand_Cardiff_City_Stadium_-_Cardiff_City_v_West_Brom_September_28_2021-scaled-e1793708498807-1198x675.jpg"
-  },
-  {
-   "t": "Leeds United vs Everton: Prediction, Tips and Odds | Premier League",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "TNT Sports",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPam9mY0V4MzZieWh2M1dnYVBBeWlkUGhMa2xlZkYxTzNvLW1TOWxHcU00TlpnRXo1ampCbEFFMThFdC1QNi1qTHptSTNVeGt2UWdBblJuVVowU29xWDVRMkUwU21YUXZlWWZnZVhuWVZmYkxzajBEX2wzaEN3QjVpWWVGb09UM2oxd0o0ZVBSandDeDR3b3I1TGUtcmJzRm1JOFBjNGt0N1VPQ2NwQnZ2M2dYUU8?oc=5"
-  },
-  {
-   "t": "What channel is Leeds United vs Everton on? Kick-off time, TV & Stream details for Elland Road clash",
-   "s": "All the key details you need to know ahead of Leeds United’s Premier League meeting with Everton",
-   "date": "2027-01-01",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-kick-off-time-tv-stream-details-premier-league-9533841",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/06/02/11/17/GettyImages-2260341612-(3).jpeg?width=1200&auto=webp&crop=3%3A2"
-  },
-  {
-   "t": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-   "s": "",
-   "date": "2026-12-31",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSVVnWDhqMVFNZ01yMzRvd3VRN3V6VHdYcDU3NE9qLV80S3hnak45Qkpqdm9wM3FKbkQyb2p1d0VDUjZPYXM0VmRDbFhiVjR5N2ZNU3ZLTGcwemVoaGtrUXJuU05ld1JMV3ZxLW9TNko1TXQyTk1UeXc3TlJ1ODZGeTFUdVJXZE9FOXFKTWg2SzNPMmJYQkFVSWtIUk1oRWR2ZGk3dnBBUjhUSjlHRjlCcnFxREtoeVB6WURYY1lycnRqZ0tMd2Z0RGJlMS0?oc=5"
-  },
-  {
-   "t": "Daniel Farke hails supporters as ‘biggest asset’ to Leeds United",
-   "s": "",
-   "date": "2026-12-31",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/daniel-farke-hails-supporters-as-biggest-asset-to-leeds-united",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/70SjBWzgKS4q7kvE6IqZW7/db416a0991ec4af100b031b0a5f8e1eb/Daniel_Farke_Coventry_Nov_26_Clapping_post_match.jpg?w=1200&h=630&fit=crop&f=face"
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-score-goals-report-9535715",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/21/33/GettyImages-2312525250.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
   }
  ],
  "match": {
-  "opp": "Everton",
-  "oppPos": "14th with 19 points from 18 games",
+  "opp": "Manchester City",
+  "oppPos": "2nd with 35 points from 18 games",
   "oppForm": [
    [
-    "Manchester City",
-    "H",
+    "Everton",
+    "A",
     "0-0",
     "D"
    ],
    [
-    "Sunderland",
-    "H",
-    "0-2",
-    "L"
-   ],
-   [
-    "Nottingham Forest",
+    "Newcastle United",
     "A",
-    "1-2",
-    "L"
+    "2-1",
+    "W"
    ],
    [
-    "Brighton",
-    "A",
-    "1-2",
-    "L"
-   ],
-   [
-    "Fulham",
+    "Hull City",
     "H",
-    "2-2",
+    "2-1",
+    "W"
+   ],
+   [
+    "Chelsea",
+    "H",
+    "3-3",
+    "D"
+   ],
+   [
+    "Brentford",
+    "A",
+    "1-1",
     "D"
    ]
   ],
-  "oppKey": "Thierno Barry is their top scorer with 7 league goals and 2 assists.",
+  "oppKey": "Erling Haaland is their top scorer with 16 league goals and 1 assist.",
   "oppOut": [
    [
-    "Christian Nørgaard",
-    "Achilles injury, unknown return date",
+    "Mateo Kovačić",
+    "Unspecified injury, unknown return date",
     "out"
    ]
   ],
   "h2hList": [
    {
-    "d": "2026-01-26",
+    "d": "2026-12-02",
     "ha": "A",
-    "f": 1,
-    "a": 1
+    "f": 0,
+    "a": 2
    },
    {
-    "d": "2025-08-18",
+    "d": "2026-02-28",
     "ha": "H",
-    "f": 1,
-    "a": 0
-   },
-   {
-    "d": "2023-02-18",
-    "ha": "A",
     "f": 0,
     "a": 1
    },
    {
-    "d": "2022-08-30",
-    "ha": "H",
-    "f": 1,
-    "a": 1
-   },
-   {
-    "d": "2022-02-12",
+    "d": "2025-11-29",
     "ha": "A",
-    "f": 0,
+    "f": 2,
     "a": 3
    },
    {
-    "d": "2021-08-21",
-    "ha": "H",
-    "f": 2,
-    "a": 2
-   },
-   {
-    "d": "2021-02-03",
-    "ha": "H",
-    "f": 1,
-    "a": 2
-   },
-   {
-    "d": "2020-11-28",
+    "d": "2023-05-06",
     "ha": "A",
     "f": 1,
-    "a": 0
+    "a": 2
    },
    {
-    "d": "2004-04-13",
+    "d": "2022-12-28",
+    "ha": "H",
+    "f": 1,
+    "a": 3
+   },
+   {
+    "d": "2022-04-30",
+    "ha": "H",
+    "f": 0,
+    "a": 4
+   },
+   {
+    "d": "2021-12-14",
+    "ha": "A",
+    "f": 0,
+    "a": 7
+   },
+   {
+    "d": "2021-04-10",
+    "ha": "A",
+    "f": 2,
+    "a": 1
+   },
+   {
+    "d": "2020-10-03",
     "ha": "H",
     "f": 1,
     "a": 1
    },
    {
-    "d": "2003-09-28",
-    "ha": "A",
-    "f": 0,
-    "a": 4
+    "d": "2004-03-22",
+    "ha": "H",
+    "f": 2,
+    "a": 1
    }
   ],
   "h2hTally": {
    "w": 3,
-   "d": 5,
-   "l": 6,
-   "n": 14
+   "d": 2,
+   "l": 8,
+   "n": 13
   },
   "src": [
    [
@@ -1537,11 +1570,11 @@
  "players": {
   "James Trafford": {
    "nat": "England",
-   "apps": 18,
-   "mins": 1620,
-   "saves": 58,
+   "apps": 19,
+   "mins": 1710,
+   "saves": 59,
    "cs": 8,
-   "starts": 18,
+   "starts": 19,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1559,23 +1592,23 @@
   },
   "Jayden Bogle": {
    "nat": "England",
-   "apps": 17,
+   "apps": 18,
    "g": 2,
-   "y": 5,
+   "y": 6,
    "a": 0,
-   "starts": 17,
+   "starts": 18,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1441
+   "mins": 1531
   },
   "Gabriel Gudmundsson": {
    "nat": "Sweden",
-   "apps": 14,
-   "mins": 1070,
+   "apps": 15,
+   "mins": 1153,
    "a": 2,
    "y": 2,
-   "starts": 13,
+   "starts": 14,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1583,11 +1616,11 @@
   },
   "Tarik Muharemović": {
    "nat": "Bosnia and Herzegovina",
-   "apps": 18,
-   "mins": 1620,
+   "apps": 19,
+   "mins": 1710,
    "a": 2,
    "y": 1,
-   "starts": 18,
+   "starts": 19,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1595,9 +1628,9 @@
   },
   "Joe Rodon": {
    "nat": "Wales",
-   "apps": 6,
+   "apps": 7,
    "starts": 4,
-   "mins": 308,
+   "mins": 315,
    "g": 0,
    "a": 0,
    "y": 0,
@@ -1619,35 +1652,35 @@
   },
   "James Justin": {
    "nat": "England",
-   "apps": 18,
+   "apps": 19,
    "g": 2,
    "y": 2,
    "a": 0,
-   "starts": 18,
+   "starts": 19,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1493
+   "mins": 1583
   },
   "Nico Elvedi": {
    "nat": "Switzerland",
-   "apps": 16,
+   "apps": 17,
    "a": 1,
    "y": 2,
-   "starts": 15,
+   "starts": 16,
    "g": 1,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1379
+   "mins": 1469
   },
   "Ethan Ampadu": {
    "nat": "Wales",
-   "apps": 17,
-   "mins": 1530,
+   "apps": 18,
+   "mins": 1620,
    "a": 1,
    "y": 5,
-   "starts": 17,
+   "starts": 18,
    "g": 0,
    "r": 0,
    "saves": 0,
@@ -1655,7 +1688,7 @@
   },
   "Daniel James": {
    "nat": "Wales",
-   "apps": 7,
+   "apps": 8,
    "starts": 1,
    "g": 1,
    "a": 1,
@@ -1663,19 +1696,19 @@
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 218
+   "mins": 225
   },
   "Sean Longstaff": {
    "nat": "England",
-   "apps": 14,
-   "g": 2,
+   "apps": 15,
+   "g": 3,
    "a": 3,
    "y": 4,
-   "starts": 9,
+   "starts": 10,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 764
+   "mins": 834
   },
   "Brenden Aaronson": {
    "nat": "United States",
@@ -1691,7 +1724,7 @@
   },
   "Anton Stach": {
    "nat": "Germany",
-   "apps": 15,
+   "apps": 16,
    "g": 3,
    "a": 0,
    "starts": 7,
@@ -1699,7 +1732,7 @@
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 829
+   "mins": 849
   },
   "Ilia Gruev": {
    "nat": "Bulgaria",
@@ -1715,20 +1748,20 @@
   },
   "Dominic Calvert-Lewin": {
    "nat": "England",
-   "apps": 18,
-   "g": 10,
-   "a": 2,
+   "apps": 19,
+   "g": 11,
+   "a": 3,
    "y": 3,
-   "starts": 18,
+   "starts": 19,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 1550
+   "mins": 1640
   },
   "Harry Wilson": {
    "nat": "Wales",
-   "apps": 16,
-   "mins": 676,
+   "apps": 17,
+   "mins": 696,
    "a": 3,
    "y": 2,
    "starts": 6,
@@ -1739,7 +1772,7 @@
   },
   "Lukas Nmecha": {
    "nat": "Germany",
-   "apps": 16,
+   "apps": 17,
    "mins": 298,
    "a": 2,
    "starts": 1,
@@ -1751,15 +1784,15 @@
   },
   "Noah Okafor": {
    "nat": "Switzerland",
-   "apps": 15,
-   "g": 4,
+   "apps": 16,
+   "g": 5,
    "y": 2,
    "a": 0,
-   "starts": 11,
+   "starts": 12,
    "r": 0,
    "saves": 0,
    "cs": 0,
-   "mins": 833
+   "mins": 903
   },
   "Alex Cairns": {
    "nat": "England",
@@ -1826,11 +1859,11 @@
   },
   "Ao Tanaka": {
    "nat": "Japan",
-   "apps": 17,
-   "starts": 16,
-   "mins": 1210,
+   "apps": 18,
+   "starts": 17,
+   "mins": 1293,
    "g": 0,
-   "a": 1,
+   "a": 2,
    "y": 2,
    "r": 0,
    "saves": 0,
@@ -3296,15 +3329,87 @@
  ],
  "videos": [
   {
-   "id": "Voo3Zwr1WoU",
-   "t": "Matchday Live | Leeds United v Everton",
+   "id": "obzE2fsAMwE",
+   "t": "Leeds 3-1 Everton | Post match review",
+   "ch": "All Leeds TV",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "OkuuNLYWLuU",
+   "t": "🚨 SCENES AT ELLAND ROAD! LEEDS ARE EUROPE BOUND! 🔥 | Leeds United 3-1 Everton | Matchday Vlog!",
+   "ch": "Imagine Not Being Leeds",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "7WG27g_kI10",
+   "t": "“This Is WHY Leeds WILL Qualify For Europe” Leeds 3-1 Everton REACTION",
+   "ch": "All Leeds TV",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "0qiZ_NR4C3I",
+   "t": "Match Reaction: Leeds United 3-1 Everton",
+   "ch": "Leeds Bros",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "C6mvwz8GYPM",
+   "t": "Jack Moylan Price Reveal! | DCL Everton Payback! | Farke's MAJOR Praise | Leeds United Transfer News",
+   "ch": "The Leeds Lens",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "3Ls4CBHPDP0",
+   "t": "“I’m delighted - really good goals” | Daniel Farke reaction | Leeds United 3-1 Everton",
    "ch": "Leeds United Official",
    "date": "2027-01-01"
   },
   {
    "id": "1B5DEfdnKP4",
-   "t": "Leeds United V Everton | Instant Match Reaction",
+   "t": "WHAT A START! DCL Haunts Everton! | Leeds 3–1 Everton Reaction",
    "ch": "JUSTJOE Football Show",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "rusysr6EQHk",
+   "t": "Matchday Live: The Verdict | Leeds United v Everton",
+   "ch": "Leeds United Official",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "MeRUtnET1b4",
+   "t": "Match Reaction: Leeds United 3-1 Everton FC | EPL GW 19",
+   "ch": "The Leeds View",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "E_1N9iJswTY",
+   "t": "LEEDS UNITED 3-1 EVERTON | DOMINATION, BRILLIANT PERFORMANCE, TOP 4 IN THE LEAGUE! - Match Reaction!",
+   "ch": "Ollie Ward",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "5JBfDQoNbHI",
+   "t": "\"Champions League Level?\" Leeds United 3-1 Everton Match Reaction!",
+   "ch": "The Leeds Lens",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "ZSxRREM3LKo",
+   "t": "Leeds United 3-1 Everton Premier League Match Reaction | UNITED STAY ON TRACK IN THE RACE FOR EUROPE",
+   "ch": "Kagey 1v1",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "-BVAJrNXcfE",
+   "t": "LEEDS 3-1 EVERTON | WE NEED TO TALK PEOPLE! 🚨",
+   "ch": "One Leeds",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "-lAd64eJErc",
+   "t": "\"New year, same chaos at Elland Road. Leeds 3 Everton 1 Player ratings",
+   "ch": "All Leeds TV",
    "date": "2027-01-01"
   },
   {
@@ -3314,14 +3419,20 @@
    "date": "2027-01-01"
   },
   {
-   "id": "mpVCnr7xMjw",
-   "t": "Farke Aims For New Vision, Marathe And Evans Have Their Say, 2026 In Numbers | Leeds United News",
+   "id": "NUa7wsqep8E",
+   "t": "Watch Along: Leeds United V Everton | EPL GW 19",
    "ch": "The Leeds View",
    "date": "2027-01-01"
   },
   {
-   "id": "NUa7wsqep8E",
-   "t": "Watch Along: Leeds United V Everton | EPL GW 19",
+   "id": "Voo3Zwr1WoU",
+   "t": "Matchday Live | Leeds United v Everton",
+   "ch": "Leeds United Official",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "mpVCnr7xMjw",
+   "t": "Farke Aims For New Vision, Marathe And Evans Have Their Say, 2026 In Numbers | Leeds United News",
    "ch": "The Leeds View",
    "date": "2027-01-01"
   },
@@ -3374,51 +3485,15 @@
    "date": "2026-12-31"
   },
   {
-   "id": "ZSxRREM3LKo",
-   "t": "Leeds United vs Everton Live Premier League Match Reaction",
-   "ch": "Kagey 1v1",
-   "date": "2026-12-31"
-  },
-  {
-   "id": "pe_vbpw6CxE",
-   "t": "Leeds Jump To 5th! | Missanga Deal Off? | El Khannouss Linked Again! | Leeds United Transfer News",
-   "ch": "The Leeds Lens",
-   "date": "2026-12-31"
-  },
-  {
-   "id": "aVsYei9lOwg",
-   "t": "Time to make more memories... Daniel Farke x 2029",
-   "ch": "Leeds United Official",
-   "date": "2026-12-31"
-  },
-  {
-   "id": "a4PeuFrBe-4",
-   "t": "“⁠I fell in love with this club” | Daniel Farke signs new contract with Leeds United",
-   "ch": "Leeds United Official",
-   "date": "2026-12-31"
-  },
-  {
    "id": "bARUkkxQIRQ",
    "t": "HUGE UPDATE! - Leeds United Must NOT Make This £35M Transfer Mistake! 🤬",
    "ch": "One Leeds",
    "date": "2026-12-31"
   },
   {
-   "id": "7Cec_yqa4iI",
-   "t": "Daniel Farke Signs New Deal, One Quality January Signing, Okafor's impact | Leeds United News",
-   "ch": "The Leeds View",
-   "date": "2026-12-31"
-  },
-  {
    "id": "HByK_15bGo0",
    "t": "🚨 BREAKING: Daniel Farke Signs NEW Leeds United Deal! | CONFIRMED🔥",
    "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-31"
-  },
-  {
-   "id": "mkQBk2rEcgs",
-   "t": "Farke Expects JANUARY SIGNING! | Gruev To Leave Leeds? | Leeds United Transfer News",
-   "ch": "The Leeds Lens",
    "date": "2026-12-31"
   },
   {
@@ -3446,21 +3521,9 @@
    "date": "2026-12-30"
   },
   {
-   "id": "sZ74821l7hM",
-   "t": "🚨 SERIOUSLY… What Is WRONG With Some People!? 🤬 Have You Forgotten What UNITED Means!?",
-   "ch": "Imagine Not Being Leeds",
-   "date": "2026-12-30"
-  },
-  {
    "id": "qXb4toX1u5U",
    "t": "PARAAG WE NEED TO TALK! 🚨 | 5 THINGS WE LEARNED",
    "ch": "One Leeds",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "wKbQVGpmY0I",
-   "t": "Pecked by the Peacocks! | Hull City 0–5 Leeds United Player Ratings",
-   "ch": "All Leeds TV",
    "date": "2026-12-30"
   },
   {
@@ -3480,36 +3543,6 @@
    "t": "CARNAGE AS LEEDS MAUL HULL 5-0!😱 Hull City 0-5 Leeds United | Premier League 2026/27",
    "ch": "LUFC Lewis",
    "date": "2026-12-30"
-  },
-  {
-   "id": "UqzzjlX-uJ8",
-   "t": "Hull City vs Leeds United | Starting XI Live",
-   "ch": "Leeds Bros",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "YjQhytvzhsQ",
-   "t": "Match Reaction: Hull City 0-5 Leeds United",
-   "ch": "The Square Ball",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "yKMsotijTWU",
-   "t": "HULL HAMMERED! Leeds United Batter The Tigers in Massive Performance",
-   "ch": "Joe Blackburn",
-   "date": "2026-12-30"
-  },
-  {
-   "id": "z9qEHQmdekc",
-   "t": "HULL CITY 0-5 LEEDS UNITED! 🚨 | YOU'VE BEEN PECKED BY THE PEACOCKS! | MATCH REACTION",
-   "ch": "One Leeds",
-   "date": "2026-12-29"
-  },
-  {
-   "id": "KX6MnFv93AQ",
-   "t": "Hull 0-5 Leeds !! | Post match review",
-   "ch": "All Leeds TV",
-   "date": "2026-12-29"
   }
  ],
  "historySrc": [
@@ -3520,8 +3553,8 @@
   "Arsenal": "WDWWD",
   "Manchester City": "DWWDD",
   "Brighton": "DWWWD",
-  "Liverpool": "WDWDL",
   "Leeds United": "WLWDW",
+  "Liverpool": "WDWDL",
   "Brentford": "WDLWD",
   "Chelsea": "WWLDW",
   "Aston Villa": "LWWWD",
@@ -3539,8 +3572,6 @@
   "Ipswich Town": "LDLLL"
  },
  "shortsCheck": {
-  "XqQFIuOPRlw": 0,
-  "S_vVnRKZCWI": 0,
   "8h4jz9ScGDw": 0,
   "_90JPrSCV48": 0,
   "LincRPInWQk": 0,
@@ -3594,7 +3625,6 @@
   "XYnbplzbSqg": 0,
   "u8OHOHPPGb8": 0,
   "mVkEFVg61Iw": 0,
-  "MfsjgSUjnJQ": 0,
   "YZm6Bs-TIJE": 0,
   "38Lbp3e1II8": 0,
   "jmw_94SZuhM": 0,
@@ -3639,7 +3669,20 @@
   "R3bk67AEDS4": 1,
   "e0BiUw4_QRA": 1,
   "mpVCnr7xMjw": 0,
-  "NUa7wsqep8E": 0
+  "NUa7wsqep8E": 0,
+  "MCXNhTiRIaI": 1,
+  "obzE2fsAMwE": 0,
+  "OkuuNLYWLuU": 0,
+  "7WG27g_kI10": 0,
+  "0qiZ_NR4C3I": 0,
+  "C6mvwz8GYPM": 0,
+  "3Ls4CBHPDP0": 0,
+  "rusysr6EQHk": 0,
+  "MeRUtnET1b4": 0,
+  "E_1N9iJswTY": 0,
+  "5JBfDQoNbHI": 0,
+  "-BVAJrNXcfE": 0,
+  "-lAd64eJErc": 0
  },
  "plHistory": {
   "seasons": {
@@ -5521,6 +5564,13 @@
    ],
    "2026": [
     {
+     "d": "2027-01-01",
+     "opp": "Everton",
+     "ha": "H",
+     "f": 3,
+     "a": 1
+    },
+    {
      "d": "2026-12-29",
      "opp": "Hull City",
      "ha": "A",
@@ -5649,101 +5699,119 @@
    ]
   }
  },
- "updatedAt": "2027-01-01T18:26:12.357Z",
+ "updatedAt": "2027-01-01T23:55:31.690Z",
  "report": {
-  "d": "2026-12-29",
-  "opp": "Hull City",
-  "ha": "A",
-  "f": 5,
-  "a": 0,
+  "d": "2027-01-01",
+  "opp": "Everton",
+  "ha": "H",
+  "f": 3,
+  "a": 1,
   "news": [
    {
-    "t": "Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions",
+    "t": "Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton",
     "date": "2027-01-01",
     "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-everton-anton-stach-9534450",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/12/30/10/20/01MB1TVFSKR9T0CW151GY7K4VG.jpg?width=1200&auto=webp&trim=0%2C88%2C0%2C463"
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dominic-calvert-lewin-everton-9535798",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/22/18/GettyImages-2312525260.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
    },
    {
-    "t": "Leeds United fan speaks in 'roars' after losing Hull City bet",
-    "date": "2026-12-30",
+    "t": "Leeds beat struggling Everton to jump into top four",
+    "date": "2027-01-01",
     "src": "BBC Sport",
-    "url": "https://www.bbc.co.uk/news/videos/c8x22el1x0qqo?at_medium=RSS&at_campaign=rss",
-    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cd1/live/c4195aa0-03d5-11f2-83aa-1be806eb3ef7.jpg"
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
    },
    {
-    "t": "Leeds United beat Hull City 5–0",
-    "date": "2026-12-30",
-    "src": "MedyaPress",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GcEdUajJ0WGx0VEZxZXR5VjJCUzlPcFl5N1BGSzU3bVRnbDVtYmFQRWNqaVY2TC0zTGt6bEVCbjcxNDZ4NFFzcC1JMkVvdkdqRkJuNjJRUjNycWt1cmpRTHJjWWhrVzRKTG1ocg?oc=5"
+    "t": "Calvert-Lewin: Scoring against Everton was about more than football",
+    "date": "2027-01-01",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+    "img": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
    },
    {
-    "t": "Hull City 0-5 Leeds United: Claws Out",
-    "date": "2026-12-30",
-    "src": "The Square Ball",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckVzMjFnZ0pLZVBReHhmeHBITjVxWWw5UEpqakI1R2k0WXRUMkRvU1Rob0FFaXFVbjUxTktLckZLQkY4VjFBSVBSX1RqV0lfQWE4aGVRZDhFSWxGcjFldVRscGxtM1ZtcU1wWkgwUk9lbC1BODRYZ3JrTERoRDhWeGtR?oc=5"
+    "t": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+    "date": "2027-01-01",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+    "img": "https://e1.365dm.com/27/01/1920x1080/skysports-premier-league-everton_7445967.jpg?20270101220629"
    },
    {
-    "t": "Hull City's heavy Leeds United defeat should not overshadow historic year as response sought",
-    "date": "2026-12-30",
-    "src": "Hull Live",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUW9nUG1wQUhjMF9OVDRSUWhWdjc1X2pCRjlxTGQ5R1kwOTItNGI1N2QwT2NRaXdQdkJURjgwNTJ2ZTl0S1BYcFl2TkdZTXhGNXczTzJSOVhNNFNwVGlYZll1TGYtdURXa0N3LTB3aWROaUtxYXI4ZGMyZ0lOV1ZXVFBEdmlyd0VFZ2dmdWpTbjFrSGVUVTFvWHVyNl96SEFr0gGmAUFVX3lxTE1ZNGJsTUR6ZUlWck9fOXFrWGZDenhvT0xwUzZLRlBpczJfalFUcEprVVNtV1NhaThNQTJPNVQtT3ZQUWtyRTNIWFQ0TWhBZ1JhcW5uZ0o3UmFaOFFxR2h3eWs2YVphdno5cUVpcVlZdWxEMTZfWklra2hLbmtJemw3OFphRC1wM1I1YUdEZG9YNzFndnlYeHp3ZWxsXzZxX3Znd0ExcUE?oc=5"
+    "t": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+    "date": "2027-01-01",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+    "img": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg?20270101214811"
    },
    {
-    "t": "HERE’S [WAY] TO Leeds United vs Hull City livestreams - Any fresh…",
-    "date": "2026-12-30",
-    "src": "Steady",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMURUT0d4MGdjR1p1aEtTdmExc1gyUWhQNlRGQmozX1M5WGc0TVlTdDVndVNQT1FsMnZhT0oyaElQdGRuSDRkWkdGLXAzNkc3Z3FJdVd2c1BwSUt3c0FuVmFTVS1SVjNHZVJNYWZCckZuZXMyTG13Q2ZMX0p0aHczT0NhdWtGTVk5eHd0T2VNVQ?oc=5"
-   },
-   {
-    "t": "Where bookies think Leeds United will finish in new predicted final Premier League table after Hull City romp",
-    "date": "2026-12-30",
+    "t": "Lee Sobot’s Leeds United player ratings vs Everton as star man scores 9/10, raft of 8s and sole puzzling 4",
+    "date": "2027-01-01",
     "src": "Yorkshire Evening Post",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGp5OGFzYUtEM04xZHZSbG9hblNwcFg1RS01WjJBck1fUk1GRUh1ZHlIczloNHRWSHQtY3RCU1p6Ry1PZ0ctN0daOUYxTkFKWG90Vi1aSEdBZHY4bUJ6TGN4WnJ3R0UxOE5keVByd3FjQkxYVWUwb2RiZnp5T0U1REJyWjlVVGFsdnk5QnotTHJ1T19XT1RzbkpTYjZjdw?oc=5"
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-lee-sobot-everton-9535487",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/20/30/GettyImages-2312522721.jpg?width=1200&auto=webp&trim=0%2C4%2C101%2C0"
    },
    {
-    "t": "Hull City 0-5 Leeds United: What Daniel Farke said",
-    "date": "2026-12-30",
-    "src": "BBC",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92eWQtUUZTU25zdnBuSEdJUkZmdFJ0VllxUjJuejU1d2VzMHNaNU1KMUc1a3NtUno0cUNHdnpKMDdad015RVdFYjRSYVY5b3VxQjlMUU1fSGFuTlh0SURYbGkweUVVeG1O?oc=5"
+    "t": "Leeds United 3 Everton 1: First-half demolition job as Dominic Calvert-Lewin comes back to haunt former club",
+    "date": "2027-01-01",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-score-goals-report-9535715",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/21/33/GettyImages-2312525250.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+   },
+   {
+    "t": "Longstaff STUNNER doubles Leeds' lead over Everton",
+    "date": "2027-01-01",
+    "src": "Sky Sports",
+    "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+    "img": "https://e2.365dm.com/27/01/1920x1080/skysports-premier-league-leeds_7445926.jpg?20270101203809"
    }
   ],
   "videos": [
    {
-    "id": "wKbQVGpmY0I",
-    "t": "Pecked by the Peacocks! | Hull City 0–5 Leeds United Player Ratings",
+    "id": "obzE2fsAMwE",
+    "t": "Leeds 3-1 Everton | Post match review",
     "ch": "All Leeds TV",
-    "date": "2026-12-30"
+    "date": "2027-01-01"
    },
    {
-    "id": "kJWnojKcchw",
-    "t": "Match Reaction: Hull City 0-5 Leeds United",
+    "id": "OkuuNLYWLuU",
+    "t": "🚨 SCENES AT ELLAND ROAD! LEEDS ARE EUROPE BOUND! 🔥 | Leeds United 3-1 Everton | Matchday Vlog!",
+    "ch": "Imagine Not Being Leeds",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "7WG27g_kI10",
+    "t": "“This Is WHY Leeds WILL Qualify For Europe” Leeds 3-1 Everton REACTION",
+    "ch": "All Leeds TV",
+    "date": "2027-01-01"
+   },
+   {
+    "id": "0qiZ_NR4C3I",
+    "t": "Match Reaction: Leeds United 3-1 Everton",
     "ch": "Leeds Bros",
-    "date": "2026-12-30"
+    "date": "2027-01-01"
    },
    {
-    "id": "LueXxFkH8hM",
-    "t": "CARNAGE AS LEEDS MAUL HULL 5-0!😱 Hull City 0-5 Leeds United | Premier League 2026/27",
-    "ch": "LUFC Lewis",
-    "date": "2026-12-30"
+    "id": "C6mvwz8GYPM",
+    "t": "Jack Moylan Price Reveal! | DCL Everton Payback! | Farke's MAJOR Praise | Leeds United Transfer News",
+    "ch": "The Leeds Lens",
+    "date": "2027-01-01"
    },
    {
-    "id": "UqzzjlX-uJ8",
-    "t": "Hull City vs Leeds United | Starting XI Live",
-    "ch": "Leeds Bros",
-    "date": "2026-12-30"
+    "id": "3Ls4CBHPDP0",
+    "t": "“I’m delighted - really good goals” | Daniel Farke reaction | Leeds United 3-1 Everton",
+    "ch": "Leeds United Official",
+    "date": "2027-01-01"
    },
    {
-    "id": "YjQhytvzhsQ",
-    "t": "Match Reaction: Hull City 0-5 Leeds United",
-    "ch": "The Square Ball",
-    "date": "2026-12-30"
+    "id": "1B5DEfdnKP4",
+    "t": "WHAT A START! DCL Haunts Everton! | Leeds 3–1 Everton Reaction",
+    "ch": "JUSTJOE Football Show",
+    "date": "2027-01-01"
    },
    {
-    "id": "z9qEHQmdekc",
-    "t": "HULL CITY 0-5 LEEDS UNITED! 🚨 | YOU'VE BEEN PECKED BY THE PEACOCKS! | MATCH REACTION",
-    "ch": "One Leeds",
-    "date": "2026-12-29"
+    "id": "rusysr6EQHk",
+    "t": "Matchday Live: The Verdict | Leeds United v Everton",
+    "ch": "Leeds United Official",
+    "date": "2027-01-01"
    }
   ]
  }
