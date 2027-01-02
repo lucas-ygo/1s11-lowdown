@@ -733,13 +733,33 @@
  "table": [
   [
    "Arsenal",
-   18,
-   12,
+   19,
+   13,
    5,
    1,
-   31,
+   33,
    16,
-   41
+   44
+  ],
+  [
+   "Brighton",
+   19,
+   11,
+   4,
+   4,
+   41,
+   14,
+   37
+  ],
+  [
+   "Liverpool",
+   19,
+   10,
+   6,
+   3,
+   31,
+   20,
+   36
   ],
   [
    "Manchester City",
@@ -752,16 +772,6 @@
    35
   ],
   [
-   "Brighton",
-   18,
-   10,
-   4,
-   4,
-   37,
-   12,
-   34
-  ],
-  [
    "Leeds United",
    19,
    9,
@@ -772,24 +782,14 @@
    33
   ],
   [
-   "Liverpool",
-   18,
-   9,
-   6,
-   3,
-   29,
-   19,
-   33
-  ],
-  [
    "Brentford",
-   18,
+   19,
    7,
-   8,
+   9,
    3,
-   32,
-   18,
-   29
+   36,
+   22,
+   30
   ],
   [
    "Chelsea",
@@ -809,6 +809,16 @@
    4,
    33,
    28,
+   28
+  ],
+  [
+   "Hull City",
+   19,
+   7,
+   7,
+   5,
+   24,
+   22,
    28
   ],
   [
@@ -832,16 +842,6 @@
    26
   ],
   [
-   "Hull City",
-   18,
-   6,
-   7,
-   5,
-   23,
-   22,
-   25
-  ],
-  [
    "Tottenham Hotspur",
    18,
    6,
@@ -853,13 +853,13 @@
   ],
   [
    "Nottingham Forest",
-   18,
-   4,
-   7,
-   7,
    19,
+   5,
+   7,
+   7,
+   20,
    25,
-   19
+   22
   ],
   [
    "Everton",
@@ -873,62 +873,62 @@
   ],
   [
    "Manchester United",
-   18,
+   19,
    4,
    5,
-   9,
-   25,
-   35,
+   10,
+   27,
+   39,
    17
   ],
   [
    "Sunderland",
-   18,
+   19,
    4,
    5,
-   9,
+   10,
    16,
-   27,
+   28,
    17
   ],
   [
    "Coventry City",
-   18,
+   19,
    5,
    1,
-   12,
-   19,
-   40,
+   13,
+   20,
+   42,
    16
   ],
   [
-   "Fulham",
-   18,
-   2,
-   7,
-   9,
-   16,
-   29,
-   13
+   "Crystal Palace",
+   19,
+   3,
+   5,
+   11,
+   27,
+   45,
+   14
   ],
   [
-   "Crystal Palace",
-   18,
-   3,
-   4,
-   11,
-   23,
-   41,
+   "Fulham",
+   19,
+   2,
+   7,
+   10,
+   16,
+   30,
    13
   ],
   [
    "Ipswich Town",
-   18,
+   19,
    3,
    4,
-   11,
+   12,
    18,
-   39,
+   41,
    13
   ]
  ],
@@ -1290,6 +1290,106 @@
  ],
  "news": [
   {
+   "t": "Loyal Whites fans celebrated during Leeds victory over Everton",
+   "s": "Elland Road welcomed some of its most loyal fans to the pitch in Friday’s 3-1 win over Everton",
+   "date": "2027-01-02",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/news/people/loyal-whites-fans-celebrated-during-leeds-victory-over-everton-9536097",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/14/31/onecms_fafc5a77-bfaf-4d7b-8c1e-37c06f63ca5c.jpeg?width=1200&auto=webp&trim=168%2C0%2C141%2C5"
+  },
+  {
+   "t": "Decision taken on Leeds United Academy defender after impressing in loan spell",
+   "s": "A decision taken on a Leeds United Academy defender.",
+   "date": "2027-01-02",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-academy-reuben-lopata-white-altrincham-national-league-9536164",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/16/58/GettyImages-2303996729.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "27 brilliant Leeds United fan pictures as Elland Road erupts after Everton win",
+   "s": "Fans braved the cold for another win at Elland Road",
+   "date": "2027-01-02",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/27-brilliant-fan-pictures-as-elland-road-erupts-after-everton-win-9536128",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/15/2027_01_02_15_01_33_847_ASH_A4DEAFD982054A87B649BF7A572E991C.JPG?width=1200&auto=webp&crop=3%3A2"
+  },
+  {
+   "t": "“Never” - James Tarkowski on Leeds United defeat for Everton with Whites praise and personal admission",
+   "s": "James Tarkowski’s verdict on the 3-1 defeat to Leeds United at Elland Road.",
+   "date": "2027-01-02",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-james-tarkowski-9536085",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/14/13/GettyImages-2311904634.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+  },
+  {
+   "t": "Farke praises \"another good performance\" after 3-1 win at Elland Road",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/farke-praises-another-good-performance-after-3-1-win-at-elland-road",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/5hv3veNRePRMjDcFYm9vMO/d205388f163d43038d429957c5dbbae4/Daniel_Farke_Everton_Jan_27_Post_Match_Fans.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Longstaff says \"confidence is flowing\" after Everton win",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "Leeds United",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM0xjX2hFTFdSZ2p1bERPWURiWFlHQjUtU1d4WFJXeWVTQjVGV3hUS3FqVWx1Q0lxdndLaTJzb19RNmo4R2tLVlY4aWRfN25OZGxuNkt0TUNHbXBwMkJ0VEx5STc5a1J0M1ZtZjVEZHg1Smt6Y1pEMVZHNXpUYVVFM2lSdmF2dHFfMFhXYk04TFlhcGVURkJzUFFrWnJmV2dJWmdZ?oc=5"
+  },
+  {
+   "t": "Toffees chewed up! Watch highlights from 3-1 win over Everton",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/toffees-chewed-up-watch-highlights-from-3-1-win-over-everton",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/6cVm6rk2YuC5QKDulG4xQm/a2e422d0ed4f08f12bd8b7b306bdba9c/Dominic_Calvert-Lewin_Everton_Jan_27_Celebration.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "Harry Gray set to return to Leeds United with Sheffield Wednesday loan spell cut short",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "Leeds Live",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTWRTNk1yZHRzck5aTzRZYkFndjNEVnB3WE1lalRkZHN6RTJiM1FGbzdPajZiQTdVdWxWRTFQNE9YMUVsb0YwYlF3S0dDWlBNYUk4enVvREpUSmRwZzBPSG1ZaVNCRVQySHhTbGtpNm1jeWpfZ1VRSlB4X2I2MFhzRmFBclRjWVRfS3h3Rg?oc=5"
+  },
+  {
+   "t": "Ampadu's taste of his own medicine, mascot antics and off-camera Everton moments",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "Leeds United",
+   "url": "https://www.leedsunited.com/en/news/ampadus-taste-of-his-own-medicine-mascot-antics-and-off-camera-everton-moments",
+   "img": "https://images.ctfassets.net/phva2knh4vy5/5BWdIKM78mqXGkdUIfmkFe/56b679069e02e3ab33233213c6d0c67b/Ethan_and_mascot.jpg?w=1200&h=630&fit=crop&f=face"
+  },
+  {
+   "t": "“Firm believer” - Sean Longstaff’s personal declaration in Leeds United victory vs Everton verdict and hope",
+   "s": "Sean Longstaff bagged his third goal of the season in the New Year’s Day win against Everton.",
+   "date": "2027-01-02",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-sean-longstaff-9535967",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/11/26/GettyImages-2312523773.jpg?width=1200&auto=webp&trim=224%2C5%2C38%2C0"
+  },
+  {
+   "t": "Leeds United anthem Marching On Together hits Number One in UK charts thanks to indie label",
+   "s": "What a way to start 2027 💛🤍💙",
+   "date": "2027-01-02",
+   "src": "Yorkshire Evening Post",
+   "url": "https://www.yorkshireeveningpost.co.uk/news/people/marching-on-together-hits-number-one-in-charts-thanks-to-indie-label-9535934",
+   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2026/11/08/14/2026_11_08_14_11_27_674_ASH_983EA31286954CDB8812A67308FA284A.JPG?width=1200&auto=webp&crop=3%3A2"
+  },
+  {
+   "t": "Leeds United have pulled off the bargain of the decade with £3mil superstar",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "Planet Football",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTndsQVFhN3JlLThxUkF1LWZRYUF4aXlJb3RCbmE4X1BvZEp4MTNtQ1BQbzdpLWNHbFRTeUp3Qkc5cHNfOWFZSmIxZE5vNi1wejhHcnNYNTY3MjdlQ0pqSGtyU2hoRFFZek5VT3Q0VUZmTU1YbGFpYnhoSko2M1lsSkcxNHVmRVAzMG8wZmdocmpWam9kaFNGVkVsZmtLLWpua2x5Ty1Ja0Y?oc=5"
+  },
+  {
+   "t": "Leeds United could accelerate swoop for 19-goal lethal forward as Chelsea and Liverpool land transfer boost",
+   "s": "",
+   "date": "2027-01-02",
+   "src": "3 Added Minutes",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnVXeE5maUNQQ1ZXb0d6SVhaeTY4TmU5a09IdW12Szg3bVpySXhIbXYxcktCYmlodzR6WmotYVZDbFN1NUtvMlg2UjhSVFdUN2pvTUR6WjUzc1hsUnFFNzFBV2laUjlLU0NlMmUxT0U3Tl9MOHpuVlVRQnFvRHFuMEFDaFBjWjIyVllpRXBSR2pLdmlSYnFYeFBUaGc5VXNqNVQtazBlaDdOUU10RmtUV3Fta3V6MFU2NkdPR3FhbHpYMUgzNEE?oc=5"
+  },
+  {
    "t": "David Moyes defeat at Leeds United verdict with goal issue but frank admission from Everton boss",
    "s": "David Moyes on Everton’s 3-1 defeat to Leeds United at Elland Road.",
    "date": "2027-01-02",
@@ -1312,112 +1412,11 @@
    "src": "Yorkshire Evening Post",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-everton-9535907",
    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/9/06/01MB9MH4RF168D081K2RPSBKNR.jpg?width=1200&auto=webp&trim=107%2C6%2C0%2C0"
-  },
-  {
-   "t": "“Wake up call” - Daniel Farke’s Leeds United vs Everton fear in victory verdict, deal delight and “not necessary” gripe",
-   "s": "",
-   "date": "2027-01-02",
-   "src": "Yorkshire Evening Post",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWlkcWw3cWI5WVVaTEJOVnpqZ2RGdXNNdFBHUTh3cmpGVmZNNUUzRWQxdzhKZndVSTQ3ekJhSW5HX2ZJM2dKLXNwTEdJekFSaUE5bjl3OXFmTFQ1SkZYcGhYUFFRbUJQMHluZEVlei1EYXlqVmJmTGtkc1MtU3FkbVJXRk8tRU51dS1sZGZGSnFKU0w2cVNGVTBZaWxoUTVXY2tTWnNLVnVOMFhE?oc=5"
-  },
-  {
-   "t": "'It's just routine at this point!' - Leeds fan on Everton win",
-   "s": "It's a very happy new year for Leeds fan Lewis Deighton after the Whites secured another Premier League win, this time over Everton.",
-   "date": "2027-01-02",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6lyyz1ym88no?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7cb/live/e4141990-068b-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "t": "Elland Road inevitability has Leeds United flying - Graham Smyth's Everton Verdict",
-   "s": "",
-   "date": "2027-01-02",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/elland-road-inevitability-has-leeds-united-flying-graham-smyths-everton-verdict",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/4TTZUDwQhFLWGhp31dKqiq/7b3d7129eb764506cd11c4a6f5954cb6/Noah_Okafor_and_Dominic_Calvert-Lewin_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Newbould: I watched Leeds United’s 3-1 win vs Everton - Dominic Calvert-Lewin could be their best ever transfer",
-   "s": "Key talking points from Leeds United’s convincing 3-1 win vs Everton on New Year’s Day",
-   "date": "2027-01-02",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-talking-points-dominic-calvert-lewin-9535800",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/23/46/GettyImages-2312525250.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "Chris O’Connor: Leeds United are flying high in 2027 - now they must heed three cautionary tales",
-   "s": "Inside Elland Road host Chris O’Connor puts Leeds United Under The Spotlight 🔦",
-   "date": "2027-01-02",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-are-flying-high-now-they-must-heed-three-cautionary-tales-9535085",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/10/35/onecms_4aa721db-1432-4e4c-87ff-b121b68f5d30.jpeg?width=1200&auto=webp&trim=0%2C100%2C0%2C75"
-  },
-  {
-   "t": "‘Great to be part of’ - Sean Longstaff on the group’s mentality after latest win",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/great-to-be-part-of-sean-longstaff-on-the-groups-mentality-after-latest-win",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/DkGmWbdCODXgvVEqqu3Og/f36b844096b26f7d2098a68725028a08/Sean_Longstaff_goal_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton",
-   "s": "The Leeds United striker scored in a 3-1 win against his former club on Friday.",
-   "date": "2027-01-01",
-   "src": "Yorkshire Evening Post",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dominic-calvert-lewin-everton-9535798",
-   "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/22/18/GettyImages-2312525260.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-  },
-  {
-   "t": "My family received death threats - Calvert-Lewin",
-   "s": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-   "date": "2027-01-01",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"
-  },
-  {
-   "t": "‘Happy New Year’ - Everton win the perfect start to 2027 says Noah Okafor",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/happy-new-year-everton-win-the-perfect-start-to-2027-says-noah-okafor",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/7qbPGOntYaiz5mYKsbpNso/40e6ece86dcc6085f60c9a8a33956ee5/Noah_Okafor_goal_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Premier League: Leeds United 3-1 Everton - David Moyes post-match interview",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94QnVnWm1BZnZhdjBpQWRjXzJaVEV6MTJnSDl1T3ZaVFVlalNUZk0wM09vc1N2MTIwMHpFSTh5bGNqV3huakVjXzZINVYxT3lhWWtPNFR2TWVoNG4wVGI3VWZkaTI1Z0Q5?oc=5"
-  },
-  {
-   "t": "Farke on Leeds United performance and Calvert-Lewin's 'fire' against former club Everton",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "Leeds United",
-   "url": "https://www.leedsunited.com/en/news/farke-on-leeds-united-performance-and-calvert-lewins-fire-against-former-club-everton",
-   "img": "https://images.ctfassets.net/phva2knh4vy5/289XApcYWwVKV7QMQ7dSrN/63e87760551e8d5829ef6485e858ec48/Celebration_shot_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
-  },
-  {
-   "t": "Premier League: Leeds United 3-1 Everton - Daniel Farke praises Dominic Calvert-Lewin",
-   "s": "",
-   "date": "2027-01-01",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yYlE4U25SQ2NEWVJCZDkxeHdvdG9FSXFtMEhMc0hpZTlnQTVXcmdPU3NuakNCUWoydkJMcUg3ZTFoWUs4R1ExaGVTU2VGMmdWTlNldFQtVU5HRDhVMnJVdHRSR3ZkTFp6?oc=5"
-  },
-  {
-   "t": "I'm happy to have Calvert-Lewin - Farke",
-   "s": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
-   "date": "2027-01-01",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg"
   }
  ],
  "match": {
   "opp": "Manchester City",
-  "oppPos": "2nd with 35 points from 18 games",
+  "oppPos": "4th with 35 points from 18 games",
   "oppForm": [
    [
     "Everton",
@@ -3329,6 +3328,24 @@
  ],
  "videos": [
   {
+   "id": "RNmcjcn3rF4",
+   "t": "Transfer Talk: El Khannouss, Gallagher, Kaio Jorge, Gloukh, Moylan Demirovic | Leeds United News",
+   "ch": "The Leeds View",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "C6mvwz8GYPM",
+   "t": "Jack Moylan Price Reveal! | DCL Everton Payback! | Farke's MAJOR Praise | Leeds United Transfer News",
+   "ch": "The Leeds Lens",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "-lAd64eJErc",
+   "t": "\"New year, same chaos at Elland Road. Leeds 3 Everton 1 Player ratings",
+   "ch": "All Leeds TV",
+   "date": "2027-01-02"
+  },
+  {
    "id": "It2R5jyx0wI",
    "t": "🚨 The Calvert-Lewins Have the LAST LAUGH! DCL & Sandra Hit Back After Death Threat Revelations😱",
    "ch": "Imagine Not Being Leeds",
@@ -3383,21 +3400,9 @@
    "date": "2027-01-01"
   },
   {
-   "id": "7WG27g_kI10",
-   "t": "Leeds 3-1 Everton REACTION “This Is WHY Leeds WILL Qualify For Europe!”",
-   "ch": "All Leeds TV",
-   "date": "2027-01-01"
-  },
-  {
    "id": "0qiZ_NR4C3I",
    "t": "Match Reaction: Leeds United 3-1 Everton",
    "ch": "Leeds Bros",
-   "date": "2027-01-01"
-  },
-  {
-   "id": "C6mvwz8GYPM",
-   "t": "Jack Moylan Price Reveal! | DCL Everton Payback! | Farke's MAJOR Praise | Leeds United Transfer News",
-   "ch": "The Leeds Lens",
    "date": "2027-01-01"
   },
   {
@@ -3451,12 +3456,6 @@
   {
    "id": "NUa7wsqep8E",
    "t": "Watch Along: Leeds United V Everton | EPL GW 19",
-   "ch": "The Leeds View",
-   "date": "2027-01-01"
-  },
-  {
-   "id": "mpVCnr7xMjw",
-   "t": "Farke Aims For New Vision, Marathe And Evans Have Their Say, 2026 In Numbers | Leeds United News",
    "ch": "The Leeds View",
    "date": "2027-01-01"
   },
@@ -3550,26 +3549,26 @@
   "https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C."
  ],
  "forms": {
-  "Arsenal": "WDWWD",
+  "Arsenal": "WWDWW",
+  "Brighton": "WDWWW",
+  "Liverpool": "WWDWD",
   "Manchester City": "DWWDD",
-  "Brighton": "DWWWD",
   "Leeds United": "WWLWD",
-  "Liverpool": "WDWDL",
-  "Brentford": "WDLWD",
+  "Brentford": "DWDLW",
   "Chelsea": "WWLDW",
   "Aston Villa": "LWWWD",
+  "Hull City": "WLDLW",
   "Newcastle United": "DLWWL",
   "Bournemouth": "WLDLL",
-  "Hull City": "LDLWW",
   "Tottenham Hotspur": "DWLLD",
-  "Nottingham Forest": "DLWDD",
+  "Nottingham Forest": "WDLWD",
   "Everton": "LDLLL",
-  "Manchester United": "WWLLW",
-  "Sunderland": "LWDDW",
-  "Coventry City": "LLDLL",
-  "Fulham": "LLLLD",
-  "Crystal Palace": "LDDWD",
-  "Ipswich Town": "LDLLL"
+  "Manchester United": "LWWLL",
+  "Sunderland": "LLWDD",
+  "Coventry City": "LLLDL",
+  "Crystal Palace": "DLDDW",
+  "Fulham": "LLLLL",
+  "Ipswich Town": "LLDLL"
  },
  "shortsCheck": {
   "YjQhytvzhsQ": 0,
@@ -3689,7 +3688,11 @@
   "kJWnojKcchw": 0,
   "i6ZWl9KiY8I": 0,
   "LueXxFkH8hM": 0,
-  "UqzzjlX-uJ8": 0
+  "UqzzjlX-uJ8": 0,
+  "RNmcjcn3rF4": 0,
+  "fdClyuu_ftI": 1,
+  "eGFRnzzA6U8": 1,
+  "fOtCC1nCCi0": 1
  },
  "plHistory": {
   "seasons": {
@@ -5706,7 +5709,7 @@
    ]
   }
  },
- "updatedAt": "2027-01-02T10:57:06.666Z",
+ "updatedAt": "2027-01-02T17:13:32.899Z",
  "report": {
   "d": "2027-01-01",
   "opp": "Everton",
@@ -5715,11 +5718,46 @@
   "a": 1,
   "news": [
    {
-    "t": "Elland Road inevitability has Leeds United flying - Graham Smyth's Everton Verdict",
+    "t": "Loyal Whites fans celebrated during Leeds victory over Everton",
+    "date": "2027-01-02",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/news/people/loyal-whites-fans-celebrated-during-leeds-victory-over-everton-9536097",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/14/31/onecms_fafc5a77-bfaf-4d7b-8c1e-37c06f63ca5c.jpeg?width=1200&auto=webp&trim=168%2C0%2C141%2C5"
+   },
+   {
+    "t": "27 brilliant Leeds United fan pictures as Elland Road erupts after Everton win",
+    "date": "2027-01-02",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/27-brilliant-fan-pictures-as-elland-road-erupts-after-everton-win-9536128",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/15/2027_01_02_15_01_33_847_ASH_A4DEAFD982054A87B649BF7A572E991C.JPG?width=1200&auto=webp&crop=3%3A2"
+   },
+   {
+    "t": "“Never” - James Tarkowski on Leeds United defeat for Everton with Whites praise and personal admission",
+    "date": "2027-01-02",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-james-tarkowski-9536085",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/14/13/GettyImages-2311904634.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+   },
+   {
+    "t": "Ampadu's taste of his own medicine, mascot antics and off-camera Everton moments",
     "date": "2027-01-02",
     "src": "Leeds United",
-    "url": "https://www.leedsunited.com/en/news/elland-road-inevitability-has-leeds-united-flying-graham-smyths-everton-verdict",
-    "img": "https://images.ctfassets.net/phva2knh4vy5/4TTZUDwQhFLWGhp31dKqiq/7b3d7129eb764506cd11c4a6f5954cb6/Noah_Okafor_and_Dominic_Calvert-Lewin_vs_Everton__H__Jan_27.jpg?w=1200&h=630&fit=crop&f=face"
+    "url": "https://www.leedsunited.com/en/news/ampadus-taste-of-his-own-medicine-mascot-antics-and-off-camera-everton-moments",
+    "img": "https://images.ctfassets.net/phva2knh4vy5/5BWdIKM78mqXGkdUIfmkFe/56b679069e02e3ab33233213c6d0c67b/Ethan_and_mascot.jpg?w=1200&h=630&fit=crop&f=face"
+   },
+   {
+    "t": "Toffees chewed up! Watch highlights from 3-1 win over Everton",
+    "date": "2027-01-02",
+    "src": "Leeds United",
+    "url": "https://www.leedsunited.com/en/news/toffees-chewed-up-watch-highlights-from-3-1-win-over-everton",
+    "img": "https://images.ctfassets.net/phva2knh4vy5/6cVm6rk2YuC5QKDulG4xQm/a2e422d0ed4f08f12bd8b7b306bdba9c/Dominic_Calvert-Lewin_Everton_Jan_27_Celebration.jpg?w=1200&h=630&fit=crop&f=face"
+   },
+   {
+    "t": "“Firm believer” - Sean Longstaff’s personal declaration in Leeds United victory vs Everton verdict and hope",
+    "date": "2027-01-02",
+    "src": "Yorkshire Evening Post",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-sean-longstaff-9535967",
+    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/11/26/GettyImages-2312523773.jpg?width=1200&auto=webp&trim=224%2C5%2C38%2C0"
    },
    {
     "t": "David Moyes defeat at Leeds United verdict with goal issue but frank admission from Everton boss",
@@ -5734,44 +5772,21 @@
     "src": "Yorkshire Evening Post",
     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-everton-9535907",
     "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/02/9/06/01MB9MH4RF168D081K2RPSBKNR.jpg?width=1200&auto=webp&trim=107%2C6%2C0%2C0"
-   },
-   {
-    "t": "'It's just routine at this point!' - Leeds fan on Everton win",
-    "date": "2027-01-02",
-    "src": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c6lyyz1ym88no?at_medium=RSS&at_campaign=rss",
-    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7cb/live/e4141990-068b-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "t": "Newbould: I watched Leeds United’s 3-1 win vs Everton - Dominic Calvert-Lewin could be their best ever transfer",
-    "date": "2027-01-02",
-    "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-talking-points-dominic-calvert-lewin-9535800",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/23/46/GettyImages-2312525250.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-   },
-   {
-    "t": "Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton",
-    "date": "2027-01-01",
-    "src": "Yorkshire Evening Post",
-    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dominic-calvert-lewin-everton-9535798",
-    "img": "https://www.yorkshireeveningpost.co.uk/jpim-static/image/2027/01/01/22/18/GettyImages-2312525260.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-   },
-   {
-    "t": "Leeds beat struggling Everton to jump into top four",
-    "date": "2027-01-01",
-    "src": "BBC Sport",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
-    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "t": "Calvert-Lewin: My family received death threats after Everton exit",
-    "date": "2027-01-01",
-    "src": "Sky Sports",
-    "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
-    "img": "https://e1.365dm.com/27/01/1920x1080/skysports-calvert-lewin-everton_7445988.jpg?20270101223511"
    }
   ],
   "videos": [
+   {
+    "id": "C6mvwz8GYPM",
+    "t": "Jack Moylan Price Reveal! | DCL Everton Payback! | Farke's MAJOR Praise | Leeds United Transfer News",
+    "ch": "The Leeds Lens",
+    "date": "2027-01-02"
+   },
+   {
+    "id": "-lAd64eJErc",
+    "t": "\"New year, same chaos at Elland Road. Leeds 3 Everton 1 Player ratings",
+    "ch": "All Leeds TV",
+    "date": "2027-01-02"
+   },
    {
     "id": "QciwB_mPzMk",
     "t": "LEEDS WINDING UP EVERTON FANS 🤣 | FAN CAM Leeds 3-1 Everton",
@@ -5805,18 +5820,6 @@
    {
     "id": "obzE2fsAMwE",
     "t": "Leeds 3-1 Everton | Post match review",
-    "ch": "All Leeds TV",
-    "date": "2027-01-01"
-   },
-   {
-    "id": "OkuuNLYWLuU",
-    "t": "🚨 SCENES AT ELLAND ROAD! LEEDS ARE EUROPE BOUND! 🔥 | Leeds United 3-1 Everton | Matchday Vlog!",
-    "ch": "Imagine Not Being Leeds",
-    "date": "2027-01-01"
-   },
-   {
-    "id": "7WG27g_kI10",
-    "t": "Leeds 3-1 Everton REACTION “This Is WHY Leeds WILL Qualify For Europe!”",
     "ch": "All Leeds TV",
     "date": "2027-01-01"
    }
